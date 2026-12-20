@@ -94,7 +94,10 @@ status: interno
 | Diário (opcional) | `social-seller` | roteiros de resposta para comentários e Direct | responder |
 | Domingo 11/01 | Chefe → você | revisão da meta com dados reais: se 10 mil não fechar, o Chefe propõe meta revisada | decidir |
 
-A segunda-feira pode rodar sozinha como tarefa agendada do Claude, que dispara a rotina e deixa o resumo pronto. [PENDENTE: o usuário decidir se agenda]
+**Agendada (pedido do usuário em 2026-12-20):** a tarefa "Rotina semanal da agência" (`trig_017HVr5hCTcfaTpRJKm8SQod`) roda toda segunda às 06h37 (America/Sao_Paulo), sempre em uma sessão nova nesta branch, e manda notificação no celular ao terminar.
+- Antes de 04/01 ela encerra sem fazer nada.
+- Depois de 08/02 ela pausa e espera nova decisão do usuário.
+- Ela não tem conectores (MCP) salvos: usa o Apify pela API, o yt-dlp e o WebSearch. Quando o Metricool estiver conectado, é preciso adicioná-lo à tarefa em claude.ai/code/routines.
 
 ## Onde entra a aprovação do usuário
 
@@ -119,6 +122,7 @@ A segunda-feira pode rodar sozinha como tarefa agendada do Claude, que dispara a
 | 2026-12-20 | Teste local: `yt-dlp` busca no YouTube | leitura, não exige | ok (views e títulos de 8 vídeos) |
 | 2026-12-20 | Token do Apify salvo como segredo de rede (`api.apify.com`) | formulário seguro preenchido pelo usuário | API respondeu 200 · plano FREE · US$ 5 de crédito mensal |
 | 2026-12-20 | Validação ponta a ponta: `apify/instagram-reel-scraper` (5 reels de @carolconsorcioporto, teto US$ 0,10) → `ranquear.py` → `decupar_video.py` | leitura dentro de teto de teste | SUCCEEDED · custo US$ 0,001 · views, curtidas, comentários, duração e `videoUrl` ok · decupagem com transcrição, cortes e mosaicos ok |
+| 2026-12-20 | Tarefa agendada "Rotina semanal da agência" (segundas 06h37 BRT, sessão nova por execução, notificação por push) | sim, botão "Agendar rotina" | criada · trig_017HVr5hCTcfaTpRJKm8SQod · sem conectores MCP salvos |
 
 ## Próximos passos
 1. Usuário: informar @ e seguidores atuais; concluir a conexão do Metricool; trazer a lista de agentes da Fase 1.
