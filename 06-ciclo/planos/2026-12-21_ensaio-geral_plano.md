@@ -12,7 +12,11 @@ Mostrar ao usuário, com dados reais, como a rotina de segunda vai funcionar a p
 
 ## Orçamento do ensaio
 - Fontes grátis sempre: YouTube (yt-dlp), Google (WebSearch), decupagem e transcrição locais.
-- Instagram via Apify: **somente se** `ferramentas/config.json` → `apify.ensaio_2026_12_21_teto_teste_usd` for maior que 0. Nesse caso, use `--teste --teto-usd <esse valor>`. Com 0, pule a coleta do Instagram e diga isso no resumo.
+- Instagram via Apify: o usuário liberou **US$ 0,10 no total** em 2026-12-20 (`ferramentas/config.json` → `apify.ensaio_2026_12_21_teto_teste_usd`).
+  - Faça **uma única execução** `--teste --teto-usd 0.10` do `apify/instagram-reel-scraper`.
+  - Escopo: 3 contas do nicho com 8 reels cada, mais a conta da marca com 8 reels se o @ estiver informado. São no máximo 32 reels, cerca de US$ 0,085.
+  - Sem `instagram-profile-scraper` e sem segunda execução.
+  - Se o valor no config for 0, pule a coleta do Instagram e diga isso no resumo.
 
 ## Passos (o Chefe executa, delegando aos agentes)
 
@@ -21,10 +25,10 @@ Mostrar ao usuário, com dados reais, como a rotina de segunda vai funcionar a p
    - `analista-tendencias` Modo C (YouTube): 5 termos, entre eles "consórcio vale a pena", "consórcio imóvel", "consórcio Porto Alegre", "consórcio ou financiamento" e "como funciona lance consórcio". Limite de 30 resultados por termo.
    - `analista-tendencias` Modo D (busca): as mesmas intenções no Google.
 3. **Mini radar do Instagram** (só se o orçamento do ensaio permitir):
-   - `analista-tendencias` Modo B em escala mínima: 3 contas locais ou nacionais do nicho, 10 reels cada;
-   - comece por @carolconsorcioporto e @edisonconsorcio e descubra mais 1 pelo Google.
+   - `analista-tendencias` Modo B em escala mínima, na execução única acima;
+   - comece por @carolconsorcioporto e @edisonconsorcio e descubra a 3ª conta pelo Google (WebSearch, grátis).
 4. **Engenharia reversa de 2 peças:** `engenheiro-reverso` com o maior múltiplo do Instagram (se houver) e o Short ou vídeo do YouTube com maior múltiplo (decupagem via `ferramentas/decupar_video.py` com o link do YouTube).
-5. **Conta própria:** se o @ estiver informado e o orçamento permitir, faça a auditoria de conteúdo (`analista-dados`) com 10 posts. Se não, pule e registre.
+5. **Conta própria:** se o @ estiver informado, os reels da marca vêm na mesma execução do passo 3 e o `analista-dados` faz a auditoria de conteúdo com eles. Se não, pule e registre.
 6. **Esboço de produção (DEMONSTRAÇÃO, status interno):**
    - `diretor-conteudo`: 1 pauta de reel baseada no molde mais forte;
    - `editor-video`: o roteiro desse reel;

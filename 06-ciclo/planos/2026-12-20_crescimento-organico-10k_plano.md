@@ -123,6 +123,7 @@ status: interno
 | 2026-12-20 | Token do Apify salvo como segredo de rede (`api.apify.com`) | formulário seguro preenchido pelo usuário | API respondeu 200 · plano FREE · US$ 5 de crédito mensal |
 | 2026-12-20 | Validação ponta a ponta: `apify/instagram-reel-scraper` (5 reels de @carolconsorcioporto, teto US$ 0,10) → `ranquear.py` → `decupar_video.py` | leitura dentro de teto de teste | SUCCEEDED · custo US$ 0,001 · views, curtidas, comentários, duração e `videoUrl` ok · decupagem com transcrição, cortes e mosaicos ok |
 | 2026-12-20 | Tarefa agendada "Rotina semanal da agência" (segundas 06h37 BRT, sessão nova por execução, notificação por push) | sim, botão "Agendar rotina" | criada · trig_017HVr5hCTcfaTpRJKm8SQod · sem conectores MCP salvos |
+| 2026-12-20 | Ensaio geral de 21/12 (rotina agendada): até US$ 0,10 no Apify para mini radar do Instagram (1 execução de teste) | sim, botão "Liberar 10 centavos" | config atualizado; executa em 21/12 às 06h37 |
 
 ## Próximos passos
 1. Usuário: informar @ e seguidores atuais; concluir a conexão do Metricool; trazer a lista de agentes da Fase 1.

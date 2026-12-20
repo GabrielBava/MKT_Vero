@@ -7,7 +7,7 @@
     "reserva_minima_ciclo_usd": 0.3,
     "registro_gastos": "06-ciclo/dados-brutos/gastos-apify.csv",
     "observacao": "Definido pelo usuário em 2026-12-20: gastar só a partir de 04/01/2027, entre US$ 1 e US$ 2 por semana, dentro do crédito gratuito de US$ 5 por ciclo mensal. Mudar estes valores exige aprovação do usuário.",
-    "ensaio_2026_12_21_teto_teste_usd": 0.0,
-    "observacao_ensaio": "Ensaio geral de 21/12/2026: 0.0 = só fontes grátis (sem Instagram). O usuário pode liberar até 0.10 para um mini radar do Instagram."
+    "ensaio_2026_12_21_teto_teste_usd": 0.1,
+    "observacao_ensaio": "Ensaio geral de 21/12/2026: o usuário liberou US$ 0,10 NO TOTAL (botão 'Liberar 10 centavos', 2026-12-20). Uma única execução --teste do instagram-reel-scraper."
   }
 }
