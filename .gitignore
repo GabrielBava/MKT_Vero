@@ -1,0 +1,6 @@
+# Mídia baixada para engenharia reversa (vídeos, áudios e frames de terceiros): estudo local, nunca versionar
+06-ciclo/dados-brutos/midia/
+**/midia/*.mp4
+**/midia/*.wav
+__pycache__/
+*.pyc
