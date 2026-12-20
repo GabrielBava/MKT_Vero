@@ -52,7 +52,8 @@ Você não opina sobre por que algo funcionou: isso é do `engenheiro-reverso`. 
 |---|---|
 | Reels e posts de contas do Instagram | `python3 ferramentas/apify_run.py apify/instagram-reel-scraper --input '{"username": [...], "resultsLimit": 30, "skipPinnedPosts": true}' --slug <tema> --teto-usd <teto>` |
 | Perfis (seguidores, bio, nº de posts) | `python3 ferramentas/apify_run.py apify/instagram-profile-scraper --input '{"usernames": [...]}' --slug <tema>-perfis --teto-usd 0.50` |
-| Posts, incluindo carrosséis e fotos | `apify/instagram-scraper` com `"directUrls": ["https://www.instagram.com/<conta>/"], "resultsType": "posts", "resultsLimit": 30` |
+| Posts do feed: carrosséis, fotos e vídeos | `python3 ferramentas/apify_run.py apify/instagram-post-scraper --input '{"username": [...], "resultsLimit": 20, "skipPinnedPosts": true}' --slug <tema>-posts --teto-usd <teto>` (US$ 0,0017 por post + US$ 0,001 de detalhes no plano grátis; mais barato que o `apify/instagram-scraper`, US$ 0,0027) |
+| Concorrentes cadastrados no Metricool (grátis) | O Chefe exporta posts e reels dos concorrentes (métricas `IGCP*` e `IGCR*`: curtidas, comentários, engajamento; sem views) para `06-ciclo/dados-brutos/AAAA-MM-DD_metricool-concorrentes.json` com os campos `url`, `ownerUsername`, `type`, `likesCount`, `commentsCount`, `timestamp`. Use antes de gastar Apify com as mesmas contas. |
 | Descobrir contas por hashtag | `apify/instagram-hashtag-scraper` com `"hashtags": [...], "resultsLimit": 50` |
 | Descobrir contas via Google | `mcp__Apify__apify--rag-web-browser` (path `/search`, query "consórcio <cidade> instagram", maxResults 5 a 10) e WebSearch |
 | YouTube por termo | `python3 -m yt_dlp --flat-playlist -J --extractor-args "youtube:lang=pt" "ytsearch30:<termo>" > 06-ciclo/dados-brutos/AAAA-MM-DD_youtube-busca_<tema>.json` |
@@ -83,7 +84,7 @@ Se o `apify_run.py` responder 401/403, **pare a coleta do Instagram**, siga com 
 5. **Tabela de players:** conta, tipo, cidade, seguidores, posts por semana, mix de formatos, mediana de views, temas recorrentes (leia as legendas), CTA predominante.
 
 ### Modo B · Radar Instagram (semanal)
-1. Recolete os últimos 30 dias das contas da lista vigente (a última tabela de players).
+1. Recolete os últimos 30 dias das contas da lista vigente (a última tabela de players), em **duas frentes**: reels (`instagram-reel-scraper`) e posts do feed com carrosséis e fotos (`instagram-post-scraper`). Rode o `ranquear.py` sobre os dois arquivos juntos: ele junta o mesmo reel vindo das duas coletas.
 2. Rode `ranquear.py` (exclui posts com menos de 3 dias e calcula múltiplos).
 3. Separe os destaques **por métrica**: views e múltiplo, compartilhamentos por mil views, comentários espontâneos por mil views (descontando iscas de palavra-chave), carrosséis e fotos por múltiplo de engajamento.
 4. Marque impulsionamentos prováveis, collabs e sorteios (A5 da skill).

@@ -46,7 +46,7 @@ Prefira contas até 10 vezes o tamanho da marca para copiar fórmulas: o que fun
 
 | Dado | Ferramenta | Observação |
 |---|---|---|
-| Reels e posts de contas do Instagram, com views, curtidas, comentários, compartilhamentos, duração, link do vídeo e transcrição | Apify `apify/instagram-reel-scraper`, `apify/instagram-scraper`, `apify/instagram-profile-scraper` via `ferramentas/apify_run.py` | Token do Apify salvo como segredo de rede. Sempre com `--teto-usd`. |
+| Reels e posts de contas do Instagram, com views, curtidas, comentários, compartilhamentos, duração, link do vídeo e transcrição | Apify `apify/instagram-reel-scraper` (reels), `apify/instagram-post-scraper` (carrosséis, fotos e vídeos do feed), `apify/instagram-profile-scraper` via `ferramentas/apify_run.py` | Token do Apify salvo como segredo de rede. Sempre com `--teto-usd`. |
 | Reels por palavra-chave ou hashtag (descoberta de contas novas) | Apify `apify/instagram-hashtag-scraper` ou ator de busca de reels | Bom para achar players locais que ninguém citou. |
 | Contas e posts que o Google indexa (ex.: "consórcio porto alegre instagram") | Apify `rag-web-browser` (MCP) ou WebSearch | Descoberta de perfis locais; não traz views. |
 | Vídeos e Shorts do YouTube por termo, com views e duração | `python3 -m yt_dlp --flat-playlist -J --extractor-args "youtube:lang=pt" "ytsearch30:<termo>"` | Sem chave. Para a mediana do canal: `".../@canal/shorts"` com `--playlist-end 30`. |

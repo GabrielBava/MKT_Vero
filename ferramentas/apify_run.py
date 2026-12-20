@@ -15,7 +15,8 @@ Credencial
   ver o token. Fora da nuvem, defina a variável APIFY_TOKEN.
 
 Proteções (orçamento em ferramentas/config.json; mudar exige aprovação do usuário)
-  - Nenhuma execução antes de "inicio_gastos", exceto com --teste (teto até US$ 0,10).
+  - Nenhuma execução antes de "inicio_gastos", exceto com --teste (teto até US$ 0,10 por execução)
+    e só dentro de um pacote "testes_liberados" aprovado pelo usuário (soma desde a data liberada).
   - Bloqueia se (gasto da semana ISO + teto desta execução) passar do "limite_semanal_usd".
   - Bloqueia se (uso do ciclo mensal do Apify + teto) passar do limite do plano menos a reserva.
   - Registra toda execução em 06-ciclo/dados-brutos/gastos-apify.csv com o custo real.
@@ -99,6 +100,15 @@ def semana_iso(d):
     return f"{a}-W{w:02d}"
 
 
+def gasto_de_testes_desde(desde):
+    if not os.path.exists(REGISTRO):
+        return 0.0
+    import csv
+    with open(REGISTRO, encoding="utf-8") as f:
+        return sum(float(r["custo_usd"] or 0) for r in csv.DictReader(f)
+                   if r["modo"] == "teste" and r["data"] >= desde)
+
+
 def gasto_da_semana(semana):
     if not os.path.exists(REGISTRO):
         return 0.0
@@ -128,6 +138,16 @@ def checa_orcamento(teto, teste):
     if teste:
         if teto > CONFIG["teto_maximo_teste_usd"]:
             motivos.append(f"modo teste aceita teto de até US$ {CONFIG['teto_maximo_teste_usd']:.2f}")
+        lib = CONFIG.get("testes_liberados") or {}
+        if o["hoje"] < CONFIG["inicio_gastos"]:
+            if not lib or o["hoje"] < lib.get("desde", "9999"):
+                motivos.append("nenhum pacote de testes liberado pelo usuário para hoje (config: testes_liberados)")
+            else:
+                ja = gasto_de_testes_desde(lib["desde"])
+                o["testes_gastos_usd"], o["testes_total_usd"] = round(ja, 4), lib["total_usd"]
+                if ja + teto > lib["total_usd"] + 1e-9:
+                    motivos.append(f"testes desde {lib['desde']}: já gastou US$ {ja:.3f}; com este teto passaria "
+                                   f"do total liberado de US$ {lib['total_usd']:.2f}")
     elif o["hoje"] < CONFIG["inicio_gastos"]:
         motivos.append(f"gastos só a partir de {CONFIG['inicio_gastos']} (use --teste para validação de até US$ {CONFIG['teto_maximo_teste_usd']:.2f})")
     if o["gasto_semana_usd"] + teto > CONFIG["limite_semanal_usd"] + 1e-9:

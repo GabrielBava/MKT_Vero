@@ -101,6 +101,15 @@ auditoria: pendente
 | Afirmação falada/escrita | Fonte (arquivo · ID) |
 ```
 
+## Vídeo sem rosto (narração com voz clonada)
+
+Quando a pauta pedir vídeo sem rosto (explicação de processo, regra, conta), entregue, além do roteiro A/V, um bloco ```json que o `ferramentas/video_narrado.py` renderiza direto:
+- `texto_fala`: a fala completa, como será narrada (números por extenso, do jeito que se fala), 95 a 130 palavras para 40 a 50 s;
+- `cenas`: uma troca visual a cada 2 a 5 s. Cada cena tem `tipo` (`gancho`, `topico`, `numero`, `barra`, `alerta`, `cta`) e `inicio`, o trecho **literal e único** da fala em que ela entra, na ordem da fala. Campos de cada tipo em `ferramentas/README.md`;
+- `aviso_rodape` (fixo na tela), `legenda_post` e `capa`.
+
+Texto na tela com no máximo 8 palavras por cena. Valores de exemplo sempre com `"nota": "Exemplo ilustrativo"`. Exemplo completo: `03-video/rascunhos/2026-12-20_crescimento-organico-10k_reels_lances-sem-rosto-teste.md`.
+
 ## Regras e Limites
 
 - A fala não pode prometer nada além do que a pauta e as provas sustentam.

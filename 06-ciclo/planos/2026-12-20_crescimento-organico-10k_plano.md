@@ -43,6 +43,7 @@ status: interno
 - **H-001:** Se os reels seguirem moldes com múltiplo ≥ 3x no nicho (engenharia reversa), a mediana de views da conta sobe ≥ 3x em 3 semanas, porque formatos já validados no mesmo público reduzem a aposta.
 - **H-002:** Se os conteúdos usarem referências locais (bairros, preços e situações de Porto Alegre e RMPA), a taxa de seguidores por mil views será ≥ 30% maior que a de conteúdos genéricos, porque relevância geográfica aumenta identificação e dá motivo para seguir uma conta local.
 - **H-003:** Se publicarmos séries numeradas ("parte 1, 2, 3") com CTA de seguir para a próxima parte, os seguidores por mil views sobem ≥ 25% contra reels avulsos, porque a série promete continuidade, que é o motivo de seguir.
+- **H-004:** Se publicarmos reels educativos sem rosto com a voz clonada (série Lances), a retenção aos 3 s e os seguidores por mil views ficam em pelo menos 80% dos reels com rosto, porque em conteúdo de processo o valor está na clareza da informação.
 
 ## Fases, agentes e entregáveis
 
@@ -124,6 +125,11 @@ status: interno
 | 2026-12-20 | Validação ponta a ponta: `apify/instagram-reel-scraper` (5 reels de @carolconsorcioporto, teto US$ 0,10) → `ranquear.py` → `decupar_video.py` | leitura dentro de teto de teste | SUCCEEDED · custo US$ 0,001 · views, curtidas, comentários, duração e `videoUrl` ok · decupagem com transcrição, cortes e mosaicos ok |
 | 2026-12-20 | Tarefa agendada "Rotina semanal da agência" (segundas 06h37 BRT, sessão nova por execução, notificação por push) | sim, botão "Agendar rotina" | criada · trig_017HVr5hCTcfaTpRJKm8SQod · sem conectores MCP salvos |
 | 2026-12-20 | Ensaio geral de 21/12 (rotina agendada): até US$ 0,10 no Apify para mini radar do Instagram (1 execução de teste) | sim, botão "Liberar 10 centavos" | config atualizado; executa em 21/12 às 06h37 |
+| 2026-12-20 | Metricool conectado: leitura de marca, Instagram e concorrentes | leitura, não exige | marca "Vero Consórcios" · Instagram @veroconsorcios · 0 reels e 0 posts de 01/06 a 20/12 · concorrentes: nenhum cadastrado no app |
+| 2026-12-20 | HeyGen conectado: conta, vozes e avatares | leitura, não exige | plano Free · voz clonada "Gabriel Bavaresco" e avatar com 8 visuais |
+| 2026-12-20 | ElevenLabs: plugin instalado no projeto e tentativa de login do MCP | pedido do usuário | plugin ok (`.claude/settings.json`) · login falhou: precisa de terminal interativo e retorno em localhost, o que não existe na nuvem |
+| 2026-12-20 | Narração do reel teste (HeyGen `create_speech`, voz clonada, 44 s) + render com `ferramentas/video_narrado.py` | pedido do usuário ("fazer um teste, ver um vídeo") · nada publicado | ok · `03-video/rascunhos/midia/2026-12-20_lances-parte1_teste_v1.mp4` (fora do git) · cota de fala do HeyGen usada, sem gastar vídeos do plano |
+| 2026-12-20 | Ensaio: US$ 0,10 divididos em 2 testes de US$ 0,05 (reels + posts/carrosséis); `apify_run.py` passa a somar os testes e bloquear o que passar do total | o total é o mesmo aprovado no "Liberar 10 centavos"; divisão feita pelo Chefe a pedido do usuário (radar de posts e carrosséis) | config `testes_liberados` · bloqueio testado |
 
 ## Próximos passos
 1. Usuário: informar @ e seguidores atuais; concluir a conexão do Metricool; trazer a lista de agentes da Fase 1.

@@ -143,7 +143,7 @@ CHEFE DE MARKETING · Agente 01 (thread principal · este CLAUDE.md)
 ├── dados-brutos/midia/         vídeos, áudios e frames baixados para estudo (fora do git)
 ├── diretrizes-vigentes.md      (arquivo vivo)
 └── registro-hipoteses.md       (arquivo vivo)
-ferramentas/                    scripts: apify_run.py · ranquear.py · decupar_video.py
+ferramentas/                    scripts: apify_run.py · ranquear.py · decupar_video.py · video_narrado.py
 .claude/
 ├── agents/   29 sub-agentes
 └── skills/   9 skills
@@ -397,7 +397,7 @@ Regras:
 
 Antes de usar um conector, confirme que ele está conectado. Se falhar, avise o usuário com o nome do servidor e siga com o que for possível (ex.: pedir export manual).
 
-### 5.1 Estado dos conectores (verificado em 2026-12-20; reverifique antes de cada missão)
+### 5.1 Estado dos conectores (verificado em 2026-12-20, fim do dia; reverifique antes de cada missão)
 
 | Conector / ferramenta | Estado | Uso na agência |
 |---|---|---|
@@ -409,8 +409,10 @@ Antes de usar um conector, confirme que ele está conectado. Se falhar, avise o 
 | **Similarweb** (MCP) | conectado · consome créditos | Tráfego de sites de concorrentes. Baixa prioridade para crescimento no Instagram. |
 | **Klaviyo**, **Google Drive** (MCP) | conectados | E-mail (fora do escopo orgânico atual) e arquivos. |
 | **HubSpot** (MCP) | falha de autenticação | Reconectar se for usar CRM. |
-| **Metricool** (MCP) | conexão iniciada, não concluída | Caminho recomendado para o Instagram da marca: métricas privadas por post (alcance, salvamentos, compartilhamentos, seguidores ganhos) e agendamento de posts (agendar exige `[APROVAR]`). [VERIFICAR se o plano do Metricool libera o acesso via conector] |
-| **Instagram da marca** | não conectado | Para métricas privadas (alcance, salvamentos, seguidores por post): export do Painel Profissional, token da API oficial da Meta ou Supermetrics pago. |
+| **Metricool** (MCP) | **conectado** · marca "Vero Consórcios" (Instagram @veroconsorcios e canal do YouTube); em 2026-12-20 a conta ainda não tinha posts | Métricas privadas por post do Instagram (alcance, salvamentos, compartilhamentos, seguidores ganhos, retenção e pulo dos reels), evolução de seguidores e concorrentes cadastrados no app do Metricool (curtidas, comentários e engajamento; sem views). Agendamento com `createScheduledPost` (exige `[APROVAR]`; precisa de URL pública da mídia). |
+| **HeyGen** (MCP) | **conectado** · plano Free (3 vídeos por mês, renova dia 31) · voz clonada "Gabriel Bavaresco" e avatar "Gabriel Bavaresco" (8 visuais) | Narração com a voz clonada (`create_speech` com tempo por palavra) para vídeos sem rosto renderizados pelo `ferramentas/video_narrado.py`; vídeos com o avatar (gastam a cota do plano, só com OK do usuário). |
+| **ElevenLabs** (plugin) | plugin instalado no projeto (`.claude/settings.json`) · **MCP não autenticado**: o login pelo navegador não roda em sessão na nuvem | Alternativa de voz clonada. Para usar: conectar como conector em claude.ai (Configurações → Conectores) ou salvar a chave de API como segredo de rede do ambiente para `api.elevenlabs.io` (cabeçalho `xi-api-key`). |
+| **Instagram da marca** | conectado **via Metricool** (@veroconsorcios) | Métricas privadas por post chegam pelo Metricool. Sem ele: export do Painel Profissional ou token da API oficial da Meta. |
 
 ---
 

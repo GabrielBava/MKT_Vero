@@ -1,0 +1,613 @@
+{
+ "fonte": "HeyGen create_speech_without_player",
+ "voice_id": "0c956713c24c4fae9158cf456af0c4db",
+ "modelo": "heygen-voice-1",
+ "duracao_s": 44.154,
+ "palavras": [
+  {
+   "texto": "Três",
+   "inicio": 0.299,
+   "fim": 0.512
+  },
+  {
+   "texto": "tipos",
+   "inicio": 0.64,
+   "fim": 0.896
+  },
+  {
+   "texto": "de",
+   "inicio": 0.939,
+   "fim": 0.981
+  },
+  {
+   "texto": "lance",
+   "inicio": 1.024,
+   "fim": 1.1947
+  },
+  {
+   "texto": "no",
+   "inicio": 1.323,
+   "fim": 1.365
+  },
+  {
+   "texto": "consórcio",
+   "inicio": 1.408,
+   "fim": 1.877
+  },
+  {
+   "texto": "E",
+   "inicio": 2.261,
+   "fim": 2.304
+  },
+  {
+   "texto": "nenhum",
+   "inicio": 2.347,
+   "fim": 2.645
+  },
+  {
+   "texto": "garante",
+   "inicio": 2.688,
+   "fim": 2.944
+  },
+  {
+   "texto": "contemplação",
+   "inicio": 3.029,
+   "fim": 3.584
+  },
+  {
+   "texto": "Primeiro",
+   "inicio": 4.096,
+   "fim": 4.48
+  },
+  {
+   "texto": "o",
+   "inicio": 4.693,
+   "fim": 4.736
+  },
+  {
+   "texto": "lance",
+   "inicio": 4.779,
+   "fim": 4.9067
+  },
+  {
+   "texto": "fixo",
+   "inicio": 5.035,
+   "fim": 5.419
+  },
+  {
+   "texto": "O",
+   "inicio": 5.803,
+   "fim": 5.9307
+  },
+  {
+   "texto": "grupo",
+   "inicio": 5.973,
+   "fim": 6.1867
+  },
+  {
+   "texto": "define",
+   "inicio": 6.229,
+   "fim": 6.485
+  },
+  {
+   "texto": "um",
+   "inicio": 6.571,
+   "fim": 6.613
+  },
+  {
+   "texto": "percentual",
+   "inicio": 6.656,
+   "fim": 7.0827
+  },
+  {
+   "texto": "do",
+   "inicio": 7.253,
+   "fim": 7.296
+  },
+  {
+   "texto": "crédito",
+   "inicio": 7.339,
+   "fim": 7.723
+  },
+  {
+   "texto": "por",
+   "inicio": 7.851,
+   "fim": 7.9787
+  },
+  {
+   "texto": "exemplo",
+   "inicio": 8.021,
+   "fim": 8.32
+  },
+  {
+   "texto": "vinte",
+   "inicio": 8.405,
+   "fim": 8.576
+  },
+  {
+   "texto": "por",
+   "inicio": 8.661,
+   "fim": 8.7467
+  },
+  {
+   "texto": "cento",
+   "inicio": 8.789,
+   "fim": 9.003
+  },
+  {
+   "texto": "Quem",
+   "inicio": 9.515,
+   "fim": 9.6427
+  },
+  {
+   "texto": "oferece",
+   "inicio": 9.685,
+   "fim": 9.984
+  },
+  {
+   "texto": "esse",
+   "inicio": 10.069,
+   "fim": 10.1547
+  },
+  {
+   "texto": "valor",
+   "inicio": 10.197,
+   "fim": 10.4107
+  },
+  {
+   "texto": "concorre",
+   "inicio": 10.453,
+   "fim": 10.837
+  },
+  {
+   "texto": "Se",
+   "inicio": 11.214,
+   "fim": 11.342
+  },
+  {
+   "texto": "mais",
+   "inicio": 11.385,
+   "fim": 11.556
+  },
+  {
+   "texto": "de",
+   "inicio": 11.598,
+   "fim": 11.641
+  },
+  {
+   "texto": "um",
+   "inicio": 11.726,
+   "fim": 11.769
+  },
+  {
+   "texto": "oferecer",
+   "inicio": 11.812,
+   "fim": 12.324
+  },
+  {
+   "texto": "o",
+   "inicio": 12.623,
+   "fim": 12.665
+  },
+  {
+   "texto": "regulamento",
+   "inicio": 12.708,
+   "fim": 13.134
+  },
+  {
+   "texto": "desempata",
+   "inicio": 13.22,
+   "fim": 13.732
+  },
+  {
+   "texto": "geralmente",
+   "inicio": 13.902,
+   "fim": 14.2439
+  },
+  {
+   "texto": "por",
+   "inicio": 14.329,
+   "fim": 14.4145
+  },
+  {
+   "texto": "sorteio",
+   "inicio": 14.457,
+   "fim": 14.841
+  },
+  {
+   "texto": "Segundo",
+   "inicio": 15.652,
+   "fim": 15.993
+  },
+  {
+   "texto": "o",
+   "inicio": 16.377,
+   "fim": 16.4199
+  },
+  {
+   "texto": "lance",
+   "inicio": 16.462,
+   "fim": 16.6759
+  },
+  {
+   "texto": "embutido",
+   "inicio": 16.846,
+   "fim": 17.273
+  },
+  {
+   "texto": "Você",
+   "inicio": 17.7,
+   "fim": 17.87
+  },
+  {
+   "texto": "usa",
+   "inicio": 17.913,
+   "fim": 18.0839
+  },
+  {
+   "texto": "parte",
+   "inicio": 18.127,
+   "fim": 18.425
+  },
+  {
+   "texto": "do",
+   "inicio": 18.511,
+   "fim": 18.5959
+  },
+  {
+   "texto": "próprio",
+   "inicio": 18.639,
+   "fim": 18.9799
+  },
+  {
+   "texto": "crédito",
+   "inicio": 19.023,
+   "fim": 19.407
+  },
+  {
+   "texto": "pra",
+   "inicio": 19.449,
+   "fim": 19.5345
+  },
+  {
+   "texto": "pagar",
+   "inicio": 19.577,
+   "fim": 19.833
+  },
+  {
+   "texto": "o",
+   "inicio": 19.876,
+   "fim": 19.9185
+  },
+  {
+   "texto": "lance",
+   "inicio": 19.919,
+   "fim": 20.047
+  },
+  {
+   "texto": "Numa",
+   "inicio": 20.717,
+   "fim": 20.887
+  },
+  {
+   "texto": "carta",
+   "inicio": 20.93,
+   "fim": 21.271
+  },
+  {
+   "texto": "de",
+   "inicio": 21.314,
+   "fim": 21.3566
+  },
+  {
+   "texto": "duzentos",
+   "inicio": 21.399,
+   "fim": 21.783
+  },
+  {
+   "texto": "mil",
+   "inicio": 21.826,
+   "fim": 21.954
+  },
+  {
+   "texto": "vinte",
+   "inicio": 22.381,
+   "fim": 22.5939
+  },
+  {
+   "texto": "e",
+   "inicio": 22.679,
+   "fim": 22.722
+  },
+  {
+   "texto": "cinco",
+   "inicio": 22.765,
+   "fim": 22.8926
+  },
+  {
+   "texto": "por",
+   "inicio": 22.935,
+   "fim": 23.0206
+  },
+  {
+   "texto": "cento",
+   "inicio": 23.063,
+   "fim": 23.2766
+  },
+  {
+   "texto": "embutidos",
+   "inicio": 23.319,
+   "fim": 23.7886
+  },
+  {
+   "texto": "são",
+   "inicio": 23.831,
+   "fim": 24.0019
+  },
+  {
+   "texto": "cinquenta",
+   "inicio": 24.045,
+   "fim": 24.4286
+  },
+  {
+   "texto": "mil",
+   "inicio": 24.514,
+   "fim": 24.642
+  },
+  {
+   "texto": "Você",
+   "inicio": 25.282,
+   "fim": 25.4526
+  },
+  {
+   "texto": "recebe",
+   "inicio": 25.495,
+   "fim": 25.7939
+  },
+  {
+   "texto": "cento",
+   "inicio": 25.922,
+   "fim": 26.221
+  },
+  {
+   "texto": "e",
+   "inicio": 26.263,
+   "fim": 26.3059
+  },
+  {
+   "texto": "cinquenta",
+   "inicio": 26.349,
+   "fim": 26.647
+  },
+  {
+   "texto": "mil",
+   "inicio": 26.733,
+   "fim": 26.861
+  },
+  {
+   "texto": "O",
+   "inicio": 27.287,
+   "fim": 27.3299
+  },
+  {
+   "texto": "limite",
+   "inicio": 27.373,
+   "fim": 27.6286
+  },
+  {
+   "texto": "é",
+   "inicio": 27.757,
+   "fim": 27.799
+  },
+  {
+   "texto": "da",
+   "inicio": 27.842,
+   "fim": 27.927
+  },
+  {
+   "texto": "administradora",
+   "inicio": 27.97,
+   "fim": 28.695
+  },
+  {
+   "texto": "Terceiro",
+   "inicio": 29.506,
+   "fim": 29.975
+  },
+  {
+   "texto": "o",
+   "inicio": 30.231,
+   "fim": 30.2739
+  },
+  {
+   "texto": "lance",
+   "inicio": 30.317,
+   "fim": 30.5299
+  },
+  {
+   "texto": "fidelidade",
+   "inicio": 30.658,
+   "fim": 31.17
+  },
+  {
+   "texto": "Nem",
+   "inicio": 31.843,
+   "fim": 32.0567
+  },
+  {
+   "texto": "toda",
+   "inicio": 32.099,
+   "fim": 32.27
+  },
+  {
+   "texto": "administradora",
+   "inicio": 32.313,
+   "fim": 32.91
+  },
+  {
+   "texto": "tem",
+   "inicio": 32.953,
+   "fim": 33.123
+  },
+  {
+   "texto": "e",
+   "inicio": 33.422,
+   "fim": 33.465
+  },
+  {
+   "texto": "a",
+   "inicio": 33.507,
+   "fim": 33.55
+  },
+  {
+   "texto": "regra",
+   "inicio": 33.593,
+   "fim": 33.891
+  },
+  {
+   "texto": "muda",
+   "inicio": 33.934,
+   "fim": 34.105
+  },
+  {
+   "texto": "de",
+   "inicio": 34.147,
+   "fim": 34.19
+  },
+  {
+   "texto": "uma",
+   "inicio": 34.275,
+   "fim": 34.446
+  },
+  {
+   "texto": "pra",
+   "inicio": 34.489,
+   "fim": 34.6167
+  },
+  {
+   "texto": "outra",
+   "inicio": 34.659,
+   "fim": 34.873
+  },
+  {
+   "texto": "Em",
+   "inicio": 35.342,
+   "fim": 35.5127
+  },
+  {
+   "texto": "geral",
+   "inicio": 35.555,
+   "fim": 35.811
+  },
+  {
+   "texto": "olha",
+   "inicio": 36.025,
+   "fim": 36.238
+  },
+  {
+   "texto": "seu",
+   "inicio": 36.281,
+   "fim": 36.4087
+  },
+  {
+   "texto": "histórico",
+   "inicio": 36.451,
+   "fim": 36.793
+  },
+  {
+   "texto": "de",
+   "inicio": 36.835,
+   "fim": 36.878
+  },
+  {
+   "texto": "pagamento",
+   "inicio": 36.921,
+   "fim": 37.347
+  },
+  {
+   "texto": "Confirme",
+   "inicio": 37.897,
+   "fim": 38.409
+  },
+  {
+   "texto": "com",
+   "inicio": 38.452,
+   "fim": 38.495
+  },
+  {
+   "texto": "a",
+   "inicio": 38.537,
+   "fim": 38.5799
+  },
+  {
+   "texto": "sua",
+   "inicio": 38.623,
+   "fim": 38.7506
+  },
+  {
+   "texto": "administradora",
+   "inicio": 38.793,
+   "fim": 39.433
+  },
+  {
+   "texto": "Segue",
+   "inicio": 39.903,
+   "fim": 40.1159
+  },
+  {
+   "texto": "o",
+   "inicio": 40.201,
+   "fim": 40.2439
+  },
+  {
+   "texto": "perfil",
+   "inicio": 40.287,
+   "fim": 40.5426
+  },
+  {
+   "texto": "pra",
+   "inicio": 40.628,
+   "fim": 40.756
+  },
+  {
+   "texto": "ver",
+   "inicio": 40.799,
+   "fim": 40.8839
+  },
+  {
+   "texto": "a",
+   "inicio": 40.927,
+   "fim": 40.969
+  },
+  {
+   "texto": "próxima",
+   "inicio": 41.012,
+   "fim": 41.353
+  },
+  {
+   "texto": "parte",
+   "inicio": 41.396,
+   "fim": 41.652
+  },
+  {
+   "texto": "Série",
+   "inicio": 42.249,
+   "fim": 42.5479
+  },
+  {
+   "texto": "Lances",
+   "inicio": 42.591,
+   "fim": 42.719
+  },
+  {
+   "texto": "parte",
+   "inicio": 43.273,
+   "fim": 43.4866
+  },
+  {
+   "texto": "um",
+   "inicio": 43.615,
+   "fim": 43.7
+  }
+ ]
+}

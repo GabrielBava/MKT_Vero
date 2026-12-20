@@ -31,7 +31,7 @@ status: interno
 | 4. Roteiro | `editor-video` | roteiro com fala, texto na tela, cortes, B-roll e legenda | `03-video/rascunhos/` |
 | 5. Auditoria | `auditor-qualidade` | tom da marca, compliance de consórcio, CTA único | `06-ciclo/auditorias/` → `03-video/aprovados/` |
 | 6. Gravação | **você** (ou avatar, seção 4) | grava em lote, de preferência com teleprompter | celular → pasta do Google Drive |
-| 7. Edição | você no CapCut seguindo o roteiro, **ou** edição automática pela agência (a construir: cortar silêncios, legendas dinâmicas, texto do gancho, 1080x1920) | — | Google Drive (finais) |
+| 7. Edição | **sem rosto:** automática pela agência com `ferramentas/video_narrado.py` (voz clonada, texto sincronizado com a fala, legenda palavra a palavra, aviso legal, capa; testado em 2026-12-20) · **com rosto:** você no CapCut seguindo o roteiro (cortar silêncios e legendas automáticas do próprio CapCut) | — | `03-video/rascunhos/midia/` (fora do git) ou Google Drive |
 | 8. Publicação | você posta pelo app, **ou** o Chefe agenda no Metricool depois do seu `[APROVAR]` do lote | — | Instagram |
 | 9. Medição | `analista-dados` | 7 dias depois, o post entra na auditoria de conteúdo: entregou ou não, e por quê | `06-ciclo/relatorios/` |
 
@@ -49,14 +49,15 @@ status: interno
 
 | Item | Ferramenta | Como entra | Observações |
 |---|---|---|---|
-| Sua voz | ElevenLabs (clonagem de voz) | você grava amostras da sua voz no site; a agência gera a narração dos roteiros com essa voz | clonagem exige plano pago [VERIFICAR preço]; o conector que você começou parece ser para agentes de voz (ElevenAgents), então pode ser preciso usar a chave de API para gerar áudio [VERIFICAR] |
-| Seu avatar | HeyGen (ou similar) | você grava um vídeo de referência; a ferramenta gera vídeos com seu rosto falando o roteiro | plano pago [VERIFICAR]; entra por chave de API |
+| Sua voz | **HeyGen (em uso)**: voz clonada "Gabriel Bavaresco" já pronta, gera narração com tempo por palavra · ElevenLabs como alternativa | a agência gera a narração dos roteiros sem rosto e renderiza o vídeo localmente | HeyGen conectado em 2026-12-20 (plano Free). ElevenLabs: plugin instalado, mas o login pelo navegador não roda na nuvem; conectar em claude.ai → Conectores ou salvar a chave de API (`api.elevenlabs.io`, cabeçalho `xi-api-key`) |
+| Seu avatar | HeyGen: avatar "Gabriel Bavaresco" com 8 visuais já criado | vídeo com seu rosto falando o roteiro (`create_video_from_avatar`) | plano Free: 3 vídeos por mês; cada um só com o seu OK |
+| Edição fina | CapCut (manual, opcional) | ajustes finos em vídeos com rosto ou trilha do app | não tem conector nem API; a agência entrega o roteiro e o SRT das legendas |
 | Rótulo | Instagram | conteúdo realista gerado por IA deve receber o rótulo de IA do Instagram | obrigatório pelas regras da Meta |
 
 **Recomendação:**
 - **Consórcio é produto de confiança.** Comece com você real nos vídeos de gancho, autoridade e prova.
 - **Teste o avatar e a voz** em formatos de escala: "dúvida do dia", notícia rápida, narração de carrossel.
-- **Hipótese a registrar se adotar:** H-004 · Se usarmos avatar com IA em formatos de dúvida rápida, o volume de reels por semana dobra sem queda maior que 20% na mediana de views e nos seguidores por mil views, porque nesses formatos o valor está na informação, não na presença.
+- **Hipótese registrada em 2026-12-20:** H-004 (vídeo sem rosto com voz clonada nos formatos de processo e regra). O avatar fica para uma hipótese própria, se o usuário quiser testar.
 
 ## 5. Onde entra a sua aprovação neste mecanismo
 

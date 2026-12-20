@@ -184,7 +184,9 @@ def main():
             if not isinstance(it, dict):
                 continue
             n = normaliza(it, arq)
-            chave = n["url"] or id(it)
+            # o mesmo reel pode vir do reel-scraper (/reel/<código>) e do post-scraper (/p/<código>)
+            m = re.search(r"instagram\.com/(?:[^/]+/)?(?:p|reel|reels|tv)/([^/?#]+)", str(n["url"] or ""))
+            chave = ("ig", m.group(1)) if m else (n["url"] or id(it))
             if chave in vistos:
                 continue
             vistos.add(chave)
