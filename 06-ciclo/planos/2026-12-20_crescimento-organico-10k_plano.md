@@ -49,7 +49,7 @@ status: interno
 | Fase | Agente | Entregável (caminho) | Depende de | Status |
 |---|---|---|---|---|
 | 0 · Plano | Chefe | este arquivo | — | ok |
-| 0.1 · Conexões | usuário + Chefe | token do Apify como segredo de rede (`api.apify.com`); @ e seguidores atuais | — | pendente |
+| 0.1 · Conexões | usuário + Chefe | token do Apify como segredo de rede (`api.apify.com`) ✔; @ e seguidores atuais | — | parcial: falta o @ |
 | 0.2 · Onboarding mínimo da marca | usuário + Chefe | `00-marca/` (perguntas 1, 2, 4, 5, 6) | — | pendente |
 | 1a · Mapa de players | `analista-tendencias` (Modo A) | `01-referencias/tendencias/2026-12-2X_consorcio-poa_mapa-players.md` | 0.1 | aguardando |
 | 1b · Radares ∥ | `analista-tendencias` ×3: B Instagram ∥ C YouTube ∥ D Busca | `01-referencias/tendencias/..._radar-instagram.md`, `_radar-youtube.md`, `_radar-busca.md` + fila em `06-ciclo/dados-brutos/` | 1a (B); C e D podem rodar já | aguardando |
@@ -79,8 +79,10 @@ status: interno
 | 2026-12-20 | Teste de leitura: Supermetrics `instagram_profile_lookup` | leitura, não exige | erro TRIAL_EXPIRED (teste expirou em 2026-12-07) |
 | 2026-12-20 | Teste de leitura: Ahrefs `subscription-info` | leitura, não exige | plano Free, 0 unidades de workspace |
 | 2026-12-20 | Teste local: `yt-dlp` busca no YouTube | leitura, não exige | ok (views e títulos de 8 vídeos) |
+| 2026-12-20 | Token do Apify salvo como segredo de rede (`api.apify.com`) | formulário seguro preenchido pelo usuário | API respondeu 200 · plano FREE · US$ 5 de crédito mensal |
+| 2026-12-20 | Validação ponta a ponta: `apify/instagram-reel-scraper` (5 reels de @carolconsorcioporto, teto US$ 0,10) → `ranquear.py` → `decupar_video.py` | leitura dentro de teto de teste | SUCCEEDED · custo US$ 0,001 · views, curtidas, comentários, duração e `videoUrl` ok · decupagem com transcrição, cortes e mosaicos ok |
 
 ## Próximos passos
-1. Usuário: informar @ e seguidores atuais; salvar o token do Apify; aprovar o teto de coleta.
+1. Usuário: informar @ e seguidores atuais; aprovar o plano e o teto de coleta (token do Apify já salvo).
 2. Chefe: disparar 1a (Modo A) e, em paralelo, 1b-C (YouTube) e 1b-D (Busca), que já rodam sem o token.
 3. Em paralelo, onboarding mínimo de `00-marca/`.
