@@ -49,13 +49,13 @@ status: interno
 | Fase | Agente | Entregável (caminho) | Depende de | Status |
 |---|---|---|---|---|
 | 0 · Plano | Chefe | este arquivo | — | ok |
-| 0.1 · Conexões | usuário + Chefe | token do Apify como segredo de rede (`api.apify.com`) ✔; @ e seguidores atuais | — | parcial: falta o @ |
+| 0.1 · Conexões | usuário + Chefe | token do Apify ✔ · orçamento ✔ (US$ 1 a 2/semana a partir de 04/01) · @ da marca e seguidores atuais · Metricool concluído | — | parcial: falta o @ e o Metricool |
 | 0.2 · Onboarding mínimo da marca | usuário + Chefe | `00-marca/` (perguntas 1, 2, 4, 5, 6) | — | pendente |
 | 1a · Mapa de players | `analista-tendencias` (Modo A) | `01-referencias/tendencias/2026-12-2X_consorcio-poa_mapa-players.md` | 0.1 | aguardando |
 | 1b · Radares ∥ | `analista-tendencias` ×3: B Instagram ∥ C YouTube ∥ D Busca | `01-referencias/tendencias/..._radar-instagram.md`, `_radar-youtube.md`, `_radar-busca.md` + fila em `06-ciclo/dados-brutos/` | 1a (B); C e D podem rodar já | aguardando |
 | 1c · Engenharia reversa ∥ | `engenheiro-reverso` ×2 a 3 lotes de até 5 peças | `01-referencias/engenharia-reversa/..._engenharia-reversa.md` | 1b | aguardando |
 | 1d · Síntese e moldes | `engenheiro-reverso` | `01-referencias/engenharia-reversa/..._consorcio-poa_sintese-padroes.md` (M-01...) | 1c | aguardando |
-| 1e · Linha de base própria | `analista-tendencias` (Modo E) | radar da conta da marca | 0.1 | aguardando |
+| 1e · Auditoria da conta própria | `analista-dados` (Modo Auditoria de Conteúdo do Instagram próprio) → `engenheiro-reverso` (top 3 e bottom 3) | `06-ciclo/relatorios/..._instagram-proprio_auditoria-conteudo.md` | 0.1 | aguardando |
 | 2a · Mensagem | `estrategista-mensagens` | pilares de conteúdo + ângulos de crescimento | 1d + 0.2 | aguardando |
 | 2b · Direção ∥ | `diretor-conteudo` (pautas de Reels, 2 semanas) ∥ `diretor-copy` (carrosséis) ∥ `diretor-marca` (guia visual) | `03-video/planejamento/`, `02-criacao/planejamento/` | 2a | aguardando |
 | 2c · Produção ∥ | `editor-video` ∥ `copywriter` → `criador-criativos` | `03-video/rascunhos/`, `02-criacao/rascunhos/` | 2b | aguardando |
@@ -68,9 +68,47 @@ status: interno
 - 3 carrosséis por semana;
 - stories diários com caixa de perguntas.
 
-### Teto de gasto de coleta (Apify) [PENDENTE: aprovar]
-- Proposta: até **US$ 3 por rodada semanal**. Estimativa: ~450 reels a US$ 0,0026 cada, mais perfis. Transcrição e decupagem rodam localmente, sem custo.
-- O crédito gratuito mensal do Apify cobre poucas rodadas. Para rodar toda semana, deve ser preciso o plano pago de entrada. [VERIFICAR preço no site do Apify]
+### Orçamento de coleta (Apify) · definido pelo usuário em 2026-12-20
+- **Regra:** gastar só a partir de **04/01/2027**, entre **US$ 1 e US$ 2 por semana**, dentro do crédito gratuito de **US$ 5 por ciclo** do Apify.
+  - Trava automática em `ferramentas/config.json`: início 04/01, limite semanal de US$ 2, reserva de US$ 0,30 por ciclo.
+  - Registro de cada execução em `06-ciclo/dados-brutos/gastos-apify.csv`.
+- **Ciclos do Apify:** o atual vai de 09/12 a 08/01 (usado até agora: US$ 0,022). O próximo vai de 09/01 a 08/02. O crédito não acumula.
+- **Estimativas** (preço por evento: reel US$ 0,0026; início de execução US$ 0,001):
+
+| Rodada | O que coleta | Custo estimado | Ciclo do Apify |
+|---|---|---|---|
+| 04/01 (completa) | perfis de 15 a 20 contas, 30 reels de 12 contas, 15 posts de 12 contas, 30 reels da conta da marca | US$ 1,50 a 2,00 | 09/12 a 08/01 (crédito que expiraria) |
+| 11/01, 18/01, 25/01 e 01/02 (incrementais) | só posts dos últimos 7 dias das mesmas contas, mais 1 ou 2 contas novas | US$ 0,30 a 0,80 cada | 09/01 a 08/02 |
+| **Total até 08/02** | | **US$ 3 a 5** | dentro do plano gratuito |
+
+- Transcrição, decupagem de vídeo, YouTube e busca no Google (WebSearch) não custam nada.
+
+## Rotina semanal (a partir de 04/01/2027)
+
+| Quando | Quem | O que acontece | Sua parte |
+|---|---|---|---|
+| Segunda, manhã | Chefe e agentes | coleta (Apify + Instagram da marca) → radar → engenharia reversa de 3 a 5 destaques → auditoria dos seus posts (o que entregou e o que não entregou) → retrospectiva → pautas da semana (5 a 7 reels e 3 carrosséis) → auditor-qualidade | nada |
+| Segunda, fim do dia | Chefe → você | resumo de 5 linhas + roteiros aprovados pelo auditor em `aprovados/` | ler e ajustar as pautas (10 min) |
+| Terça ou quarta | você | gravação em lote dos reels (1 a 2 horas) | gravar |
+| Terça a domingo | você (ou agendamento) | publicação diária. Se usar agendamento via Metricool, o Chefe pede `[APROVAR]` uma vez por lote, com a lista de posts e horários | postar ou aprovar o lote |
+| Diário (opcional) | `social-seller` | roteiros de resposta para comentários e Direct | responder |
+| Domingo 11/01 | Chefe → você | revisão da meta com dados reais: se 10 mil não fechar, o Chefe propõe meta revisada | decidir |
+
+A segunda-feira pode rodar sozinha como tarefa agendada do Claude, que dispara a rotina e deixa o resumo pronto. [PENDENTE: o usuário decidir se agenda]
+
+## Onde entra a aprovação do usuário
+
+| Precisa de `[APROVAR]` explícito | Não precisa (a agência faz e informa) |
+|---|---|
+| Publicar ou agendar posts, ativar automação de Direct, disparar mensagens | Pesquisa, radar, engenharia reversa, análises e relatórios |
+| Gasto acima do orçamento definido (US$ 2/semana) ou qualquer ferramenta paga nova | Coleta no Apify dentro do orçamento, que a trava automática garante |
+| Mudanças no DNA da marca (`00-marca/`) | Roteiros, carrosséis e rascunhos (passam pelo `auditor-qualidade` antes de chegar a você) |
+| Mudar a meta ou o prazo | Ajustes de pauta dentro da linha aprovada |
+
+## Conexão com o Instagram da marca (para auditar os próprios posts)
+1. **Recomendado: Metricool.** A conexão já foi iniciada e falta concluir. Conclua em claude.ai, nos conectores; dentro do Metricool, vincule o Instagram profissional da marca. Traz alcance, salvamentos, compartilhamentos, seguidores ganhos por post e cidades do público, e permite agendar. [VERIFICAR se o plano do Metricool libera o conector]
+2. **Alternativa gratuita e mais técnica:** token da API oficial da Meta (app no developers.facebook.com, permissões de insights), salvo como segredo de rede.
+3. **Mínimo, já funcionando:** dados públicos do perfil via Apify (views, curtidas, comentários), cerca de US$ 0,08 por 30 posts, a partir de 04/01.
 
 ## Pedidos de aprovação e execuções
 | Data/hora | Ação | Aprovado pelo usuário? | Resultado da ferramenta |
@@ -83,6 +121,7 @@ status: interno
 | 2026-12-20 | Validação ponta a ponta: `apify/instagram-reel-scraper` (5 reels de @carolconsorcioporto, teto US$ 0,10) → `ranquear.py` → `decupar_video.py` | leitura dentro de teto de teste | SUCCEEDED · custo US$ 0,001 · views, curtidas, comentários, duração e `videoUrl` ok · decupagem com transcrição, cortes e mosaicos ok |
 
 ## Próximos passos
-1. Usuário: informar @ e seguidores atuais; aprovar o plano e o teto de coleta (token do Apify já salvo).
-2. Chefe: disparar 1a (Modo A) e, em paralelo, 1b-C (YouTube) e 1b-D (Busca), que já rodam sem o token.
+1. Usuário: informar @ e seguidores atuais; concluir a conexão do Metricool; trazer a lista de agentes da Fase 1.
+2. Até 03/01, sem gasto: estrutura pronta; podem rodar os radares grátis (YouTube e busca no Google) e o onboarding da marca.
 3. Em paralelo, onboarding mínimo de `00-marca/`.
+4. 04/01: primeira rodada completa (fases 1a a 1e).

@@ -174,6 +174,46 @@ Marque `[VERIFICAR com a administradora parceira]` qualquer regra específica do
 4. **Biblioteca de moldes:** 5 a 10 moldes numerados (M-01, M-02...), cada um com esqueleto, exemplo de origem (link), métrica que ele tende a mover e as versões da marca.
 5. **Sem evidência suficiente:** o que ainda é palpite e qual coleta resolveria.
 
+## Parte F · Conta própria: o que entrega e o que não entrega
+
+### F1. Fontes, da mais completa para a mais simples
+
+| Nível | Fonte | Traz |
+|---|---|---|
+| 1 | Metricool (conector) ou API oficial da Meta | alcance, % de não seguidores, views, tempo médio assistido, salvamentos, compartilhamentos, seguidores ganhos por post, cidades do público |
+| 2 | Export manual do Painel Profissional ou do Meta Business Suite (CSV em `06-ciclo/dados-brutos/`) | o mesmo, sem automação |
+| 3 | Dados públicos via Apify (o mesmo coletor dos concorrentes) | views, curtidas, comentários, compartilhamentos e duração; **sem** alcance, salvamentos e seguidores por post |
+
+Declare no relatório qual nível foi usado. No nível 3, as linhas que dependem de dados privados ficam "não disponível".
+
+### F2. Régua
+
+Compare cada post com a **mediana da própria conta no mesmo formato** (reel com reel, carrossel com carrossel), nos últimos 30 posts. Use o mesmo múltiplo da Parte A:
+- **≥ 1,5x:** entregou;
+- **0,67x a 1,5x:** normal;
+- **< 0,67x:** não entregou.
+
+Posts com menos de 3 dias ficam fora.
+
+### F3. Árvore de diagnóstico (por post que não entregou, ou que entregou só em parte)
+
+| Sintoma | Causa mais provável | O que olhar | Ação |
+|---|---|---|---|
+| Views baixas (< 0,67x) | Gancho ou tema não seguraram os 3 primeiros segundos | Mosaico do gancho, primeira frase, texto na tela | Trocar o gancho por um molde M-xx com múltiplo alto |
+| Views ok, tempo médio assistido < 40% da duração | Meio arrastado, promessa demorou a ser paga | Estrutura em blocos, cortes por minuto | Cortar introdução, antecipar o payoff, editar mais rápido |
+| Views ok, poucos compartilhamentos e salvamentos | Sem utilidade nem identificação | Promessa e tema | Dar um número, uma simulação, uma lista, uma situação que a pessoa queira mandar para alguém |
+| Alcance bom, poucos seguidores ganhos | Nada promete continuidade | CTA, bio, existência de série | Série numerada, CTA de seguir com motivo, bio com tese clara |
+| Alcance quase todo em seguidores (% de não seguidores baixa) | Pouca descoberta | Tema, áudio, palavras-chave na legenda e no texto na tela | Temas com demanda do radar de busca, palavras-chave locais, áudio em alta |
+| Muitos comentários, pouca venda ou DM | Isca de palavra-chave sem oferta clara, ou público errado | Comentários, cidade do público | Ajustar a oferta do Direct e o recorte geográfico |
+| Público fora de Porto Alegre e região metropolitana | Tema genérico demais | Cidades do público (nível 1) | Referências locais (bairros, preços, situações da região) |
+
+### F4. Saída
+
+- **Placar do período:** posts por formato, mediana de views e de alcance, seguidores ganhos, % de não seguidores, top 3 e bottom 3.
+- **Tabela por post:** data, formato, tema, gancho, múltiplo, métrica de destaque, diagnóstico (F3), ação.
+- **O que fazer mais / o que parar de fazer:** no máximo 3 itens cada, com evidência.
+- **Fila para o `engenheiro-reverso`:** top 3 (por que funcionou e como repetir) e bottom 3 (por que não funcionou, comparando com o molde vencedor mais parecido).
+
 ## Ética e limites
 
 - Coleta automatizada por serviços de terceiros pode contrariar os termos de uso das plataformas. Mantenha volume baixo e focado (dezenas de contas, não milhares). Prefira a API oficial quando ela entregar o dado. Nunca use login ou senha da conta da marca para coletar.

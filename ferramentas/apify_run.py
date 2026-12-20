@@ -14,8 +14,13 @@ Credencial
   ambiente e o proxy o injeta nas chamadas a api.apify.com: o script não precisa
   ver o token. Fora da nuvem, defina a variável APIFY_TOKEN.
 
-Proteções
-  --teto-usd       limite de gasto por execução (maxTotalChargeUsd do Apify). Padrão 1.00.
+Proteções (orçamento em ferramentas/config.json; mudar exige aprovação do usuário)
+  - Nenhuma execução antes de "inicio_gastos", exceto com --teste (teto até US$ 0,10).
+  - Bloqueia se (gasto da semana ISO + teto desta execução) passar do "limite_semanal_usd".
+  - Bloqueia se (uso do ciclo mensal do Apify + teto) passar do limite do plano menos a reserva.
+  - Registra toda execução em 06-ciclo/dados-brutos/gastos-apify.csv com o custo real.
+  --teto-usd       limite de gasto por execução (maxTotalChargeUsd do Apify). Padrão do config.
+  --checar         só mostra o orçamento disponível e sai (não gasta nada).
   --max-itens      corta o dataset baixado (padrão 500).
   Anonimização     por padrão remove identificadores de quem comenta (LGPD). Use
                    --manter-comentaristas só se houver motivo documentado.
@@ -39,6 +44,8 @@ import urllib.request
 API = "https://api.apify.com/v2"
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SAIDA_PADRAO = os.path.join(RAIZ, "06-ciclo", "dados-brutos")
+CONFIG = json.load(open(os.path.join(RAIZ, "ferramentas", "config.json"), encoding="utf-8"))["apify"]
+REGISTRO = os.path.join(RAIZ, CONFIG["registro_gastos"])
 
 # chaves de listas de comentários e campos que identificam quem comentou
 CHAVES_COMENTARIOS = {"latestComments", "comments", "replies", "topComments", "commentsData"}
@@ -87,19 +94,96 @@ def anonimizar(obj):
     return novo
 
 
+def semana_iso(d):
+    a, w, _ = d.isocalendar()
+    return f"{a}-W{w:02d}"
+
+
+def gasto_da_semana(semana):
+    if not os.path.exists(REGISTRO):
+        return 0.0
+    import csv
+    with open(REGISTRO, encoding="utf-8") as f:
+        return sum(float(r["custo_usd"] or 0) for r in csv.DictReader(f) if r["semana_iso"] == semana)
+
+
+def orcamento():
+    lim = _req("GET", "/users/me/limits")["data"]
+    hoje = dt.date.today()
+    sem = semana_iso(hoje)
+    plano = (lim.get("limits") or {}).get("maxMonthlyUsageUsd")
+    usado = (lim.get("current") or {}).get("monthlyUsageUsd") or 0.0
+    ciclo = lim.get("monthlyUsageCycle") or {}
+    return {"hoje": hoje.isoformat(), "semana_iso": sem,
+            "gasto_semana_usd": round(gasto_da_semana(sem), 4), "limite_semanal_usd": CONFIG["limite_semanal_usd"],
+            "ciclo_apify": f"{(ciclo.get('startAt') or '')[:10]} a {(ciclo.get('endAt') or '')[:10]}",
+            "usado_no_ciclo_usd": round(usado, 4), "limite_do_plano_usd": plano,
+            "disponivel_no_ciclo_usd": round(plano - usado, 4) if plano is not None else None,
+            "inicio_gastos": CONFIG["inicio_gastos"]}
+
+
+def checa_orcamento(teto, teste):
+    o = orcamento()
+    motivos = []
+    if teste:
+        if teto > CONFIG["teto_maximo_teste_usd"]:
+            motivos.append(f"modo teste aceita teto de até US$ {CONFIG['teto_maximo_teste_usd']:.2f}")
+    elif o["hoje"] < CONFIG["inicio_gastos"]:
+        motivos.append(f"gastos só a partir de {CONFIG['inicio_gastos']} (use --teste para validação de até US$ {CONFIG['teto_maximo_teste_usd']:.2f})")
+    if o["gasto_semana_usd"] + teto > CONFIG["limite_semanal_usd"] + 1e-9:
+        motivos.append(f"semana {o['semana_iso']}: já gastou US$ {o['gasto_semana_usd']:.3f}; com este teto passaria de US$ {CONFIG['limite_semanal_usd']:.2f}")
+    if o["disponivel_no_ciclo_usd"] is not None and teto > o["disponivel_no_ciclo_usd"] - CONFIG["reserva_minima_ciclo_usd"]:
+        motivos.append(f"ciclo do Apify ({o['ciclo_apify']}): disponível US$ {o['disponivel_no_ciclo_usd']:.3f}, reserva mínima US$ {CONFIG['reserva_minima_ciclo_usd']:.2f}")
+    return o, motivos
+
+
+def custo_real(run_id):
+    time.sleep(3)
+    run = _req("GET", f"/actor-runs/{run_id}")["data"]
+    custo = run.get("usageTotalUsd")
+    if not custo:
+        eventos = ((run.get("pricingInfo") or {}).get("pricingPerEvent") or {}).get("actorChargeEvents") or {}
+        custo = sum(n * (eventos.get(ev, {}).get("eventPriceUsd") or 0)
+                    for ev, n in (run.get("chargedEventCounts") or {}).items())
+    return round(float(custo or 0), 4)
+
+
+def registra(actor, slug, run_id, itens, custo, teto, modo):
+    novo = not os.path.exists(REGISTRO)
+    with open(REGISTRO, "a", encoding="utf-8") as f:
+        if novo:
+            f.write("data,semana_iso,actor,slug,run_id,itens,custo_usd,teto_usd,modo\n")
+        hoje = dt.date.today()
+        f.write(f"{hoje.isoformat()},{semana_iso(hoje)},{actor},{slug},{run_id},{itens},{custo},{teto:.2f},{modo}\n")
+
+
 def main():
     ap = argparse.ArgumentParser(description="Roda um Actor do Apify e salva o dataset em 06-ciclo/dados-brutos/.")
-    ap.add_argument("actor", help="ex.: apify/instagram-reel-scraper")
-    g = ap.add_mutually_exclusive_group(required=True)
+    ap.add_argument("actor", nargs="?", help="ex.: apify/instagram-reel-scraper")
+    g = ap.add_mutually_exclusive_group()
     g.add_argument("--input", help="JSON de entrada do Actor")
     g.add_argument("--input-file", help="arquivo com o JSON de entrada")
-    ap.add_argument("--slug", required=True, help="tema curto, sem acentos (ex.: concorrentes-poa)")
-    ap.add_argument("--teto-usd", type=float, default=1.00, help="gasto máximo desta execução (padrão 1.00)")
+    ap.add_argument("--slug", help="tema curto, sem acentos (ex.: concorrentes-poa)")
+    ap.add_argument("--teto-usd", type=float, default=CONFIG["teto_padrao_execucao_usd"],
+                    help="gasto máximo desta execução (padrão do config)")
+    ap.add_argument("--teste", action="store_true", help="execução de validação (teto até US$ 0,10, permitida antes do início)")
+    ap.add_argument("--checar", action="store_true", help="só mostra o orçamento e sai")
     ap.add_argument("--max-itens", type=int, default=500)
     ap.add_argument("--espera-max", type=int, default=900, help="segundos máximos de espera (padrão 900)")
     ap.add_argument("--saida", default=SAIDA_PADRAO)
     ap.add_argument("--manter-comentaristas", action="store_true")
     a = ap.parse_args()
+
+    orc, motivos = checa_orcamento(a.teto_usd, a.teste)
+    if a.checar:
+        print(json.dumps({**orc, "bloqueios_para_este_teto": motivos, "teto_testado_usd": a.teto_usd},
+                         ensure_ascii=False, indent=1))
+        return
+    if not (a.actor and a.slug and (a.input or a.input_file)):
+        ap.error("informe actor, --slug e --input ou --input-file")
+    if motivos:
+        sys.exit("[BLOQUEADO PELO ORÇAMENTO] " + " · ".join(motivos) +
+                 ". Mudar limites exige aprovação do usuário (ferramentas/config.json).")
 
     entrada = json.loads(a.input) if a.input else json.load(open(a.input_file, encoding="utf-8"))
     actor_id = a.actor.replace("/", "~")
@@ -138,7 +222,8 @@ def main():
     with open(caminho, "w", encoding="utf-8") as f:
         json.dump(itens, f, ensure_ascii=False, indent=1)
 
-    custo = run.get("usageTotalUsd") or (run.get("stats") or {}).get("computeUnits")
+    custo = custo_real(run_id)
+    registra(a.actor, a.slug, run_id, len(itens), custo, a.teto_usd, "teste" if a.teste else "producao")
     print(json.dumps({"arquivo": os.path.relpath(caminho, RAIZ), "itens": len(itens),
                       "status": status, "custo_usd": custo, "run_id": run_id}, ensure_ascii=False))
 

@@ -401,7 +401,7 @@ Antes de usar um conector, confirme que ele está conectado. Se falhar, avise o 
 
 | Conector / ferramenta | Estado | Uso na agência |
 |---|---|---|
-| **Apify** (MCP) | conectado · plano gratuito | O MCP só roda os atores genéricos (`rag-web-browser`, `web-fetch`, `screenshot-url`). Os atores de Instagram rodam pela API, com o token salvo como segredo de rede (`api.apify.com`) e o `ferramentas/apify_run.py`. |
+| **Apify** (MCP + API) | conectado · plano gratuito: US$ 5 por ciclo (ciclo atual 09/12 a 08/01; renova todo dia 9) | O MCP só roda os atores genéricos (`rag-web-browser`, `web-fetch`, `screenshot-url`). Os atores de Instagram rodam pela API, com o token salvo como segredo de rede (`api.apify.com`) e o `ferramentas/apify_run.py`. **Orçamento definido pelo usuário em `ferramentas/config.json`:** gastos a partir de 04/01/2027, até US$ 2 por semana; o script bloqueia o que passar disso e registra tudo em `06-ciclo/dados-brutos/gastos-apify.csv`. Mudar o orçamento exige aprovação do usuário. |
 | **yt-dlp** (local) | instalado | Busca e métricas públicas do YouTube sem chave. |
 | **faster-whisper + ffmpeg** (local) | instalados | Transcrição e decupagem de vídeos (`ferramentas/decupar_video.py`). |
 | **Supermetrics** (MCP) | conectado · **teste gratuito expirado em 2026-12-07** | Com plano pago: Instagram Insights da conta própria (`data_query`, ds `IGI`) e dados públicos de concorrentes (`instagram_profile_lookup`, via API oficial da Meta). |
@@ -409,6 +409,7 @@ Antes de usar um conector, confirme que ele está conectado. Se falhar, avise o 
 | **Similarweb** (MCP) | conectado · consome créditos | Tráfego de sites de concorrentes. Baixa prioridade para crescimento no Instagram. |
 | **Klaviyo**, **Google Drive** (MCP) | conectados | E-mail (fora do escopo orgânico atual) e arquivos. |
 | **HubSpot** (MCP) | falha de autenticação | Reconectar se for usar CRM. |
+| **Metricool** (MCP) | conexão iniciada, não concluída | Caminho recomendado para o Instagram da marca: métricas privadas por post (alcance, salvamentos, compartilhamentos, seguidores ganhos) e agendamento de posts (agendar exige `[APROVAR]`). [VERIFICAR se o plano do Metricool libera o acesso via conector] |
 | **Instagram da marca** | não conectado | Para métricas privadas (alcance, salvamentos, seguidores por post): export do Painel Profissional, token da API oficial da Meta ou Supermetrics pago. |
 
 ---

@@ -59,6 +59,15 @@ Você não opina sobre por que algo funcionou: isso é do `engenheiro-reverso`. 
 | Mediana de um canal do YouTube | `python3 -m yt_dlp --flat-playlist -J --playlist-end 30 "https://www.youtube.com/@<canal>/shorts"` (e `/videos`) |
 | Ranking e fila | `python3 ferramentas/ranquear.py <jsons> --perfis <perfis.json> --md <saida.md> --csv <saida.csv> --fila <fila.json>` |
 
+**Orçamento (automático):** o `apify_run.py` lê `ferramentas/config.json` e **bloqueia** execuções:
+- antes da data de início;
+- acima do limite semanal;
+- quando passariam do crédito do ciclo do Apify.
+
+Antes de coletar, rode `python3 ferramentas/apify_run.py --checar --teto-usd <teto>`. Se aparecer `[BLOQUEADO PELO ORÇAMENTO]`, não tente contornar: reduza o escopo ou registre no handoff. Todo gasto fica em `06-ciclo/dados-brutos/gastos-apify.csv`.
+
+**Coleta incremental (semanas seguintes à primeira):** passe `"onlyPostsNewerThan": "<data de 7 dias atrás, AAAA-MM-DD>"` e rode o `ranquear.py` sobre **todos** os arquivos da mesma lista de contas (os antigos e o novo). Ele remove duplicados pelo link, e a mediana de cada conta continua com 20 a 30 posts. Com isso a rodada semanal custa uma fração da primeira.
+
 Se o `apify_run.py` responder 401/403, **pare a coleta do Instagram**, siga com YouTube e busca e registre no handoff: "token do Apify ausente". Nunca tente outro caminho de coleta do Instagram (login, scraping direto, user-agent falso).
 
 ## Processo de Execução
