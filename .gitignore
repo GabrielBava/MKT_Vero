@@ -4,3 +4,4 @@
 **/midia/*.wav
 __pycache__/
 *.pyc
+**/midia/*.mp3

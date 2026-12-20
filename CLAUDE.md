@@ -143,7 +143,7 @@ CHEFE DE MARKETING · Agente 01 (thread principal · este CLAUDE.md)
 ├── dados-brutos/midia/         vídeos, áudios e frames baixados para estudo (fora do git)
 ├── diretrizes-vigentes.md      (arquivo vivo)
 └── registro-hipoteses.md       (arquivo vivo)
-ferramentas/                    scripts: apify_run.py · ranquear.py · decupar_video.py · video_narrado.py
+ferramentas/                    scripts: apify_run.py · ranquear.py · decupar_video.py · narrar_elevenlabs.py · video_liquid_glass.py · video_narrado.py
 .claude/
 ├── agents/   29 sub-agentes
 └── skills/   9 skills
@@ -409,9 +409,9 @@ Antes de usar um conector, confirme que ele está conectado. Se falhar, avise o 
 | **Similarweb** (MCP) | conectado · consome créditos | Tráfego de sites de concorrentes. Baixa prioridade para crescimento no Instagram. |
 | **Klaviyo**, **Google Drive** (MCP) | conectados | E-mail (fora do escopo orgânico atual) e arquivos. |
 | **HubSpot** (MCP) | falha de autenticação | Reconectar se for usar CRM. |
-| **Metricool** (MCP) | **conectado** · marca "Vero Consórcios" (Instagram @veroconsorcios e canal do YouTube); em 2026-12-20 a conta ainda não tinha posts | Métricas privadas por post do Instagram (alcance, salvamentos, compartilhamentos, seguidores ganhos, retenção e pulo dos reels), evolução de seguidores e concorrentes cadastrados no app do Metricool (curtidas, comentários e engajamento; sem views). Agendamento com `createScheduledPost` (exige `[APROVAR]`; precisa de URL pública da mídia). |
-| **HeyGen** (MCP) | **conectado** · plano Free (3 vídeos por mês, renova dia 31) · voz clonada "Gabriel Bavaresco" e avatar "Gabriel Bavaresco" (8 visuais) | Narração com a voz clonada (`create_speech` com tempo por palavra) para vídeos sem rosto renderizados pelo `ferramentas/video_narrado.py`; vídeos com o avatar (gastam a cota do plano, só com OK do usuário). |
-| **ElevenLabs** (plugin) | plugin instalado no projeto (`.claude/settings.json`) · **MCP não autenticado**: o login pelo navegador não roda em sessão na nuvem | Alternativa de voz clonada. Para usar: conectar como conector em claude.ai (Configurações → Conectores) ou salvar a chave de API como segredo de rede do ambiente para `api.elevenlabs.io` (cabeçalho `xi-api-key`). |
+| **Metricool** (MCP) | **conectado** · marca "Vero Consórcios" (Instagram @veroconsorcios e canal do YouTube) · conectado em 2026-12-20; na mesma noite ainda mostrava tudo zerado (o usuário informa 18 posts, 1 seguidor, 1 seguindo): sincronização pendente · nenhum concorrente cadastrado (cadastro só pelo app; o MCP não cadastra) | Métricas privadas por post do Instagram (alcance, salvamentos, compartilhamentos, seguidores ganhos, retenção e pulo dos reels), evolução de seguidores e concorrentes cadastrados no app do Metricool (curtidas, comentários e engajamento; sem views). Agendamento com `createScheduledPost` (exige `[APROVAR]`; precisa de URL pública da mídia). |
+| **HeyGen** (MCP) | **conectado** · plano Free (3 vídeos por mês, renova dia 31) · voz clonada "Gabriel Bavaresco" e avatar "Gabriel Bavaresco" (8 visuais) | Voz alternativa (`create_speech` com tempo por palavra); vídeos com o avatar (gastam a cota do plano, só com OK do usuário). |
+| **ElevenLabs** (conector claude.ai + API) | **conectado** · plano Starter (30 mil caracteres por mês) · voz clonada "Gabriel Bavaresco" `qygb11ioNi58ktgX62ge`, a voz do agente "Consultor Vero Consórcios" · chave de API salva como segredo de rede do ambiente (`api.elevenlabs.io`, `xi-api-key`), com permissão de text-to-speech (sem listar vozes nem ler a assinatura) · o MCP do plugin do projeto segue sem login (não precisa) | **Voz padrão dos reels sem rosto:** `ferramentas/narrar_elevenlabs.py` (eleven_v3, com tempo por palavra) → `ferramentas/video_liquid_glass.py`. Conector: uso do plano, vozes e o agente. |
 | **Instagram da marca** | conectado **via Metricool** (@veroconsorcios) | Métricas privadas por post chegam pelo Metricool. Sem ele: export do Painel Profissional ou token da API oficial da Meta. |
 
 ---

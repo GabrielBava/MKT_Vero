@@ -18,7 +18,7 @@ status: interno
 | **Seus posts, dados privados:** alcance, % de não seguidores, salvamentos, compartilhamentos, seguidores ganhos por post, tempo assistido, cidades do público, melhores horários | Instagram da marca | **Metricool** (conector) | ⚠ conexão iniciada, não concluída | concluir em claude.ai → Conectores; no Metricool, vincular o Instagram **profissional**; depois adicionar o conector à tarefa agendada |
 | Volume de busca por palavra-chave (números) | Google Ads / Ahrefs | Supermetrics ou Ahrefs pagos | ✘ (sem plano) | nada por enquanto: usamos perguntas e sugestões do Google, sem volume |
 | Troca de arquivos (vídeos brutos e finais) | Google Drive | conector Google Drive | ✔ conectado | criar a pasta "VERO · Agência" e dizer o nome |
-| Voz clonada | ElevenLabs | conector ElevenLabs ou chave de API | ⚠ conexão iniciada, não concluída | decidir se vai usar (seção 4) |
+| Voz clonada | ElevenLabs (voz do Consultor Vero) | conector ElevenLabs + chave de API como segredo de rede | ✔ conectado em 2026-12-20 | `ferramentas/narrar_elevenlabs.py` gera a narração com tempo por palavra |
 | Avatar em vídeo | HeyGen ou similar | chave de API (não há conector no diretório) | ✘ | decidir se vai usar (seção 4) |
 
 ## 2. Como nasce e é publicado um REEL
@@ -49,7 +49,7 @@ status: interno
 
 | Item | Ferramenta | Como entra | Observações |
 |---|---|---|---|
-| Sua voz | **HeyGen (em uso)**: voz clonada "Gabriel Bavaresco" já pronta, gera narração com tempo por palavra · ElevenLabs como alternativa | a agência gera a narração dos roteiros sem rosto e renderiza o vídeo localmente | HeyGen conectado em 2026-12-20 (plano Free). ElevenLabs: plugin instalado, mas o login pelo navegador não roda na nuvem; conectar em claude.ai → Conectores ou salvar a chave de API (`api.elevenlabs.io`, cabeçalho `xi-api-key`) |
+| Sua voz | **ElevenLabs (em uso)**: voz clonada do agente "Consultor Vero Consórcios" (`qygb11ioNi58ktgX62ge`), modelo eleven_v3 · HeyGen como alternativa (voz "Gabriel Bavaresco") | a agência gera a narração dos roteiros sem rosto e renderiza o vídeo localmente no visual Liquid Glass do site (`ferramentas/video_liquid_glass.py`) | ElevenLabs conectado em 2026-12-20 (plano Starter, 30 mil caracteres por mês; ~730 por reel de 45 s). HeyGen conectado (plano Free) |
 | Seu avatar | HeyGen: avatar "Gabriel Bavaresco" com 8 visuais já criado | vídeo com seu rosto falando o roteiro (`create_video_from_avatar`) | plano Free: 3 vídeos por mês; cada um só com o seu OK |
 | Edição fina | CapCut (manual, opcional) | ajustes finos em vídeos com rosto ou trilha do app | não tem conector nem API; a agência entrega o roteiro e o SRT das legendas |
 | Rótulo | Instagram | conteúdo realista gerado por IA deve receber o rótulo de IA do Instagram | obrigatório pelas regras da Meta |

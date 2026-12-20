@@ -45,17 +45,20 @@ Escolhido (controle): **#1**. Motivo: abre com especificidade (três) e já cump
     {"tipo": "topico", "inicio": "Segundo, o lance embutido", "numero": "2/3", "texto": "LANCE EMBUTIDO", "sub": "Usa parte do seu próprio crédito"},
     {"tipo": "barra", "inicio": "Numa carta de duzentos mil", "total": "Carta de R$ 200 mil", "parte_pct": 25, "parte_rotulo": "lance embutido (R$ 50 mil)", "resto_rotulo": "crédito que você recebe (R$ 150 mil)", "nota": "Exemplo ilustrativo", "divisao_inicio": "vinte e cinco", "resto_inicio": "Você recebe"},
     {"tipo": "alerta", "inicio": "O limite é da", "texto": "Limite definido pela administradora"},
-    {"tipo": "topico", "inicio": "Terceiro, o lance fidelidade", "numero": "3/3", "texto": "LANCE FIDELIDADE", "sub": "Nem toda administradora oferece"},
+    {"tipo": "topico", "inicio": "Terceiro, o lance fidelidade", "numero": "3/3", "texto": "LANCE FIDELIDADE", "sub": "Nem toda administradora oferece", "apoio": "Em geral, conta o histórico de pagamento", "apoio_inicio": "Em geral"},
     {"tipo": "alerta", "inicio": "Confirme com a sua", "texto": "Regra varia: confirme na administradora"},
     {"tipo": "cta", "inicio": "Segue o perfil pra ver", "texto": "Segue pra próxima parte", "sub": "Série Lances, parte 1"}
   ],
   "aviso_rodape": "Regras variam conforme a administradora e o grupo. Lance não garante contemplação.",
   "legenda_post": "Lance fixo, embutido e fidelidade: o que cada um é e como funciona. Valores do vídeo são exemplos ilustrativos; as regras variam conforme a administradora e o grupo, e lance não garante contemplação. Segue o perfil para ver a próxima parte da Série Lances.",
-  "capa": "Os 3 lances do consórcio"
+  "capa": "Os 3 lances do consórcio",
+  "legenda_trocas": {"Três tipos": "3 tipos", "vinte por cento": "20%", "duzentos mil": "R$ 200 mil", "vinte e cinco por cento": "25%", "cinquenta mil": "R$ 50 mil", "cento e cinquenta mil": "R$ 150 mil", "parte um": "parte 1"}
 }
 ```
 
 Sincronia (Chefe, 2026-12-20): na cena "barra", `divisao_inicio` e `resto_inicio` marcam a palavra em que a barra se divide e em que aparece o crédito recebido. Só ajuste de render; texto não mudou.
+
+Ajustes para o modelo Liquid Glass (Chefe, 2026-12-20): `legenda_trocas` mostra na legenda os números falados por extenso em algarismos (a fala não muda). No 3º tópico, `apoio` + `apoio_inicio` acrescentam na tela a linha "Em geral, conta o histórico de pagamento", que repete o que a narração diz nesse trecho. Os dois ajustes passam pela auditoria junto com a peça.
 
 Contagem da fala: 119 palavras (alvo 95 a 120), cerca de 40 a 45 segundos em ritmo falado.
 

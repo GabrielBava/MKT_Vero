@@ -103,10 +103,11 @@ auditoria: pendente
 
 ## Vídeo sem rosto (narração com voz clonada)
 
-Quando a pauta pedir vídeo sem rosto (explicação de processo, regra, conta), entregue, além do roteiro A/V, um bloco ```json que o `ferramentas/video_narrado.py` renderiza direto:
+Quando a pauta pedir vídeo sem rosto (explicação de processo, regra, conta), entregue, além do roteiro A/V, um bloco ```json que o Chefe renderiza direto com o `ferramentas/video_liquid_glass.py` (visual Liquid Glass do site da Vero; o `video_narrado.py` é a versão neutra):
 - `texto_fala`: a fala completa, como será narrada (números por extenso, do jeito que se fala), 95 a 130 palavras para 40 a 50 s;
 - `cenas`: uma troca visual a cada 2 a 5 s. Cada cena tem `tipo` (`gancho`, `topico`, `numero`, `barra`, `alerta`, `cta`) e `inicio`, o trecho **literal e único** da fala em que ela entra, na ordem da fala. Campos de cada tipo em `ferramentas/README.md`;
-- `aviso_rodape` (fixo na tela), `legenda_post` e `capa`.
+- `aviso_rodape` (fixo na tela), `legenda_post` e `capa`;
+- opcionais: `legenda_trocas` (como a legenda mostra números falados por extenso, ex.: `{"duzentos mil": "R$ 200 mil"}`), `serie`, `partes`, `apoio` + `apoio_inicio` no tópico longo (mais de 5 s) e `rotulo` no alerta.
 
 Texto na tela com no máximo 8 palavras por cena. Valores de exemplo sempre com `"nota": "Exemplo ilustrativo"`. Exemplo completo: `03-video/rascunhos/2026-12-20_crescimento-organico-10k_reels_lances-sem-rosto-teste.md`.
 

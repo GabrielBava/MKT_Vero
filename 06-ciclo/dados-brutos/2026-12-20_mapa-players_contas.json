@@ -1,0 +1,218 @@
+[
+ {
+  "conta": "carolconsorcioporto",
+  "recorte": "poa",
+  "tipo": "consultor individual [VERIFICAR]",
+  "prioridade": 1,
+  "fonte": "06-ciclo/planos/2026-12-20_crescimento-organico-10k_plano.md (achado via Apify rag-web-browser e reels coletados em 20/12)",
+  "confianca": "media"
+ },
+ {
+  "conta": "edisonconsorcio",
+  "recorte": "poa",
+  "tipo": "consultor individual [VERIFICAR]",
+  "prioridade": 2,
+  "fonte": "06-ciclo/planos/2026-12-20_crescimento-organico-10k_plano.md (achado via Apify rag-web-browser em 20/12)",
+  "confianca": "media"
+ },
+ {
+  "conta": "mr.consorciopoa",
+  "recorte": "poa",
+  "tipo": "representante multimarcas",
+  "prioridade": 3,
+  "fonte": "https://www.instagram.com/mr.consorciopoa/",
+  "confianca": "alta"
+ },
+ {
+  "conta": "corsoconsorcios",
+  "recorte": "poa",
+  "tipo": "escritorio/corretora (cartas contempladas e consorcio)",
+  "prioridade": 4,
+  "fonte": "https://www.instagram.com/corsoconsorcios/",
+  "confianca": "alta"
+ },
+ {
+  "conta": "explicandoconsorcio",
+  "recorte": "brasil",
+  "tipo": "criador de conteudo / consultora",
+  "prioridade": 5,
+  "fonte": "https://www.instagram.com/explicandoconsorcio/",
+  "confianca": "media"
+ },
+ {
+  "conta": "contemplaconsorciosoficial",
+  "recorte": "brasil",
+  "tipo": "escritorio/corretora",
+  "prioridade": 6,
+  "fonte": "https://www.instagram.com/contemplaconsorciosoficial/",
+  "confianca": "media"
+ },
+ {
+  "conta": "fvlconsorcio",
+  "recorte": "brasil",
+  "tipo": "consultor/escritorio",
+  "prioridade": 7,
+  "fonte": "https://www.instagram.com/fvlconsorcio/",
+  "confianca": "media"
+ },
+ {
+  "conta": "elite.consorcio",
+  "recorte": "brasil",
+  "tipo": "consultor individual",
+  "prioridade": 8,
+  "fonte": "https://www.instagram.com/elite.consorcio/",
+  "confianca": "media"
+ },
+ {
+  "conta": "danilimaconsorcio",
+  "recorte": "brasil",
+  "tipo": "consultora individual",
+  "prioridade": 9,
+  "fonte": "https://www.instagram.com/danilimaconsorcio/",
+  "confianca": "media"
+ },
+ {
+  "conta": "hsconsorcios.floripa",
+  "recorte": "sc",
+  "tipo": "representante de 1 administradora (HS)",
+  "prioridade": 10,
+  "fonte": "https://www.instagram.com/hsconsorcios.floripa/",
+  "confianca": "alta"
+ },
+ {
+  "conta": "lanceconsorcio",
+  "recorte": "poa",
+  "tipo": "representante de 1 administradora (HS)",
+  "prioridade": 11,
+  "fonte": "https://www.instagram.com/lanceconsorcio/",
+  "confianca": "media"
+ },
+ {
+  "conta": "rafanoconsorcios",
+  "recorte": "sc",
+  "tipo": "representante autorizado",
+  "prioridade": 12,
+  "fonte": "https://www.instagram.com/rafanoconsorcios/",
+  "confianca": "media"
+ },
+ {
+  "conta": "fred.consorcios",
+  "recorte": "brasil",
+  "tipo": "consultor individual",
+  "prioridade": 13,
+  "fonte": "https://www.instagram.com/fred.consorcios/",
+  "confianca": "media"
+ },
+ {
+  "conta": "namoaconsorcios",
+  "recorte": "brasil",
+  "tipo": "representante multimarcas",
+  "prioridade": 14,
+  "fonte": "https://www.instagram.com/namoaconsorcios/",
+  "confianca": "media"
+ },
+ {
+  "conta": "cocitajai",
+  "recorte": "sc",
+  "tipo": "escritorio/corretora [VERIFICAR tipo]",
+  "prioridade": 15,
+  "fonte": "https://www.instagram.com/cocitajai/",
+  "confianca": "baixa"
+ },
+ {
+  "conta": "selectconsorciooficial",
+  "recorte": "brasil",
+  "tipo": "escritorio/corretora",
+  "prioridade": 16,
+  "fonte": "https://www.instagram.com/selectconsorciooficial/",
+  "confianca": "baixa"
+ },
+ {
+  "conta": "gregorioconsorcios",
+  "recorte": "brasil",
+  "tipo": "consultor/escritorio",
+  "prioridade": 17,
+  "fonte": "https://www.instagram.com/gregorioconsorcios/",
+  "confianca": "baixa"
+ },
+ {
+  "conta": "wrochaconsorcios",
+  "recorte": "brasil",
+  "tipo": "escritorio (cartas contempladas, Belo Horizonte/MG)",
+  "prioridade": 18,
+  "fonte": "https://www.instagram.com/wrochaconsorcios/",
+  "confianca": "media"
+ },
+ {
+  "conta": "pontzconsorcio",
+  "recorte": "brasil",
+  "tipo": "corretora autorizada Porto",
+  "prioridade": 19,
+  "fonte": "https://www.instagram.com/pontzconsorcio/",
+  "confianca": "media"
+ },
+ {
+  "conta": "heconconsorcios",
+  "recorte": "sc",
+  "tipo": "representante HS [VERIFICAR cidade]",
+  "prioridade": 20,
+  "fonte": "https://www.instagram.com/heconconsorcios/",
+  "confianca": "baixa"
+ },
+ {
+  "conta": "raconjoinville",
+  "recorte": "sc",
+  "tipo": "representante/filial Racon [VERIFICAR se e administradora]",
+  "prioridade": 21,
+  "fonte": "https://www.instagram.com/raconjoinville/",
+  "confianca": "baixa"
+ },
+ {
+  "conta": "simcon_joinville",
+  "recorte": "sc",
+  "tipo": "[VERIFICAR: representante ou administradora]",
+  "prioridade": 22,
+  "fonte": "https://www.instagram.com/simcon_joinville/",
+  "confianca": "baixa"
+ },
+ {
+  "conta": "simpalabc",
+  "recorte": "sc",
+  "tipo": "[VERIFICAR: representante ou filial de administradora]",
+  "prioridade": 23,
+  "fonte": "https://www.instagram.com/simpalabc/",
+  "confianca": "baixa"
+ },
+ {
+  "conta": "jsconsultoriaenegocioss",
+  "recorte": "sc",
+  "tipo": "representante autorizado Abracon [VERIFICAR cidade]",
+  "prioridade": 24,
+  "fonte": "https://www.instagram.com/jsconsultoriaenegocioss/",
+  "confianca": "baixa"
+ },
+ {
+  "conta": "projecaoconsorcios",
+  "recorte": "brasil",
+  "tipo": "consorcio imobiliario [VERIFICAR cidade e tipo]",
+  "prioridade": 25,
+  "fonte": "https://www.instagram.com/projecaoconsorcios/",
+  "confianca": "baixa"
+ },
+ {
+  "conta": "rede.consorciar",
+  "recorte": "brasil",
+  "tipo": "adjacente: marketplace que recruta representantes",
+  "prioridade": 26,
+  "fonte": "https://www.instagram.com/rede.consorciar/",
+  "confianca": "media"
+ },
+ {
+  "conta": "elciovieiraconsorcio",
+  "recorte": "brasil",
+  "tipo": "consultor individual [VERIFICAR existencia]",
+  "prioridade": 27,
+  "fonte": "https://hotmart.com/pt-br/marketplace/produtos/patrimonio-garantido/J101507680T",
+  "confianca": "baixa"
+ }
+]
