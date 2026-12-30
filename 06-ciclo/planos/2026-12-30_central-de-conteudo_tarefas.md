@@ -17,7 +17,7 @@ status: interno
 | ID | Tarefa | Prioridade | Prazo |
 |---|---|---|---|
 | V1 | Olhar a prévia do CRM e dizer o que mudar | Urgente | quando puder |
-| V2 | Confirmar se a prévia e a produção do CRM usam bancos separados na Vercel | Urgente | antes de subir o ramo |
+| V2 | Confirmar se a prévia e a produção do CRM usam bancos separados na Vercel | Urgente | antes de ligar o deploy do ramo |
 | V3 | Decidir se os repositórios MKT_Vero e CRM continuam públicos | Urgente | agora |
 | V4 | Validar as 8 pautas novas (P-025 a P-032) | Alta | 04/01 |
 | V5 | Lista de LPs, botões e o que é o "book" | Alta | antes do rastreamento |
@@ -29,7 +29,7 @@ status: interno
 |---|---|---|---|---|---|---|
 | A1 | Coletar os 20 blogs | Urgente | **Feito** (19 de 20) | Chefe | - | médio |
 | A2 | Mapa editorial: temas, lacunas, momento, títulos, imagens | Urgente | **Feito** | Chefe | A1 | médio |
-| B1 | CRM: Central de Conteúdo (monitor, lacunas, pautas, tarefas), só em prévia | Urgente | **Fazendo** | Chefe | A2 | alto |
+| B1 | CRM: Central de Conteúdo (monitor, lacunas, pautas, calendário, tarefas), só em prévia | Urgente | **Feito** (falta o seu olhar, V1) | Chefe | A2 | alto |
 | C1 | Post de blog P-010, planejamento 2027 (perecível até 31/01) | Urgente | A fazer | copywriter → auditor-qualidade | - | médio |
 | C2 | Modelos da Selic e do Focus | Alta (20/01) | A fazer | diretor-marca → copywriter → auditor | - | médio |
 | C3 | Primeiros 3 posts das lacunas, no modelo do nosso blog | Alta | A fazer | copywriter → auditor | V4 | médio |
@@ -39,6 +39,11 @@ status: interno
 | D2 | CAC por post | Normal | Próxima conversa | Chefe | D1 | baixo |
 | C5 | YouTube: estrutura do canal e 1ª aula | Normal | A fazer | diretor-conteudo | - | médio |
 | A4 | Servopa: leitura manual quando valer a pena | Baixa | A fazer | - | - | baixo |
+
+## Onde está
+- Prévia do CRM (privada): https://claude.ai/artifact/SdMxH4UgZRQ4pNnotrLKeH
+- Código: ramo `claude/central-de-conteudo` do CRM, com o deploy da Vercel desligado. Ele junta a guia Blog, que ainda não está no principal: aprovar um leva o outro.
+- Pacote para importar no CRM: `ferramentas/exportar_crm.py`.
 
 ## Trava
 Nada vai para a produção do CRM, para o blog ou para as redes sem o seu "APROVAR".

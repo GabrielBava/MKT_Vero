@@ -349,6 +349,7 @@ O desenho completo está em `06-ciclo/planos/2026-12-30_central-de-conteudo_dese
 | 2026-12-30 | Reciclagem, blog (SEO), monitor de blogs e briefing das 7h | sim para a reciclagem ("Quero, pode ser sim"); o resto é registro do desenho, nada montado | seções 1.7, 2.3 e 4 |
 | 2026-12-30 | Fontes do monitor de blogs | lista enviada pelo usuário (20 blogs); coleta liberada por ele ("vou ir deixar você executar") e feita: US$ 0 | seção 2.4 |
 | 2026-12-30 | Desenho do rastreamento post → lead | sim ("Sim, sim, desenha, pode desenhar") | `06-ciclo/planos/2026-12-30_central-de-conteudo_desenho_rastreamento-post-lead.md` |
+| 2026-12-30 | Central de Conteúdo no CRM, só em prévia | sim, sem deploy ("Deixa em preview") | ramo `claude/central-de-conteudo`, sem deploy; 221 testes passam; prévia em https://claude.ai/artifact/SdMxH4UgZRQ4pNnotrLKeH |
 
 ## Próximos passos
 1. **Próxima rodada:** CAC por post (o usuário pediu para depois do rastreamento), passo a passo do rastreamento de anúncios, os outros pontos que o usuário vai trazer e como montar o YouTube.

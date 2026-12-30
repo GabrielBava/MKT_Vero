@@ -46,7 +46,7 @@ auditoria: n/a
 | Fellipe | 22 | 09/09/2026 | parado há mais de 3 meses | imóvel, lances | |
 | HS | 20 | 22/12/2026 | 0,2 | investimento | |
 | Loja Corr | 22 | 10/11/2026 | 0,1 | campanhas, imóvel | |
-| Ademicon | 30 | 30/04/2026 | parado há 8 meses | finanças, imóvel | |
+| Ademicon | 30 | 30/04/2026 [VERIFICAR] | a conferir | finanças, imóvel | a página só mostra 12 posts; os demais vieram por links entre posts, então pode haver mais novos |
 | Consórcio Solução | 9 | 23/06/2026 | n/a | comunicados de grupo | não é blog de conteúdo |
 | Blog do Consórcio | 30 | 25/02/2025 | parado | geral | |
 | Inter | 18 | 12/03/2024 | parado (categoria consórcios) | listas de carros | |
@@ -83,8 +83,8 @@ auditoria: n/a
 | Impostos e reforma tributária | 6 | 4 | **não** |
 
 ## Assunto do momento (30/11 a 30/12)
-- **Virar o ano e organizar 2027:** em 7 blogs. Ex.: Recon, "Como organizar as finanças para 2027?" (28/12); ABAC, conteúdos para 2027 (22/12). Pauta P-010 já existe: **publicar até 31/01**.
-- **Contrato e herança:** em 4 blogs. Ex.: Volkswagen, "8 cláusulas para ler antes de assinar" (29/12); Embracon, cota no inventário (10/12).
+- **Virar o ano e organizar 2027:** 20 posts em 6 blogs. Ex.: Recon, "Como organizar as finanças para 2027?" (28/12); ABAC, conteúdos para 2027 (22/12). Pauta P-010 já existe: **publicar até 31/01**.
+- **Contrato e herança:** ainda pequeno: assunto principal em 2 blogs e citado em 4. Ex.: Volkswagen, "8 cláusulas para ler antes de assinar" (29/12); Embracon, cota no inventário (10/12).
 - **Impostos:** DP, imposto sobre aluguel em 2027 (21/12); Volkswagen, IOF (28/12). Poucos blogs entraram: janela aberta.
 - **Setor em 2027:** ABAC estima crescimento de 9,2% (02/12) e divulga os dados mensais no fim do mês.
 
