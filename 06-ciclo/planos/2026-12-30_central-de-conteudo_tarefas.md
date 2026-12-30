@@ -16,14 +16,14 @@ status: interno
 
 | ID | Tarefa | Prioridade | Prazo |
 |---|---|---|---|
-| V1 | Olhar a prévia do CRM e dizer o que mudar | Urgente | 31/12 (amanhã cedo) |
+| V1 | Olhar a prévia do CRM e dizer o que mudar | Urgente | próxima conversa (manhã) |
 | V2 | Confirmar se a prévia e a produção do CRM usam bancos separados na Vercel | Urgente | antes de ligar o deploy do ramo |
 | V3 | Decidir se os repositórios MKT_Vero e CRM continuam públicos | Urgente | agora |
 | V4 | Validar as pautas novas (P-025 a P-046) e a fila de 17 posts do blog | Alta | 04/01 |
 | V5 | Lista de LPs, botões e o que é o "book" | Alta | antes do rastreamento |
 | V6 | FAQ que você anotou, autoridades de referência e regras das administradoras | Normal | janeiro |
-| V7 | Separar os modelos de posts do Instagram (carrossel, notícias padrão 1, 2 e 3, imagens com blur) e passar a pasta do Drive | Alta | 31/12 |
-| V8 | Dizer se posso escrever os 5 primeiros posts da fila do blog, como rascunho | Alta | 31/12 |
+| V7 | Separar os modelos de posts do Instagram (carrossel, notícias padrão 1, 2 e 3, imagens com blur) e passar a pasta do Drive | Alta | próxima conversa (manhã) |
+| V8 | Dizer se posso escrever os 5 primeiros posts da fila do blog, como rascunho | Alta | próxima conversa (manhã) |
 
 ## Eu executo
 
