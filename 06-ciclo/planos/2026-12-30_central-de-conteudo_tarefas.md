@@ -62,3 +62,5 @@ Nada vai para a produção do CRM, para o blog ou para as redes sem o seu "APROV
 - **Aguardando o usuário:** lista de @ do Instagram e perfis do LinkedIn. Instagram: coleta a partir de 04/01, até US$ 2 por semana. LinkedIn: sem leitura automática definida; por ora, incluir post pelo link.
 - **Fontes em um lugar só:** a tela **Integração de conteúdo** (dentro de Blog) substitui "Blogs parceiros" no menu e reúne sites de notícia, blogs e perfis, incluídos à mão, com o assunto de cada um. Mercado fica só com as notícias.
 - **Assuntos:** 90% consórcio agora. Seguros, planejamento financeiro e investimentos já existem como tema, para mais adiante.
+- **Fontes em massa:** planilha modelo em `06-ciclo/planos/modelo-fontes-de-conteudo.xlsx` (tipo, link ou @, assunto), para sites de notícia, blogs e perfis. O usuário vai tirar algumas fontes atuais; na prévia já dá para marcar várias e excluir.
+- **Títulos** da Central e do Blog com iniciais maiúsculas (Calendário Editorial, Monitor de Posts).
