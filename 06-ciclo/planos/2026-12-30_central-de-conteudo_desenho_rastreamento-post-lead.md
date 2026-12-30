@@ -19,6 +19,14 @@ auditoria: n/a
 
 **Objetivo:** todo lead nasce no CRM sabendo de qual conteúdo veio. Com isso dá para contar leads, reuniões e vendas por peça, por pilar e por peça-mãe. Na rodada do CAC, entra o custo de cada um.
 
+## 0. O que o CRM e o blog já fazem (conferido no código em 30/12)
+- **Domínio:** `veroconsorciosbr.com.br`. O blog fica em `/blog/<endereço do post>`.
+- **As LPs já guardam** as 5 etiquetas UTM, o primeiro e o último toque, `gclid` e `fbclid`. O código da peça em `utm_content` já chega ao lead.
+- **Palavra-chave no comentário → Direct → WhatsApp** já existe na Engenharia de Vendas.
+- **Custo por campanha** (CPL, MQL, SQL e CAC) já existe.
+- **O blog já usa um padrão próprio:** `utm_source=blog`, `utm_medium=post`, `utm_campaign=<endereço do post>`, `utm_content=cta`. Manter: o post é identificado pelo endereço, não pelo código P-###.
+- **O que falta:** um relatório de leads e vendas **por peça** (hoje é por campanha) e o cadastro que liga o código à pauta.
+
 ## 1. Código de cada peça
 - **Formato:** `P-###-<formato><nº>`. O `P-###` é o ID da pauta na biblioteca de pautas. Notícia urgente também ganha um `P-###` quando entra na biblioteca.
 - **Formatos:** AU aula do YouTube · BL artigo do blog · RE reel · SH short · CA carrossel · ST story · LI post do LinkedIn · CO nota da comunidade.
@@ -38,7 +46,7 @@ auditoria: n/a
 | `utm_content` | o código da peça | p-005-au1 |
 | `utm_term` | opcional: a variação | versao-b |
 
-- **Exemplo:** `https://<site-da-vero>/<lp>?utm_source=youtube&utm_medium=descricao&utm_campaign=consorcio-x-financiamento&utm_content=p-005-au1` [PENDENTE: domínio do site e endereços das LPs].
+- **Exemplo:** `https://<site-da-vero>/<lp>?utm_source=youtube&utm_medium=descricao&utm_campaign=consorcio-x-financiamento&utm_content=p-005-au1` [PENDENTE: endereços das LPs].
 - **Padrão:** minúsculas, sem acento, hífen no lugar de espaço. Um gerador de links (planilha ou tela do CRM) monta o link a partir do código, para ninguém digitar etiqueta à mão [proposta].
 - **Onde o link funciona por peça:**
   - YouTube (descrição), LinkedIn, blog e comunidade: o link é clicável em cada peça, então o rastreamento é por peça.
@@ -118,7 +126,7 @@ auditoria: n/a
 - CPL por post = custo ÷ leads; CAC por post = custo ÷ vendas. Falta decidir o custo do orgânico (produção, ferramentas e horas) e como dividir esse custo entre as peças.
 
 ## 7. Pendências
-- **Do usuário:** inventário de LPs e botões · domínio do site · como funciona hoje a automação do Direct e o que é o book.
+- **Do usuário:** inventário de LPs e botões · como funciona hoje a automação do Direct e o que é o book.
 - **A decidir juntos:**
   - pedir para seguir trava a entrega ou não [sugestão: pedir, mas entregar mesmo assim depois de um segundo convite, para não perder o lead];
   - no passo 5 do Direct: link do WhatsApp, modelo pago ou os dois;

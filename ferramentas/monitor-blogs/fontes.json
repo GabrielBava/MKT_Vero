@@ -1,0 +1,25 @@
+{
+  "_leia": "Blogs acompanhados pelo monitor (lista do usuário de 2026-12-30). Para incluir um blog, acrescente um item com nome e url. 'tipo' é inferido e pode ser corrigido. 'padrao_post' (expressão regular do caminho) serve para blogs cujos posts ficam fora do endereço da listagem. 'leitura': 'mapa' lê só o mapa do site.",
+  "fontes": [
+    {"nome": "ABAC", "url": "https://blog.abac.org.br/", "tipo": "associação do setor"},
+    {"nome": "Embracon", "url": "https://www.embracon.com.br/blog", "tipo": "administradora"},
+    {"nome": "Bom Consórcio", "url": "https://www.bomconsorcio.com.br/blog/", "tipo": "a classificar"},
+    {"nome": "HS Consórcios", "url": "https://hsconsorcios.com.br/blog/", "tipo": "administradora"},
+    {"nome": "Caixa Consórcio", "url": "https://www.caixaconsorcio.com.br/blog/", "tipo": "administradora de banco"},
+    {"nome": "Consórcio Magalu", "url": "https://consorciomagalu.com.br/blog/", "tipo": "administradora"},
+    {"nome": "Ademicon", "url": "https://www.ademicon.com.br/blog", "tipo": "administradora"},
+    {"nome": "Canopus", "url": "https://blog.consorciocanopus.com.br/", "tipo": "administradora"},
+    {"nome": "Servopa", "url": "https://www.consorcioservopa.com.br/blog/", "tipo": "administradora", "observacao": "O site bloqueia leitura automática (Cloudflare) em 2026-12-30: ler à mão ou pedir o RSS ao dono do blog."},
+    {"nome": "Recon", "url": "https://consorciorecon.com.br/blog/", "tipo": "administradora"},
+    {"nome": "Consórcio Solução", "url": "https://www.consorciosolucao.com.br/blog/", "tipo": "a classificar"},
+    {"nome": "Consórcio Nacional Volkswagen", "url": "https://www.cnvw.com.br/blog", "tipo": "administradora de montadora"},
+    {"nome": "Inter", "url": "https://blog.inter.co/para-simplificar-a-vida/consorcios/", "tipo": "banco"},
+    {"nome": "DP Consórcios", "url": "https://www.dpconsorcios.com.br/blog", "tipo": "a classificar"},
+    {"nome": "Loja Corr Consórcios", "url": "https://lojacorrconsorcios.com.br/blog/", "tipo": "a classificar", "padrao_post": "^/20\\d\\d/\\d\\d/\\d\\d/"},
+    {"nome": "Rodobens", "url": "https://rodobens.com.br/blog/", "tipo": "administradora", "leitura": "mapa", "observacao": "O site só abre em navegador e bloqueia leitura automática (2026-12-30): lemos o mapa do site, que é aberto (assunto pelo endereço e data)."},
+    {"nome": "Fellipe Consórcios", "url": "https://fellipeconsorcios.com.br/blog/", "tipo": "a classificar"},
+    {"nome": "Tramontana", "url": "https://blog.tramontanaconsorcios.com.br/", "tipo": "a classificar"},
+    {"nome": "Klubi", "url": "https://www.klubi.com.br/blog/", "tipo": "administradora digital"},
+    {"nome": "Blog do Consórcio", "url": "https://blogdoconsorcio.com.br/", "tipo": "a classificar"}
+  ]
+}

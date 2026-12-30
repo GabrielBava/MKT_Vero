@@ -1,0 +1,44 @@
+---
+titulo: Quadro de tarefas da Central de Conteúdo
+tipo: plano
+campanha: central-de-conteudo
+agente: chefe-de-marketing
+data: 2026-12-30
+versao: v1
+status: interno
+---
+
+# Quadro de tarefas
+
+**Créditos:** "Claude" é o uso do seu plano (baixo, médio ou alto: estimativa, não vejo o consumo exato). Apify, ElevenLabs e HeyGen: **zero** em tudo desta rodada.
+
+## Aguardando você
+
+| ID | Tarefa | Prioridade | Prazo |
+|---|---|---|---|
+| V1 | Olhar a prévia do CRM e dizer o que mudar | Urgente | quando puder |
+| V2 | Confirmar se a prévia e a produção do CRM usam bancos separados na Vercel | Urgente | antes de subir o ramo |
+| V3 | Decidir se os repositórios MKT_Vero e CRM continuam públicos | Urgente | agora |
+| V4 | Validar as 8 pautas novas (P-025 a P-032) | Alta | 04/01 |
+| V5 | Lista de LPs, botões e o que é o "book" | Alta | antes do rastreamento |
+| V6 | FAQ que você anotou, autoridades de referência e regras das administradoras | Normal | janeiro |
+
+## Eu executo
+
+| ID | Tarefa | Prioridade | Status | Quem | Depende de | Claude |
+|---|---|---|---|---|---|---|
+| A1 | Coletar os 20 blogs | Urgente | **Feito** (19 de 20) | Chefe | - | médio |
+| A2 | Mapa editorial: temas, lacunas, momento, títulos, imagens | Urgente | **Feito** | Chefe | A1 | médio |
+| B1 | CRM: Central de Conteúdo (monitor, lacunas, pautas, tarefas), só em prévia | Urgente | **Fazendo** | Chefe | A2 | alto |
+| C1 | Post de blog P-010, planejamento 2027 (perecível até 31/01) | Urgente | A fazer | copywriter → auditor-qualidade | - | médio |
+| C2 | Modelos da Selic e do Focus | Alta (20/01) | A fazer | diretor-marca → copywriter → auditor | - | médio |
+| C3 | Primeiros 3 posts das lacunas, no modelo do nosso blog | Alta | A fazer | copywriter → auditor | V4 | médio |
+| C4 | Padrão visual da capa 1600×900 | Alta | A fazer | diretor-marca | A2 | baixo |
+| A3 | Monitor toda segunda, avisando só o que é novo | Alta | A fazer, com o seu OK | Chefe | A1 | baixo por semana |
+| D1 | Relatório de lead por peça (o CRM já guarda o código) | Alta | A fazer | Chefe | V5 | médio |
+| D2 | CAC por post | Normal | Próxima conversa | Chefe | D1 | baixo |
+| C5 | YouTube: estrutura do canal e 1ª aula | Normal | A fazer | diretor-conteudo | - | médio |
+| A4 | Servopa: leitura manual quando valer a pena | Baixa | A fazer | - | - | baixo |
+
+## Trava
+Nada vai para a produção do CRM, para o blog ou para as redes sem o seu "APROVAR".

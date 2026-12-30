@@ -1,0 +1,1891 @@
+{
+ "coleta": "2026-12-30_monitor-blogs_coleta.json",
+ "posts": 506,
+ "blogs": 20,
+ "temas": {
+  "planejamento e educação financeira": {
+   "posts": 81,
+   "blogs": 18
+  },
+  "comprar ou trocar veículo": {
+   "posts": 49,
+   "blogs": 15
+  },
+  "como funciona o consórcio": {
+   "posts": 43,
+   "blogs": 17
+  },
+  "comprar imóvel": {
+   "posts": 38,
+   "blogs": 13
+  },
+  "mercado e indicadores": {
+   "posts": 27,
+   "blogs": 7
+  },
+  "serviços e sonhos": {
+   "posts": 24,
+   "blogs": 11
+  },
+  "parcelas, taxas e reajuste": {
+   "posts": 22,
+   "blogs": 11
+  },
+  "institucional e campanhas": {
+   "posts": 22,
+   "blogs": 5
+  },
+  "contemplação e assembleia": {
+   "posts": 21,
+   "blogs": 12
+  },
+  "caminhões, máquinas e agro": {
+   "posts": 16,
+   "blogs": 9
+  },
+  "alavancagem, renda e patrimônio": {
+   "posts": 16,
+   "blogs": 9
+  },
+  "carta contemplada, ágio e venda de cota": {
+   "posts": 15,
+   "blogs": 4
+  },
+  "construção e reforma": {
+   "posts": 14,
+   "blogs": 10
+  },
+  "consórcio x financiamento e outras opções": {
+   "posts": 13,
+   "blogs": 9
+  },
+  "FGTS": {
+   "posts": 12,
+   "blogs": 9
+  },
+  "carta de crédito: uso e documentos": {
+   "posts": 11,
+   "blogs": 10
+  },
+  "crédito e dívidas": {
+   "posts": 10,
+   "blogs": 6
+  },
+  "contrato, regras e direitos": {
+   "posts": 10,
+   "blogs": 6
+  },
+  "consórcio para empresas": {
+   "posts": 10,
+   "blogs": 7
+  },
+  "lances": {
+   "posts": 10,
+   "blogs": 8
+  },
+  "documentos e custos do veículo": {
+   "posts": 10,
+   "blogs": 4
+  },
+  "outros": {
+   "posts": 9,
+   "blogs": 5
+  },
+  "golpes e segurança": {
+   "posts": 7,
+   "blogs": 6
+  },
+  "cancelamento, desistência e inadimplência": {
+   "posts": 6,
+   "blogs": 2
+  },
+  "impostos e reforma tributária": {
+   "posts": 6,
+   "blogs": 4
+  },
+  "investimentos em geral": {
+   "posts": 4,
+   "blogs": 3
+  }
+ },
+ "frentes": [
+  [
+   "geral",
+   111
+  ],
+  [
+   "imóvel",
+   98
+  ],
+  [
+   "veículo",
+   76
+  ],
+  [
+   "educação financeira",
+   66
+  ],
+  [
+   "crédito",
+   33
+  ],
+  [
+   "investimento",
+   29
+  ],
+  [
+   "serviços",
+   28
+  ],
+  [
+   "mercado",
+   26
+  ],
+  [
+   "institucional",
+   17
+  ],
+  [
+   "pesados e agro",
+   12
+  ],
+  [
+   "empresa",
+   10
+  ]
+ ],
+ "blogs_com_90_dias_na_amostra": [
+  "ABAC",
+  "Ademicon",
+  "Blog do Consórcio",
+  "Bom Consórcio",
+  "Caixa Consórcio",
+  "Canopus",
+  "Consórcio Magalu",
+  "Consórcio Nacional Volkswagen",
+  "Consórcio Solução",
+  "DP Consórcios",
+  "Fellipe Consórcios",
+  "HS Consórcios",
+  "Inter",
+  "Loja Corr Consórcios",
+  "Recon",
+  "Tramontana"
+ ],
+ "assuntos_do_momento": [
+  {
+   "tema": "planejamento e educação financeira",
+   "blogs": [
+    "ABAC",
+    "Canopus",
+    "Consórcio Magalu",
+    "Consórcio Nacional Volkswagen",
+    "Embracon",
+    "Recon",
+    "Rodobens"
+   ],
+   "posts_30_dias": 30,
+   "posts_60_dias_antes": 42,
+   "aceleracao": 1.7,
+   "exemplos": [
+    {
+     "fonte": "Recon",
+     "titulo": "Como organizar as finanças para 2027?",
+     "data": "2026-12-28",
+     "url": "https://consorciorecon.com.br/como-organizar-as-financas-para-2027"
+    },
+    {
+     "fonte": "ABAC",
+     "titulo": "4 conteúdos gratuitos da ABAC para realizar seus sonhos em 2027",
+     "data": "2026-12-22",
+     "url": "https://blog.abac.org.br/downloads/4-conteudos-gratuitos-da-abac-para-realizar-seus-sonhos-em-2027"
+    },
+    {
+     "fonte": "Recon",
+     "titulo": "Como planejar um intercâmbio?",
+     "data": "2026-12-21",
+     "url": "https://consorciorecon.com.br/como-planejar-um-intercambio"
+    },
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Parcelado sem juros no cartão: quando ajuda e quando sufoca o seu orçamento",
+     "data": "2026-12-21",
+     "url": "https://www.cnvw.com.br/blog/parcelado-sem-juros-no-cartao-quando-ajuda-e-quando-sufoca-o-seu-orcamento"
+    },
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Balanço financeiro do ano: 5 passos para virar 2027 com as contas em ordem",
+     "data": "2026-12-21",
+     "url": "https://www.cnvw.com.br/blog/balanco-financeiro-do-ano-5-passos-para-virar-2027-com-as-contas-em-ordem"
+    },
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Férias escolares: como ensinar adolescentes a planejar uma compra grande",
+     "data": "2026-12-18",
+     "url": "https://www.cnvw.com.br/blog/ferias-escolares-como-ensinar-adolescentes-a-planejar-uma-compra-grande"
+    }
+   ]
+  },
+  {
+   "tema": "como funciona o consórcio",
+   "blogs": [
+    "ABAC",
+    "Consórcio Nacional Volkswagen",
+    "DP Consórcios",
+    "HS Consórcios",
+    "Klubi",
+    "Recon",
+    "Rodobens"
+   ],
+   "posts_30_dias": 10,
+   "posts_60_dias_antes": 22,
+   "aceleracao": 0.83,
+   "exemplos": [
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Parcela reduzida no consórcio: como funcionam os planos com parcela menor no início",
+     "data": "2026-12-28",
+     "url": "https://www.cnvw.com.br/blog/parcela-reduzida-no-consorcio-como-funcionam-os-planos-com-parcela-menor-no-inicio"
+    },
+    {
+     "fonte": "HS Consórcios",
+     "titulo": "Como conquistar a casa própria com o consórcio",
+     "data": "2026-12-22",
+     "url": "https://hsconsorcios.com.br/como-conquistar-a-casa-propria-com-o-consorcio"
+    },
+    {
+     "fonte": "Klubi",
+     "titulo": "Klubi Indica Consórcio de Automóvel: conheça o produto e saiba como vender",
+     "data": "2026-12-16",
+     "url": "https://www.klubi.com.br/blog/klubi-indica-consorcio-de-automovel-conheca-o-produto-e-saiba-como-vender"
+    },
+    {
+     "fonte": "Klubi",
+     "titulo": "Klubi Indica Consórcio de Imóvel: conheça o produto e saiba como vender",
+     "data": "2026-12-16",
+     "url": "https://www.klubi.com.br/blog/klubi-indica-consorcio-de-imovel-conheca-o-produto-e-saiba-como-vender"
+    },
+    {
+     "fonte": "Klubi",
+     "titulo": "Klubi Indica Consórcio de Celular: conheça o produto e saiba como vender",
+     "data": "2026-12-16",
+     "url": "https://www.klubi.com.br/blog/klubi-indica-consorcio-de-celular-conheca-o-produto-e-saiba-como-vender"
+    },
+    {
+     "fonte": "Rodobens",
+     "titulo": "Como funciona consorcio de carro",
+     "data": "2026-12-15",
+     "url": "https://rodobens.com.br/blog/consorcio/como-funciona-consorcio-de-carro"
+    }
+   ]
+  },
+  {
+   "tema": "comprar ou trocar veículo",
+   "blogs": [
+    "Canopus",
+    "Consórcio Magalu",
+    "Consórcio Nacional Volkswagen",
+    "Embracon",
+    "Klubi",
+    "Rodobens"
+   ],
+   "posts_30_dias": 14,
+   "posts_60_dias_antes": 17,
+   "aceleracao": 1.56,
+   "exemplos": [
+    {
+     "fonte": "Consórcio Magalu",
+     "titulo": "Carro com passagem por leilão vale a pena ou pode virar dor de cabeça?",
+     "data": "2026-12-23",
+     "url": "https://consorciomagalu.com.br/2026/12/23/carro-com-passagem-por-leilao"
+    },
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Preço total x parcela de consórcio: a pergunta que a vitrine não faz",
+     "data": "2026-12-21",
+     "url": "https://www.cnvw.com.br/blog/preco-total-x-parcela-de-consorcio-a-pergunta-que-a-vitrine-nao-faz"
+    },
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Orçamento base zero: como dar uma função a cada real da sua renda",
+     "data": "2026-12-18",
+     "url": "https://www.cnvw.com.br/blog/orcamento-base-zero-como-dar-uma-funcao-a-cada-real-da-sua-renda"
+    },
+    {
+     "fonte": "Rodobens",
+     "titulo": "Lancamento de carros",
+     "data": "2026-12-18",
+     "url": "https://rodobens.com.br/blog/consorcio/lancamento-de-carros"
+    },
+    {
+     "fonte": "Canopus",
+     "titulo": "As conquistas não precisam acontecer em janeiro. Mas o planejamento pode começar agora",
+     "data": "2026-12-17",
+     "url": "https://blog.consorciocanopus.com.br/2026/12/17/planejar-conquistas-2027"
+    },
+    {
+     "fonte": "Rodobens",
+     "titulo": "Consorcio de carro sem lance",
+     "data": "2026-12-17",
+     "url": "https://rodobens.com.br/blog/consorcio/consorcio-de-carro-sem-lance"
+    }
+   ]
+  },
+  {
+   "tema": "contrato, regras e direitos",
+   "blogs": [
+    "ABAC",
+    "Consórcio Nacional Volkswagen",
+    "DP Consórcios",
+    "Embracon"
+   ],
+   "posts_30_dias": 5,
+   "posts_60_dias_antes": 7,
+   "aceleracao": 4.0,
+   "exemplos": [
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Contrato de consórcio: 8 cláusulas para ler antes de assinar",
+     "data": "2026-12-29",
+     "url": "https://www.cnvw.com.br/blog/contrato-de-consorcio-8-clausulas-para-ler-antes-de-assinar"
+    },
+    {
+     "fonte": "DP Consórcios",
+     "titulo": "Imposto sobre aluguel em 2027: o que muda com a reforma tributária para quem investe em imóveis",
+     "data": "2026-12-21",
+     "url": "https://www.dpconsorcios.com.br/blog/imposto-sobre-aluguel-2027"
+    },
+    {
+     "fonte": "ABAC",
+     "titulo": "Endividamento excessivo motiva novas regras para o crédito bancário",
+     "data": "2026-12-15",
+     "url": "https://blog.abac.org.br/educacao-financeira/endividamento-excessivo-motiva-novas-regras-para-o-credito-bancario"
+    },
+    {
+     "fonte": "DP Consórcios",
+     "titulo": "Holding patrimonial: o que é e como o consórcio ajuda a formar o patrimônio da holding",
+     "data": "2026-12-15",
+     "url": "https://www.dpconsorcios.com.br/blog/holding-patrimonial-consorcio"
+    },
+    {
+     "fonte": "Embracon",
+     "titulo": "Consórcio entra no inventário? O que acontece com a cota em caso de falecimento?",
+     "data": "2026-12-10",
+     "url": "https://www.embracon.com.br/blog/consorcio-entra-no-inventario-o-que-acontece-com-a-cota-em-caso-de-falecimento"
+    }
+   ]
+  },
+  {
+   "tema": "caminhões, máquinas e agro",
+   "blogs": [
+    "ABAC",
+    "Consórcio Magalu",
+    "Consórcio Nacional Volkswagen",
+    "DP Consórcios"
+   ],
+   "posts_30_dias": 7,
+   "posts_60_dias_antes": 7,
+   "aceleracao": 2.0,
+   "exemplos": [
+    {
+     "fonte": "Consórcio Magalu",
+     "titulo": "Subsolador: para que serve e como escolher o implemento",
+     "data": "2026-12-21",
+     "url": "https://consorciomagalu.com.br/2026/12/21/subsolador"
+    },
+    {
+     "fonte": "Consórcio Magalu",
+     "titulo": "Cavalo mecânico: o que avaliar antes de investir no veículo",
+     "data": "2026-12-18",
+     "url": "https://consorciomagalu.com.br/2026/12/18/cavalo-mecanico"
+    },
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Guia pesados Volkswagen: do Delivery ao Meteor, dos ônibus aos elétricos",
+     "data": "2026-12-16",
+     "url": "https://www.cnvw.com.br/blog/guia-pesados-volkswagen-do-delivery-ao-meteor-dos-onibus-aos-eletricos"
+    },
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Custo por km: o cálculo que todo transportador deve fazer antes da compra do caminhão",
+     "data": "2026-12-14",
+     "url": "https://www.cnvw.com.br/blog/custo-por-km-o-calculo-que-todo-transportador-deve-fazer-antes-da-compra-do-caminhao"
+    },
+    {
+     "fonte": "DP Consórcios",
+     "titulo": "Consórcio para capital de giro: como preservar o caixa da sua empresa",
+     "data": "2026-12-08",
+     "url": "https://www.dpconsorcios.com.br/blog/consorcio-capital-de-giro"
+    },
+    {
+     "fonte": "ABAC",
+     "titulo": "Sistema de Consórcios em outubro/2026: dados econômicos",
+     "data": "2026-11-30",
+     "url": "https://blog.abac.org.br/drops-de-mercado/sistema-de-consorcios-em-outubro-2026-dados-economicos"
+    }
+   ]
+  },
+  {
+   "tema": "serviços e sonhos",
+   "blogs": [
+    "Consórcio Magalu",
+    "Klubi",
+    "Recon",
+    "Rodobens"
+   ],
+   "posts_30_dias": 12,
+   "posts_60_dias_antes": 8,
+   "aceleracao": 2.0,
+   "exemplos": [
+    {
+     "fonte": "Recon",
+     "titulo": "Como planejar um intercâmbio?",
+     "data": "2026-12-21",
+     "url": "https://consorciorecon.com.br/como-planejar-um-intercambio"
+    },
+    {
+     "fonte": "Klubi",
+     "titulo": "Klubi Indica: como criar seu primeiro vídeo para divulgar o Klubi",
+     "data": "2026-12-16",
+     "url": "https://www.klubi.com.br/blog/klubi-indica-como-criar-seu-primeiro-video-para-divulgar-o-klubi"
+    },
+    {
+     "fonte": "Klubi",
+     "titulo": "Klubi Indica Consórcio de Celular: conheça o produto e saiba como vender",
+     "data": "2026-12-16",
+     "url": "https://www.klubi.com.br/blog/klubi-indica-consorcio-de-celular-conheca-o-produto-e-saiba-como-vender"
+    },
+    {
+     "fonte": "Recon",
+     "titulo": "É possível fazer consórcio de cirurgias estéticas?",
+     "data": "2026-12-14",
+     "url": "https://consorciorecon.com.br/e-possivel-fazer-consorcio-de-cirurgias-esteticas"
+    },
+    {
+     "fonte": "Rodobens",
+     "titulo": "Como economizar dinheiro casamento",
+     "data": "2026-12-14",
+     "url": "https://rodobens.com.br/blog/educacao-financeira/como-economizar-dinheiro-casamento"
+    },
+    {
+     "fonte": "Consórcio Magalu",
+     "titulo": "Onde viajar no verão? 10 destinos brasileiros para conhecer",
+     "data": "2026-12-11",
+     "url": "https://consorciomagalu.com.br/2026/12/11/onde-viajar-no-verao"
+    }
+   ]
+  },
+  {
+   "tema": "documentos e custos do veículo",
+   "blogs": [
+    "Consórcio Magalu",
+    "Consórcio Nacional Volkswagen",
+    "Embracon",
+    "Rodobens"
+   ],
+   "posts_30_dias": 6,
+   "posts_60_dias_antes": 5,
+   "aceleracao": 1.2,
+   "exemplos": [
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "De quem é o carro? Alienação fiduciária no consórcio explicada",
+     "data": "2026-12-28",
+     "url": "https://www.cnvw.com.br/blog/de-quem-e-o-carro-alienacao-fiduciaria-no-consorcio-explicada"
+    },
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Gastos de janeiro: como se preparar em dezembro para IPVA, IPTU e material escolar",
+     "data": "2026-12-21",
+     "url": "https://www.cnvw.com.br/blog/gastos-de-janeiro-como-se-preparar-em-dezembro-para-ipva-iptu-e-material-escolar"
+    },
+    {
+     "fonte": "Rodobens",
+     "titulo": "Consulta gravame",
+     "data": "2026-12-18",
+     "url": "https://rodobens.com.br/blog/consorcio/consulta-gravame"
+    },
+    {
+     "fonte": "Rodobens",
+     "titulo": "Isencao de ipva",
+     "data": "2026-12-09",
+     "url": "https://rodobens.com.br/blog/sobre-o-consorcio/isencao-de-ipva"
+    },
+    {
+     "fonte": "Consórcio Magalu",
+     "titulo": "Revisão do carro: quando fazer, o que verificar e como evitar gastos maiores",
+     "data": "2026-12-02",
+     "url": "https://consorciomagalu.com.br/2026/12/02/revisao-do-carro"
+    },
+    {
+     "fonte": "Embracon",
+     "titulo": "Carro bom e econômico: como escolher o modelo certo para você?",
+     "data": "2026-12-01",
+     "url": "https://www.embracon.com.br/blog/carro-bom-e-economico-como-escolher-o-modelo-certo-para-voce"
+    }
+   ]
+  },
+  {
+   "tema": "comprar imóvel",
+   "blogs": [
+    "ABAC",
+    "HS Consórcios",
+    "Klubi",
+    "Recon"
+   ],
+   "posts_30_dias": 4,
+   "posts_60_dias_antes": 23,
+   "aceleracao": 0.75,
+   "exemplos": [
+    {
+     "fonte": "ABAC",
+     "titulo": "Sistema de Consórcios em novembro/2026: dados econômicos",
+     "data": "2026-12-29",
+     "url": "https://blog.abac.org.br/drops-de-mercado/sistema-de-consorcios-em-novembro-2026-dados-economicos"
+    },
+    {
+     "fonte": "HS Consórcios",
+     "titulo": "Como conquistar a casa própria com o consórcio",
+     "data": "2026-12-22",
+     "url": "https://hsconsorcios.com.br/como-conquistar-a-casa-propria-com-o-consorcio"
+    },
+    {
+     "fonte": "Klubi",
+     "titulo": "Klubi Indica Consórcio de Imóvel: conheça o produto e saiba como vender",
+     "data": "2026-12-16",
+     "url": "https://www.klubi.com.br/blog/klubi-indica-consorcio-de-imovel-conheca-o-produto-e-saiba-como-vender"
+    },
+    {
+     "fonte": "Recon",
+     "titulo": "Quais cuidados devo ter ao comprar um imóvel?",
+     "data": "2026-12-07",
+     "url": "https://consorciorecon.com.br/quais-cuidados-devo-ter-ao-comprar-um-imovel"
+    }
+   ]
+  },
+  {
+   "tema": "impostos e reforma tributária",
+   "blogs": [
+    "Canopus",
+    "Consórcio Nacional Volkswagen",
+    "DP Consórcios"
+   ],
+   "posts_30_dias": 4,
+   "posts_60_dias_antes": 1,
+   "aceleracao": null,
+   "exemplos": [
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Consórcio tem IOF? Quais impostos e taxas existem em cada forma de comprar",
+     "data": "2026-12-28",
+     "url": "https://www.cnvw.com.br/blog/consorcio-tem-iof-quais-impostos-e-taxas-existem-em-cada-forma-de-comprar"
+    },
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Gastos de janeiro: como se preparar em dezembro para IPVA, IPTU e material escolar",
+     "data": "2026-12-21",
+     "url": "https://www.cnvw.com.br/blog/gastos-de-janeiro-como-se-preparar-em-dezembro-para-ipva-iptu-e-material-escolar"
+    },
+    {
+     "fonte": "DP Consórcios",
+     "titulo": "Imposto sobre aluguel em 2027: o que muda com a reforma tributária para quem investe em imóveis",
+     "data": "2026-12-21",
+     "url": "https://www.dpconsorcios.com.br/blog/imposto-sobre-aluguel-2027"
+    },
+    {
+     "fonte": "Canopus",
+     "titulo": "IPVA, IPTU, férias e material escolar: como organizar o orçamento de janeiro?",
+     "data": "2026-12-10",
+     "url": "https://blog.consorciocanopus.com.br/2026/12/10/como-organizar-orcamento-janeiro-2027"
+    }
+   ]
+  },
+  {
+   "tema": "parcelas, taxas e reajuste",
+   "blogs": [
+    "Consórcio Magalu",
+    "Consórcio Nacional Volkswagen",
+    "Embracon"
+   ],
+   "posts_30_dias": 11,
+   "posts_60_dias_antes": 13,
+   "aceleracao": 2.57,
+   "exemplos": [
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Primeiros 90 dias no consórcio: o que fazer depois de assinar",
+     "data": "2026-12-29",
+     "url": "https://www.cnvw.com.br/blog/primeiros-90-dias-no-consorcio-o-que-fazer-depois-de-assinar"
+    },
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Consórcio tem IOF? Quais impostos e taxas existem em cada forma de comprar",
+     "data": "2026-12-28",
+     "url": "https://www.cnvw.com.br/blog/consorcio-tem-iof-quais-impostos-e-taxas-existem-em-cada-forma-de-comprar"
+    },
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Parcela reduzida no consórcio: como funcionam os planos com parcela menor no início",
+     "data": "2026-12-28",
+     "url": "https://www.cnvw.com.br/blog/parcela-reduzida-no-consorcio-como-funcionam-os-planos-com-parcela-menor-no-inicio"
+    },
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Parcelado sem juros no cartão: quando ajuda e quando sufoca o seu orçamento",
+     "data": "2026-12-21",
+     "url": "https://www.cnvw.com.br/blog/parcelado-sem-juros-no-cartao-quando-ajuda-e-quando-sufoca-o-seu-orcamento"
+    },
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Preço total x parcela de consórcio: a pergunta que a vitrine não faz",
+     "data": "2026-12-21",
+     "url": "https://www.cnvw.com.br/blog/preco-total-x-parcela-de-consorcio-a-pergunta-que-a-vitrine-nao-faz"
+    },
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Dívida cara primeiro: o que quitar antes de assumir uma nova parcela",
+     "data": "2026-12-21",
+     "url": "https://www.cnvw.com.br/blog/divida-cara-primeiro-o-que-quitar-antes-de-assumir-uma-nova-parcela"
+    }
+   ]
+  },
+  {
+   "tema": "lances",
+   "blogs": [
+    "Consórcio Nacional Volkswagen",
+    "Klubi",
+    "Rodobens"
+   ],
+   "posts_30_dias": 4,
+   "posts_60_dias_antes": 3,
+   "aceleracao": 2.0,
+   "exemplos": [
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Contrato de consórcio: 8 cláusulas para ler antes de assinar",
+     "data": "2026-12-29",
+     "url": "https://www.cnvw.com.br/blog/contrato-de-consorcio-8-clausulas-para-ler-antes-de-assinar"
+    },
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Primeiros 90 dias no consórcio: o que fazer depois de assinar",
+     "data": "2026-12-29",
+     "url": "https://www.cnvw.com.br/blog/primeiros-90-dias-no-consorcio-o-que-fazer-depois-de-assinar"
+    },
+    {
+     "fonte": "Rodobens",
+     "titulo": "Consorcio de carro sem lance",
+     "data": "2026-12-17",
+     "url": "https://rodobens.com.br/blog/consorcio/consorcio-de-carro-sem-lance"
+    },
+    {
+     "fonte": "Klubi",
+     "titulo": "Klubi Indica Consórcio de Moto: conheça o produto e saiba como vender",
+     "data": "2026-12-16",
+     "url": "https://www.klubi.com.br/blog/klubi-indica-consorcio-de-moto-conheca-o-produto-e-saiba-como-vender"
+    }
+   ]
+  },
+  {
+   "tema": "consórcio para empresas",
+   "blogs": [
+    "Consórcio Nacional Volkswagen",
+    "DP Consórcios",
+    "Rodobens"
+   ],
+   "posts_30_dias": 3,
+   "posts_60_dias_antes": 5,
+   "aceleracao": 1.33,
+   "exemplos": [
+    {
+     "fonte": "Consórcio Nacional Volkswagen",
+     "titulo": "Consórcio na contabilidade da empresa: o que o contador precisa saber?",
+     "data": "2026-12-16",
+     "url": "https://www.cnvw.com.br/blog/consorcio-na-contabilidade-da-empresa-o-que-o-contador-precisa-saber"
+    },
+    {
+     "fonte": "Rodobens",
+     "titulo": "Como comprar sala comercial",
+     "data": "2026-12-15",
+     "url": "https://rodobens.com.br/blog/consorcio/como-comprar-sala-comercial"
+    },
+    {
+     "fonte": "DP Consórcios",
+     "titulo": "Consórcio para capital de giro: como preservar o caixa da sua empresa",
+     "data": "2026-12-08",
+     "url": "https://www.dpconsorcios.com.br/blog/consorcio-capital-de-giro"
+    }
+   ]
+  }
+ ],
+ "cobertura": {
+  "ABAC": {
+   "posts": 30,
+   "ritmo_90_dias": 23,
+   "ultimo_post": "2026-12-29",
+   "posts_por_semana": 1.7,
+   "frentes": [
+    [
+     "mercado",
+     16
+    ],
+    [
+     "educação financeira",
+     5
+    ],
+    [
+     "crédito",
+     3
+    ],
+    [
+     "imóvel",
+     3
+    ]
+   ],
+   "fala_de": [
+    "mercado e indicadores",
+    "planejamento e educação financeira",
+    "FGTS",
+    "crédito e dívidas",
+    "golpes e segurança"
+   ],
+   "nao_fala_de": [
+    "comprar ou trocar veículo",
+    "parcelas, taxas e reajuste",
+    "institucional e campanhas",
+    "carta contemplada, ágio e venda de cota",
+    "construção e reforma",
+    "consórcio x financiamento e outras opções",
+    "carta de crédito: uso e documentos",
+    "consórcio para empresas",
+    "lances",
+    "documentos e custos do veículo",
+    "cancelamento, desistência e inadimplência",
+    "impostos e reforma tributária"
+   ]
+  },
+  "Embracon": {
+   "posts": 30,
+   "ritmo_90_dias": 30,
+   "ultimo_post": "2026-12-10",
+   "posts_por_semana": 4.7,
+   "frentes": [
+    [
+     "geral",
+     9
+    ],
+    [
+     "imóvel",
+     8
+    ],
+    [
+     "veículo",
+     5
+    ],
+    [
+     "crédito",
+     4
+    ]
+   ],
+   "fala_de": [
+    "comprar ou trocar veículo",
+    "contrato, regras e direitos",
+    "parcelas, taxas e reajuste",
+    "contemplação e assembleia",
+    "carta de crédito: uso e documentos"
+   ],
+   "nao_fala_de": [
+    "mercado e indicadores",
+    "institucional e campanhas",
+    "caminhões, máquinas e agro",
+    "alavancagem, renda e patrimônio",
+    "consórcio para empresas",
+    "golpes e segurança",
+    "cancelamento, desistência e inadimplência"
+   ]
+  },
+  "Bom Consórcio": {
+   "posts": 30,
+   "ritmo_90_dias": 1,
+   "ultimo_post": "2026-10-26",
+   "posts_por_semana": 0.7,
+   "frentes": [
+    [
+     "geral",
+     14
+    ],
+    [
+     "educação financeira",
+     9
+    ],
+    [
+     "empresa",
+     3
+    ],
+    [
+     "mercado",
+     1
+    ]
+   ],
+   "fala_de": [
+    "carta contemplada, ágio e venda de cota",
+    "cancelamento, desistência e inadimplência",
+    "planejamento e educação financeira",
+    "como funciona o consórcio",
+    "consórcio para empresas"
+   ],
+   "nao_fala_de": [
+    "comprar ou trocar veículo",
+    "comprar imóvel",
+    "mercado e indicadores",
+    "serviços e sonhos",
+    "institucional e campanhas",
+    "caminhões, máquinas e agro",
+    "consórcio x financiamento e outras opções",
+    "FGTS",
+    "crédito e dívidas",
+    "lances",
+    "documentos e custos do veículo",
+    "investimentos em geral"
+   ]
+  },
+  "HS Consórcios": {
+   "posts": 20,
+   "ritmo_90_dias": 2,
+   "ultimo_post": "2026-12-22",
+   "posts_por_semana": 0.2,
+   "frentes": [
+    [
+     "investimento",
+     12
+    ],
+    [
+     "imóvel",
+     3
+    ],
+    [
+     "mercado",
+     2
+    ],
+    [
+     "serviços",
+     1
+    ]
+   ],
+   "fala_de": [
+    "planejamento e educação financeira",
+    "alavancagem, renda e patrimônio",
+    "como funciona o consórcio",
+    "mercado e indicadores",
+    "parcelas, taxas e reajuste"
+   ],
+   "nao_fala_de": [
+    "comprar ou trocar veículo",
+    "institucional e campanhas",
+    "carta contemplada, ágio e venda de cota",
+    "consórcio x financiamento e outras opções",
+    "FGTS",
+    "carta de crédito: uso e documentos",
+    "crédito e dívidas",
+    "contrato, regras e direitos",
+    "consórcio para empresas",
+    "lances",
+    "documentos e custos do veículo",
+    "golpes e segurança",
+    "cancelamento, desistência e inadimplência",
+    "impostos e reforma tributária"
+   ]
+  },
+  "Caixa Consórcio": {
+   "posts": 30,
+   "ritmo_90_dias": 12,
+   "ultimo_post": "2026-11-25",
+   "posts_por_semana": 0.8,
+   "frentes": [
+    [
+     "imóvel",
+     9
+    ],
+    [
+     "geral",
+     8
+    ],
+    [
+     "educação financeira",
+     4
+    ],
+    [
+     "crédito",
+     3
+    ]
+   ],
+   "fala_de": [
+    "planejamento e educação financeira",
+    "parcelas, taxas e reajuste",
+    "comprar imóvel",
+    "como funciona o consórcio",
+    "consórcio x financiamento e outras opções"
+   ],
+   "nao_fala_de": [
+    "serviços e sonhos",
+    "institucional e campanhas",
+    "carta contemplada, ágio e venda de cota",
+    "construção e reforma",
+    "crédito e dívidas",
+    "contrato, regras e direitos",
+    "documentos e custos do veículo",
+    "golpes e segurança",
+    "cancelamento, desistência e inadimplência",
+    "investimentos em geral"
+   ]
+  },
+  "Consórcio Magalu": {
+   "posts": 30,
+   "ritmo_90_dias": 29,
+   "ultimo_post": "2026-12-23",
+   "posts_por_semana": 2.4,
+   "frentes": [
+    [
+     "veículo",
+     8
+    ],
+    [
+     "geral",
+     5
+    ],
+    [
+     "imóvel",
+     5
+    ],
+    [
+     "educação financeira",
+     4
+    ]
+   ],
+   "fala_de": [
+    "caminhões, máquinas e agro",
+    "planejamento e educação financeira",
+    "construção e reforma",
+    "documentos e custos do veículo",
+    "comprar ou trocar veículo"
+   ],
+   "nao_fala_de": [
+    "mercado e indicadores",
+    "institucional e campanhas",
+    "contemplação e assembleia",
+    "carta contemplada, ágio e venda de cota",
+    "consórcio x financiamento e outras opções",
+    "FGTS",
+    "crédito e dívidas",
+    "lances",
+    "golpes e segurança",
+    "cancelamento, desistência e inadimplência",
+    "impostos e reforma tributária",
+    "investimentos em geral"
+   ]
+  },
+  "Ademicon": {
+   "posts": 30,
+   "ritmo_90_dias": 0,
+   "ultimo_post": "2026-04-30",
+   "posts_por_semana": 0.2,
+   "frentes": [
+    [
+     "imóvel",
+     8
+    ],
+    [
+     "geral",
+     7
+    ],
+    [
+     "veículo",
+     5
+    ],
+    [
+     "educação financeira",
+     5
+    ]
+   ],
+   "fala_de": [
+    "planejamento e educação financeira",
+    "comprar imóvel",
+    "documentos e custos do veículo",
+    "parcelas, taxas e reajuste",
+    "comprar ou trocar veículo"
+   ],
+   "nao_fala_de": [
+    "mercado e indicadores",
+    "institucional e campanhas",
+    "caminhões, máquinas e agro",
+    "alavancagem, renda e patrimônio",
+    "consórcio x financiamento e outras opções",
+    "golpes e segurança",
+    "cancelamento, desistência e inadimplência"
+   ]
+  },
+  "Canopus": {
+   "posts": 30,
+   "ritmo_90_dias": 11,
+   "ultimo_post": "2026-12-17",
+   "posts_por_semana": 0.9,
+   "frentes": [
+    [
+     "imóvel",
+     8
+    ],
+    [
+     "geral",
+     7
+    ],
+    [
+     "educação financeira",
+     4
+    ],
+    [
+     "veículo",
+     3
+    ]
+   ],
+   "fala_de": [
+    "planejamento e educação financeira",
+    "como funciona o consórcio",
+    "contemplação e assembleia",
+    "consórcio para empresas",
+    "comprar ou trocar veículo"
+   ],
+   "nao_fala_de": [
+    "serviços e sonhos",
+    "institucional e campanhas",
+    "carta contemplada, ágio e venda de cota",
+    "crédito e dívidas",
+    "golpes e segurança",
+    "cancelamento, desistência e inadimplência",
+    "investimentos em geral"
+   ]
+  },
+  "Servopa": {
+   "posts": 0,
+   "ritmo_90_dias": 0,
+   "ultimo_post": null,
+   "posts_por_semana": null,
+   "frentes": [],
+   "fala_de": [],
+   "nao_fala_de": [
+    "planejamento e educação financeira",
+    "comprar ou trocar veículo",
+    "como funciona o consórcio",
+    "comprar imóvel",
+    "mercado e indicadores",
+    "serviços e sonhos",
+    "parcelas, taxas e reajuste",
+    "institucional e campanhas",
+    "contemplação e assembleia",
+    "caminhões, máquinas e agro",
+    "alavancagem, renda e patrimônio",
+    "carta contemplada, ágio e venda de cota",
+    "construção e reforma",
+    "consórcio x financiamento e outras opções",
+    "FGTS",
+    "carta de crédito: uso e documentos",
+    "crédito e dívidas",
+    "contrato, regras e direitos",
+    "consórcio para empresas",
+    "lances",
+    "documentos e custos do veículo",
+    "golpes e segurança",
+    "cancelamento, desistência e inadimplência",
+    "impostos e reforma tributária",
+    "investimentos em geral"
+   ]
+  },
+  "Recon": {
+   "posts": 30,
+   "ritmo_90_dias": 12,
+   "ultimo_post": "2026-12-28",
+   "posts_por_semana": 0.9,
+   "frentes": [
+    [
+     "educação financeira",
+     8
+    ],
+    [
+     "veículo",
+     8
+    ],
+    [
+     "imóvel",
+     5
+    ],
+    [
+     "serviços",
+     3
+    ]
+   ],
+   "fala_de": [
+    "comprar ou trocar veículo",
+    "planejamento e educação financeira",
+    "serviços e sonhos",
+    "comprar imóvel",
+    "alavancagem, renda e patrimônio"
+   ],
+   "nao_fala_de": [
+    "mercado e indicadores",
+    "carta contemplada, ágio e venda de cota",
+    "consórcio x financiamento e outras opções",
+    "carta de crédito: uso e documentos",
+    "crédito e dívidas",
+    "consórcio para empresas",
+    "lances",
+    "golpes e segurança",
+    "cancelamento, desistência e inadimplência",
+    "impostos e reforma tributária",
+    "investimentos em geral"
+   ]
+  },
+  "Consórcio Solução": {
+   "posts": 9,
+   "ritmo_90_dias": 0,
+   "ultimo_post": "2026-06-23",
+   "posts_por_semana": 0.2,
+   "frentes": [
+    [
+     "institucional",
+     6
+    ],
+    [
+     "veículo",
+     1
+    ],
+    [
+     "geral",
+     1
+    ],
+    [
+     "crédito",
+     1
+    ]
+   ],
+   "fala_de": [
+    "institucional e campanhas",
+    "comprar ou trocar veículo",
+    "lances",
+    "planejamento e educação financeira"
+   ],
+   "nao_fala_de": [
+    "comprar imóvel",
+    "mercado e indicadores",
+    "serviços e sonhos",
+    "parcelas, taxas e reajuste",
+    "caminhões, máquinas e agro",
+    "alavancagem, renda e patrimônio",
+    "carta contemplada, ágio e venda de cota",
+    "construção e reforma",
+    "FGTS",
+    "carta de crédito: uso e documentos",
+    "crédito e dívidas",
+    "contrato, regras e direitos",
+    "consórcio para empresas",
+    "documentos e custos do veículo",
+    "golpes e segurança",
+    "cancelamento, desistência e inadimplência",
+    "impostos e reforma tributária",
+    "investimentos em geral"
+   ]
+  },
+  "Consórcio Nacional Volkswagen": {
+   "posts": 30,
+   "ritmo_90_dias": 28,
+   "ultimo_post": "2026-12-29",
+   "posts_por_semana": 0.1,
+   "frentes": [
+    [
+     "educação financeira",
+     11
+    ],
+    [
+     "veículo",
+     10
+    ],
+    [
+     "crédito",
+     3
+    ],
+    [
+     "pesados e agro",
+     3
+    ]
+   ],
+   "fala_de": [
+    "planejamento e educação financeira",
+    "comprar ou trocar veículo",
+    "consórcio x financiamento e outras opções",
+    "caminhões, máquinas e agro",
+    "parcelas, taxas e reajuste"
+   ],
+   "nao_fala_de": [
+    "comprar imóvel",
+    "serviços e sonhos",
+    "institucional e campanhas",
+    "alavancagem, renda e patrimônio",
+    "carta contemplada, ágio e venda de cota",
+    "construção e reforma",
+    "FGTS",
+    "investimentos em geral"
+   ]
+  },
+  "Inter": {
+   "posts": 18,
+   "ritmo_90_dias": 0,
+   "ultimo_post": "2024-03-12",
+   "posts_por_semana": 0.2,
+   "frentes": [
+    [
+     "veículo",
+     8
+    ],
+    [
+     "geral",
+     5
+    ],
+    [
+     "imóvel",
+     4
+    ],
+    [
+     "crédito",
+     1
+    ]
+   ],
+   "fala_de": [
+    "comprar ou trocar veículo",
+    "como funciona o consórcio",
+    "contemplação e assembleia",
+    "institucional e campanhas",
+    "carta de crédito: uso e documentos"
+   ],
+   "nao_fala_de": [
+    "planejamento e educação financeira",
+    "mercado e indicadores",
+    "serviços e sonhos",
+    "caminhões, máquinas e agro",
+    "alavancagem, renda e patrimônio",
+    "carta contemplada, ágio e venda de cota",
+    "construção e reforma",
+    "consórcio x financiamento e outras opções",
+    "crédito e dívidas",
+    "consórcio para empresas",
+    "golpes e segurança",
+    "cancelamento, desistência e inadimplência",
+    "impostos e reforma tributária",
+    "investimentos em geral"
+   ]
+  },
+  "DP Consórcios": {
+   "posts": 30,
+   "ritmo_90_dias": 11,
+   "ultimo_post": "2026-12-21",
+   "posts_por_semana": 0.9,
+   "frentes": [
+    [
+     "geral",
+     13
+    ],
+    [
+     "imóvel",
+     6
+    ],
+    [
+     "investimento",
+     3
+    ],
+    [
+     "crédito",
+     2
+    ]
+   ],
+   "fala_de": [
+    "parcelas, taxas e reajuste",
+    "impostos e reforma tributária",
+    "alavancagem, renda e patrimônio",
+    "carta contemplada, ágio e venda de cota",
+    "planejamento e educação financeira"
+   ],
+   "nao_fala_de": [
+    "mercado e indicadores",
+    "institucional e campanhas",
+    "FGTS",
+    "documentos e custos do veículo"
+   ]
+  },
+  "Loja Corr Consórcios": {
+   "posts": 22,
+   "ritmo_90_dias": 2,
+   "ultimo_post": "2026-11-10",
+   "posts_por_semana": 0.1,
+   "frentes": [
+    [
+     "geral",
+     7
+    ],
+    [
+     "imóvel",
+     5
+    ],
+    [
+     "serviços",
+     3
+    ],
+    [
+     "veículo",
+     3
+    ]
+   ],
+   "fala_de": [
+    "institucional e campanhas",
+    "comprar imóvel",
+    "mercado e indicadores",
+    "contemplação e assembleia",
+    "serviços e sonhos"
+   ],
+   "nao_fala_de": [
+    "carta contemplada, ágio e venda de cota",
+    "consórcio x financiamento e outras opções",
+    "crédito e dívidas",
+    "contrato, regras e direitos",
+    "consórcio para empresas",
+    "documentos e custos do veículo",
+    "golpes e segurança",
+    "cancelamento, desistência e inadimplência",
+    "impostos e reforma tributária",
+    "investimentos em geral"
+   ]
+  },
+  "Rodobens": {
+   "posts": 30,
+   "ritmo_90_dias": 30,
+   "ultimo_post": "2026-12-18",
+   "posts_por_semana": 6.5,
+   "frentes": [
+    [
+     "geral",
+     10
+    ],
+    [
+     "veículo",
+     8
+    ],
+    [
+     "educação financeira",
+     8
+    ],
+    [
+     "serviços",
+     2
+    ]
+   ],
+   "fala_de": [
+    "planejamento e educação financeira",
+    "outros",
+    "comprar ou trocar veículo",
+    "documentos e custos do veículo",
+    "serviços e sonhos"
+   ],
+   "nao_fala_de": [
+    "comprar imóvel",
+    "mercado e indicadores",
+    "parcelas, taxas e reajuste",
+    "institucional e campanhas",
+    "contemplação e assembleia",
+    "caminhões, máquinas e agro",
+    "carta contemplada, ágio e venda de cota",
+    "consórcio x financiamento e outras opções",
+    "FGTS",
+    "carta de crédito: uso e documentos",
+    "contrato, regras e direitos",
+    "golpes e segurança",
+    "cancelamento, desistência e inadimplência",
+    "impostos e reforma tributária"
+   ]
+  },
+  "Fellipe Consórcios": {
+   "posts": 22,
+   "ritmo_90_dias": 0,
+   "ultimo_post": "2026-09-09",
+   "posts_por_semana": 0.9,
+   "frentes": [
+    [
+     "imóvel",
+     10
+    ],
+    [
+     "geral",
+     5
+    ],
+    [
+     "veículo",
+     4
+    ],
+    [
+     "crédito",
+     3
+    ]
+   ],
+   "fala_de": [
+    "comprar imóvel",
+    "lances",
+    "como funciona o consórcio",
+    "consórcio x financiamento e outras opções",
+    "construção e reforma"
+   ],
+   "nao_fala_de": [
+    "mercado e indicadores",
+    "serviços e sonhos",
+    "institucional e campanhas",
+    "caminhões, máquinas e agro",
+    "carta contemplada, ágio e venda de cota",
+    "crédito e dívidas",
+    "consórcio para empresas",
+    "documentos e custos do veículo",
+    "cancelamento, desistência e inadimplência",
+    "impostos e reforma tributária",
+    "investimentos em geral"
+   ]
+  },
+  "Tramontana": {
+   "posts": 25,
+   "ritmo_90_dias": 0,
+   "ultimo_post": "2020-08-19",
+   "posts_por_semana": 33.6,
+   "frentes": [
+    [
+     "institucional",
+     11
+    ],
+    [
+     "geral",
+     7
+    ],
+    [
+     "imóvel",
+     4
+    ],
+    [
+     "educação financeira",
+     2
+    ]
+   ],
+   "fala_de": [
+    "institucional e campanhas",
+    "planejamento e educação financeira",
+    "comprar imóvel",
+    "contrato, regras e direitos",
+    "consórcio x financiamento e outras opções"
+   ],
+   "nao_fala_de": [
+    "comprar ou trocar veículo",
+    "mercado e indicadores",
+    "serviços e sonhos",
+    "parcelas, taxas e reajuste",
+    "caminhões, máquinas e agro",
+    "alavancagem, renda e patrimônio",
+    "construção e reforma",
+    "crédito e dívidas",
+    "consórcio para empresas",
+    "documentos e custos do veículo",
+    "golpes e segurança",
+    "cancelamento, desistência e inadimplência",
+    "impostos e reforma tributária",
+    "investimentos em geral"
+   ]
+  },
+  "Klubi": {
+   "posts": 30,
+   "ritmo_90_dias": 30,
+   "ultimo_post": "2026-12-16",
+   "posts_por_semana": 7.3,
+   "frentes": [
+    [
+     "imóvel",
+     15
+    ],
+    [
+     "serviços",
+     7
+    ],
+    [
+     "veículo",
+     3
+    ],
+    [
+     "geral",
+     3
+    ]
+   ],
+   "fala_de": [
+    "comprar imóvel",
+    "serviços e sonhos",
+    "comprar ou trocar veículo",
+    "como funciona o consórcio",
+    "consórcio para empresas"
+   ],
+   "nao_fala_de": [
+    "mercado e indicadores",
+    "institucional e campanhas",
+    "caminhões, máquinas e agro",
+    "carta contemplada, ágio e venda de cota",
+    "crédito e dívidas",
+    "documentos e custos do veículo",
+    "golpes e segurança",
+    "cancelamento, desistência e inadimplência",
+    "impostos e reforma tributária",
+    "investimentos em geral"
+   ]
+  },
+  "Blog do Consórcio": {
+   "posts": 30,
+   "ritmo_90_dias": 0,
+   "ultimo_post": "2025-02-25",
+   "posts_por_semana": 0.9,
+   "frentes": [
+    [
+     "investimento",
+     5
+    ],
+    [
+     "geral",
+     5
+    ],
+    [
+     "crédito",
+     5
+    ],
+    [
+     "serviços",
+     4
+    ]
+   ],
+   "fala_de": [
+    "como funciona o consórcio",
+    "planejamento e educação financeira",
+    "comprar ou trocar veículo",
+    "contemplação e assembleia",
+    "comprar imóvel"
+   ],
+   "nao_fala_de": [
+    "institucional e campanhas",
+    "carta contemplada, ágio e venda de cota",
+    "FGTS",
+    "contrato, regras e direitos",
+    "consórcio para empresas",
+    "lances",
+    "documentos e custos do veículo",
+    "cancelamento, desistência e inadimplência",
+    "impostos e reforma tributária"
+   ]
+  }
+ },
+ "titulos": {
+  "total": 506,
+  "tamanho_mediano": 61,
+  "padroes": {
+   "pergunta (?)": "28%",
+   "começa com \"como\"": "12%",
+   "contém \"o que é\"": "6%",
+   "lista com número": "5%",
+   "contém \"vale a pena\"": "3%",
+   "guia": "2%",
+   "traz o ano": "8%",
+   "dois pontos ou travessão": "46%",
+   "comparativo (x, vs, ou)": "7%"
+  }
+ },
+ "descricao_mediana": 146,
+ "texto": {
+  "palavras_mediana": 856,
+  "com_faq": "30%",
+  "com_video": "5%",
+  "chamadas": [
+   [
+    "simulador",
+    109
+   ],
+   [
+    "material",
+    47
+   ],
+   [
+    "whatsapp",
+    43
+   ],
+   [
+    "atendimento",
+    35
+   ]
+  ],
+  "imagens_no_texto_mediana": 0.0
+ },
+ "comentarios": {
+  "posts_com_numero": 181,
+  "posts_comentados": 2,
+  "mais_comentados": [
+   {
+    "fonte": "ABAC",
+    "titulo": "Ter o nome limpo garante acesso ao crédito no banco?",
+    "comentarios": 2,
+    "url": "https://blog.abac.org.br/educacao-financeira/ter-o-nome-limpo-garante-acesso-ao-credito-no-banco"
+   },
+   {
+    "fonte": "ABAC",
+    "titulo": "Consórcio em 2027: cenário econômico pode moderar crescimento",
+    "comentarios": 2,
+    "url": "https://blog.abac.org.br/drops-de-mercado/consorcios-em-2027-cenario-economico-pode-moderar-crescimento"
+   }
+  ]
+ },
+ "tags_mais_usadas": [
+  [
+   "consorcio",
+   65
+  ],
+  [
+   "volkswagen",
+   28
+  ],
+  [
+   "financas",
+   28
+  ],
+  [
+   "#educacaofinanceira #consorciointeligente #consorciocanopus #taxaselic #planejamentofinanceiro #facaacontecer",
+   27
+  ],
+  [
+   "consorcio de imoveis",
+   20
+  ],
+  [
+   "sistema de consorcios",
+   20
+  ],
+  [
+   "destaque",
+   19
+  ],
+  [
+   "mercado de consorcios",
+   16
+  ],
+  [
+   "educacao financeira",
+   16
+  ],
+  [
+   "abac",
+   15
+  ],
+  [
+   "planejamento financeiro",
+   13
+  ],
+  [
+   "consorcio de servicos",
+   10
+  ],
+  [
+   "consorcio de carro",
+   9
+  ],
+  [
+   "consorcio de motocicletas",
+   8
+  ],
+  [
+   "consorcio de veiculos leves",
+   8
+  ],
+  [
+   "contemplacao",
+   8
+  ],
+  [
+   "vendas de cotas",
+   7
+  ],
+  [
+   "consorcio de veiculos pesados",
+   7
+  ],
+  [
+   "consorcio de eletroeletronicos",
+   7
+  ],
+  [
+   "bomconsorcio",
+   7
+  ],
+  [
+   "participantes ativos",
+   6
+  ],
+  [
+   "hs consorcios",
+   6
+  ],
+  [
+   "consorcio de carros",
+   6
+  ],
+  [
+   "creditos comercializados",
+   5
+  ],
+  [
+   "dados economicos",
+   5
+  ],
+  [
+   "contemplacoes",
+   5
+  ],
+  [
+   "crescimento dos consorcios",
+   5
+  ],
+  [
+   "consorcio pelo brasil",
+   5
+  ],
+  [
+   "banco central",
+   4
+  ],
+  [
+   "fgts",
+   4
+  ]
+ ],
+ "imagens": {
+  "capas_medidas": 476,
+  "tamanhos_mais_usados": [
+   [
+    "1200x800",
+    90
+   ],
+   [
+    "1700x670",
+    30
+   ],
+   [
+    "900x471",
+    30
+   ],
+   [
+    "1000x628",
+    21
+   ],
+   [
+    "1200x628",
+    20
+   ],
+   [
+    "600x340",
+    20
+   ],
+   [
+    "2560x1707",
+    17
+   ],
+   [
+    "1000x667",
+    16
+   ],
+   [
+    "1672x941",
+    13
+   ],
+   [
+    "640x270",
+    10
+   ],
+   [
+    "725x483",
+    10
+   ],
+   [
+    "1080x1080",
+    8
+   ]
+  ],
+  "proporcoes": [
+   [
+    "3:2",
+    245
+   ],
+   [
+    "1,91:1",
+    104
+   ],
+   [
+    "16:9",
+    64
+   ],
+   [
+    "1:1",
+    42
+   ],
+   [
+    "4:3",
+    14
+   ],
+   [
+    "4:5",
+    7
+   ]
+  ],
+  "formatos": [
+   [
+    "jpg",
+    151
+   ],
+   [
+    "png",
+    146
+   ],
+   [
+    "jpeg",
+    146
+   ],
+   [
+    "webp",
+    27
+   ],
+   [
+    "avif",
+    6
+   ]
+  ],
+  "por_blog": {
+   "ABAC": "1080x1080",
+   "Embracon": "1200x628",
+   "Bom Consórcio": "1200x800",
+   "HS Consórcios": "640x270",
+   "Caixa Consórcio": "1700x670",
+   "Consórcio Magalu": "1200x800",
+   "Ademicon": "725x483",
+   "Canopus": "1200x800",
+   "Servopa": null,
+   "Recon": "2560x1707",
+   "Consórcio Solução": "1080x1350",
+   "Consórcio Nacional Volkswagen": "1200x800",
+   "Inter": "1200x900",
+   "DP Consórcios": "900x471",
+   "Loja Corr Consórcios": "600x340",
+   "Rodobens": null,
+   "Fellipe Consórcios": "1600x900",
+   "Tramontana": "1000x628",
+   "Klubi": "1672x941",
+   "Blog do Consórcio": "1000x667"
+  }
+ }
+}

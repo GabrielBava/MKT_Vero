@@ -4,7 +4,7 @@ tipo: plano
 campanha: central-de-conteudo
 agente: chefe-de-marketing
 data: 2026-12-30
-versao: v2
+versao: v3
 status: interno
 canal: n/a
 etapa-funil: n/a
@@ -79,6 +79,14 @@ auditoria: n/a
 | P-022 | Consórcio e capital de giro: comprar o bem sem tirar dinheiro do caixa da empresa | 2 | usuário (30/12) | empresas | meio | carrossel + LinkedIn + blog | perene | 3 | 4 | 3 | 10 | ideia [VERIFICAR: a carta só compra bens ou serviços da categoria; não vira dinheiro livre] |
 | P-023 | Cartas contempladas disponíveis (veículo e imóvel), em stories e campanhas, como chamariz e sem "tabelinha" | 5 | usuário (30/12) | consórcio | fundo | stories + campanha + comunidade | recorrente | 4 | 5 | 4 | 13 | formato aprovado. Aguardando cartas reais: dados reais, condições claras, transferência sujeita à administradora |
 | P-024 | Para corretores: como o consórcio entra na venda de imóveis [tema INFERIDO — validar] | 4 | usuário (Academy e parcerias) | mercado imobiliário | topo (parceiros) | LinkedIn + reels | perene | 2 | 3 | 3 | 8 | ideia (a partir do Academy) |
+| P-025 | Desistir do consórcio: o que acontece com o dinheiro já pago e quando ele volta | 1 | mapa editorial dos blogs (30/12) | consórcio | meio | blog + carrossel + reels | perene | 4 | 4 | 4 | 12 | ideia [VERIFICAR Lei 11.795/2008 e contrato da administradora] |
+| P-026 | O titular faleceu: o que acontece com a cota de consórcio | 1 | mapa editorial dos blogs (30/12) | consórcio | meio | blog + reels | perene | 3 | 3 | 4 | 10 | ideia [VERIFICAR contrato e seguro] |
+| P-027 | Contrato de consórcio: o que conferir antes de assinar | 1 | mapa editorial dos blogs (30/12) | consórcio | fundo | blog + carrossel salvável | perene | 4 | 5 | 4 | 13 | ideia |
+| P-028 | Imposto sobre aluguel em 2027 para quem compra imóvel para renda | 3 | mapa editorial dos blogs (30/12) | imobiliário | meio | blog + LinkedIn | perene | 3 | 4 | 3 | 10 | ideia [VERIFICAR regra com fonte oficial] |
+| P-029 | Fui contemplado: o que fazer, passo a passo, até usar a carta | 1 | mapa editorial dos blogs (30/12) | consórcio | meio | blog + carrossel | perene | 4 | 4 | 4 | 12 | ideia (o blog não tem post próprio de contemplação) |
+| P-030 | Nome negativado e score: dá para entrar e dá para usar a carta? | 1 | mapa editorial dos blogs (30/12) | crédito e financiamento | meio | blog + reels | perene | 4 | 4 | 4 | 12 | ideia [VERIFICAR regra por administradora] |
+| P-031 | Vender a cota: como funciona, o que é ágio e o que ninguém garante | 1 | mapa editorial dos blogs (30/12) | consórcio | meio | blog + reels | perene | 3 | 3 | 3 | 9 | ideia |
+| P-032 | Dados do setor no mês (ABAC): o que mudou e o que isso diz para quem vai comprar | 3 | mapa editorial dos blogs (30/12) | consórcio | topo | blog + comunidade + story | recorrente (mensal) | 3 | 2 | 5 | 10 | ideia (recorrente, fim do mês) |
 
 **Temas do radar:** ainda não há. O mapa de players de 20/12 só leu bios. Os temas entram depois da 1ª coleta do radar, em janeiro (Apify liberado a partir de 04/01/2027).
 
@@ -87,3 +95,4 @@ auditoria: n/a
 ## Histórico
 - 2026-12-30 · v1 · criada pelo Chefe com 17 pautas iniciais, depois da aprovação do ponto 2.
 - 2026-12-30 · v2 · coluna de pilar (MVP aprovado) e 7 pautas novas (P-018 a P-024): aquisição, investimento, cartas contempladas e Academy.
+- 2026-12-30 · v3 · 8 pautas (P-025 a P-032) vindas das lacunas dos 20 blogs. Aguardam a validação do usuário.

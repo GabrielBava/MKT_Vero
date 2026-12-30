@@ -22,7 +22,7 @@ Documento vivo do desenho, feito em rodadas, ponto a ponto, com o usuário. Cada
 | 1 | Calendário editorial | **rodada 1 aprovada em 2026-12-30** ("Do calendário sim… armazene isso") |
 | 2 | Biblioteca de pautas | **rodada 1 aprovada em 2026-12-30** ("Pode ser, vamos fechar assim") · arquivo vivo em `02-criacao/planejamento/biblioteca-de-pautas.md` |
 | 2b | Roadmap de iniciativas e YouTube | aprovado para o roadmap ("Todas elas") · como montar o YouTube: validar depois (seção 2.2) |
-| 2c | Blog (SEO) e monitor de blogs | requisitos registrados em 2026-12-30 (seção 2.3) · 20 blogs recebidos (seção 2.4) · coleta inicial: aguardando o OK do usuário |
+| 2c | Blog (SEO) e monitor de blogs | requisitos registrados em 2026-12-30 (seção 2.3) · 20 blogs recebidos (seção 2.4) · **1ª coleta feita em 30/12**: 506 posts de 19 blogs, sem Apify. Mapa em `01-referencias/tendencias/2026-12-30_central-de-conteudo_mapa-editorial-blogs.md`; quadro em `2026-12-30_central-de-conteudo_tarefas.md` |
 | 3 | Pilares de conteúdo | **MVP aprovado em 2026-12-30** ("Fazem… vamos no primeiro no MVP nesse modelo") · seção 3 |
 | 4 | Reciclagem (um conteúdo vira vários) | **aprovada em 2026-12-30** ("Quero, pode ser sim") · formato da conversa por voz, validar (seção 4) |
 | 4b | Briefing das 7h | proposta da conversa por voz (seção 1.7), validar |
@@ -244,7 +244,7 @@ O texto da proposta aprovada segue abaixo.
 - **Nada foi montado:** em 30/12 o usuário pediu só o desenho, para montar depois.
 
 ### 2.4 Fontes do monitor de blogs (lista do usuário, recebida em 30/12)
-São 20 blogs (o da Canopus veio duas vezes na lista). Nada foi coletado: a coleta inicial espera o OK do usuário e a revisão do monitor que ele já montou.
+São 20 blogs (o da Canopus veio duas vezes na lista). O usuário liberou a coleta em 30/12 e ela foi feita no mesmo dia com `ferramentas/monitor_blogs.py`. A Servopa bloqueia leitura automática. O CRM já tem um leitor de RSS (guia Blog, ramo ainda fora do principal).
 
 | # | Blog | Endereço | Tipo [INFERIDO — validar] |
 |---|---|---|---|
@@ -319,7 +319,7 @@ O desenho completo está em `06-ciclo/planos/2026-12-30_central-de-conteudo_dese
 
 ## Pendências
 - **Do usuário:**
-  - acesso ao monitor de publicações que ele já fez (revisar antes de montar o nosso) e o OK para a coleta inicial dos 20 blogs;
+  - olhar a prévia do CRM (nada vai para produção sem o OK dele);
   - inventário das LPs e dos botões (página, botão, frase do WhatsApp), ver o desenho do rastreamento;
   - como funciona hoje a automação do Direct ("Engenharia de Vendas" e "Interação Social" no CRM) e o que é o "book";
   - dúvidas e FAQ que ele anotou;
@@ -347,12 +347,12 @@ O desenho completo está em `06-ciclo/planos/2026-12-30_central-de-conteudo_dese
 | 2026-12-30 | Fechar o ponto 2 e criar a biblioteca de pautas; levar as 6 iniciativas ao roadmap; incluir o YouTube como canal | sim ("Todas elas", "Pode ser, vamos fechar assim") | `02-criacao/planejamento/biblioteca-de-pautas.md` (17 pautas) e seções 2.1 e 2.2 |
 | 2026-12-30 | Pilares de conteúdo como MVP; pautas de aquisição, investimento, cartas contempladas e Academy | sim ("Fazem, vamos fazer nesse primeiro momento assim… MVP"; "quero que tenha essas pautas") | seção 3; biblioteca v2 com a coluna de pilar e as pautas P-018 a P-024 |
 | 2026-12-30 | Reciclagem, blog (SEO), monitor de blogs e briefing das 7h | sim para a reciclagem ("Quero, pode ser sim"); o resto é registro do desenho, nada montado | seções 1.7, 2.3 e 4 |
-| 2026-12-30 | Fontes do monitor de blogs | lista enviada pelo usuário (20 blogs); coleta inicial ainda não liberada | seção 2.4 |
+| 2026-12-30 | Fontes do monitor de blogs | lista enviada pelo usuário (20 blogs); coleta liberada por ele ("vou ir deixar você executar") e feita: US$ 0 | seção 2.4 |
 | 2026-12-30 | Desenho do rastreamento post → lead | sim ("Sim, sim, desenha, pode desenhar") | `06-ciclo/planos/2026-12-30_central-de-conteudo_desenho_rastreamento-post-lead.md` |
 
 ## Próximos passos
 1. **Próxima rodada:** CAC por post (o usuário pediu para depois do rastreamento), passo a passo do rastreamento de anúncios, os outros pontos que o usuário vai trazer e como montar o YouTube.
-2. **Do usuário:** OK para a coleta inicial dos 20 blogs e acesso ao monitor que ele já tem, inventário de LPs e botões, FAQ anotado e autoridades de referência.
+2. **Do usuário:** olhar a prévia do CRM, validar as pautas P-025 a P-032, inventário de LPs e botões, FAQ anotado e autoridades de referência.
 3. **1ª triagem da biblioteca:** segunda, 04/01/2027, na validação do calendário com o usuário (mesmo dia do 1º Focus do ano).
 4. **Sugestão de prazo para os modelos:** produzir e auditar os 3 modelos da Selic e o do Focus até 20/01/2027, uma semana antes do 1º Copom. Equipe: `diretor-marca` → `copywriter` ∥ `criador-criativos` → `auditor-qualidade`. Depende do OK do usuário.
 5. **Monitoramento automático:** rotina agendada às segundas depois do Focus e às quartas de Copom depois das 18h30. Só depois dos modelos aprovados e da integração com o CRM, e com o OK do usuário.
