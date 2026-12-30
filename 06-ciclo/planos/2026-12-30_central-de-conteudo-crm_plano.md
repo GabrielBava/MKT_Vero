@@ -9,7 +9,7 @@ status: interno
 canal: n/a
 etapa-funil: n/a
 hipotese: n/a
-fontes: [conversa por voz de 2026-12-29 (registro de voz, não verificado), mensagem do usuário de 2026-12-30, calendário do Copom 2027 (Banco Central, Comunicado nº 45.452, de 23/06/2026, via imprensa), 00-marca/, CLAUDE.md]
+fontes: [conversas por voz de 2026-12-29 e 2026-12-30 (registro de voz, não verificado), mensagens do usuário de 2026-12-30 (inclusive a lista de 20 blogs), 02-criacao/planejamento/biblioteca-de-pautas.md, 01-referencias/concorrentes/2026-11-23_tramontana-consorcios_teardown.md, calendário do Copom 2027 (Banco Central, Comunicado nº 45.452, de 23/06/2026, via imprensa), 00-marca/, CLAUDE.md]
 auditoria: n/a
 ---
 
@@ -22,9 +22,12 @@ Documento vivo do desenho, feito em rodadas, ponto a ponto, com o usuário. Cada
 | 1 | Calendário editorial | **rodada 1 aprovada em 2026-12-30** ("Do calendário sim… armazene isso") |
 | 2 | Biblioteca de pautas | **rodada 1 aprovada em 2026-12-30** ("Pode ser, vamos fechar assim") · arquivo vivo em `02-criacao/planejamento/biblioteca-de-pautas.md` |
 | 2b | Roadmap de iniciativas e YouTube | aprovado para o roadmap ("Todas elas") · como montar o YouTube: validar depois (seção 2.2) |
-| 3 | Pilares de conteúdo | proposta em discussão (seção 3) |
-| 4 | Reciclagem (um conteúdo vira vários) | a discutir |
-| 5 | Rastreamento post → lead (UTM por post, custo, CAC por post) | o usuário já decidiu vincular; detalhar |
+| 2c | Blog (SEO) e monitor de blogs | requisitos registrados em 2026-12-30 (seção 2.3) · 20 blogs recebidos (seção 2.4) · coleta inicial: aguardando o OK do usuário |
+| 3 | Pilares de conteúdo | **MVP aprovado em 2026-12-30** ("Fazem… vamos no primeiro no MVP nesse modelo") · seção 3 |
+| 4 | Reciclagem (um conteúdo vira vários) | **aprovada em 2026-12-30** ("Quero, pode ser sim") · formato da conversa por voz, validar (seção 4) |
+| 4b | Briefing das 7h | proposta da conversa por voz (seção 1.7), validar |
+| 5 | Rastreamento post → lead | **desenho registrado em 2026-12-30** ("Sim, sim, desenha, pode desenhar") · seção 5 e arquivo próprio · nada montado |
+| 5b | CAC por post | próxima rodada (o usuário pediu para depois do rastreamento) |
 
 ## Objetivo e métrica
 - **Objetivo:** levar a gestão do conteúdo da agência para o CRM próprio da Vero. Tudo o que a agência produz vira um item no CRM, passa pela aprovação do usuário e é publicado pelas integrações do CRM.
@@ -127,6 +130,17 @@ Limite de hoje: esta sessão não acompanha a divulgação em tempo real nem man
   - LinkedIn e blog: dados do CRM ou do GA4. [PENDENTE]
 - **Revisão:** mensal.
 
+### 1.7 Briefing das 7h (proposta da conversa por voz de 30/12; validar)
+O usuário trabalha melhor de manhã cedo e quer concentrar as aprovações nesse horário.
+- **Quando:** todo dia útil às 7h, numa mensagem só (pelo CRM, com aviso no WhatsApp). [PENDENTE: como o CRM avisa]
+- **Três blocos:**
+  1. as notícias do dia (trilha reativa);
+  2. o que os blogs estão falando (monitor de blogs, seção 2.3), com o assunto do momento em destaque;
+  3. a fila de aprovação: o post do blog e as notas da comunidade.
+- **Depois da aprovação:** as notas da comunidade (grupo de WhatsApp) saem ao longo do dia, nos horários em que o grupo está mais ativo.
+- **Exceção:** Selic e Focus seguem o fluxo urgente (seção 1.4) e chegam na hora.
+- **Regra da casa (CLAUDE.md §4.2 e §4.3):** cada item da fila chega já auditado, com canal e horário. O "aprovar" do briefing vale só para os itens listados nele.
+
 ---
 
 ## 2. Biblioteca de pautas (rodada 1, aprovada em 2026-12-30)
@@ -216,46 +230,130 @@ O texto da proposta aprovada segue abaixo.
   - duração e frequência.
 - **Nota:** na mensagem de 30/12 o usuário citou "SET" entre os custos. Foi entendido como CET (custo efetivo total). Se era o DFI, ele já está na P-007.
 
+### 2.3 Blog (SEO) e monitor de blogs (requisitos do usuário em 30/12; montar depois)
+- **Para que serve o blog:** SEO, aparecer no Google. Cada artigo mira uma palavra-chave. Proposta: organizar em títulos-mestre (a página principal de cada tema) com artigos menores ligados a ela [INFERIDO — validar o que o usuário chama de "títulos mestres"].
+- **Monitor de blogs:**
+  - **Fontes:** os 20 blogs da lista do usuário (seção 2.4).
+  - **Em cada post novo:** título, data, tema e frente (imóvel, veículo, crédito, mercado).
+  - **Assunto do momento:** quando vários blogs falam do mesmo tema na mesma janela, vira pauta perecível com prioridade. Em geral nasce de um movimento de mercado.
+  - **Mapa de brechas:** o que cada blog fala e o que não fala (há quem fale mais de imóvel e quem fale mais de veículo).
+  - **Coleta inicial:** ler os últimos posts de cada blog para ter o contexto geral: o que falar, como falar e os títulos-mestre.
+  - **Como coletar** [proposta]: pelo RSS do blog quando houver (grátis); senão, leitura da página; Apify só dentro do orçamento semanal.
+  - **Antes de construir:** ver o monitor de publicações que o usuário já fez (ele já tem um monitor de blogs), para não duplicar.
+  - **Saída:** entra no briefing das 7h (seção 1.7) e na biblioteca de pautas (fonte 4).
+- **Nada foi montado:** em 30/12 o usuário pediu só o desenho, para montar depois.
+
+### 2.4 Fontes do monitor de blogs (lista do usuário, recebida em 30/12)
+São 20 blogs (o da Canopus veio duas vezes na lista). Nada foi coletado: a coleta inicial espera o OK do usuário e a revisão do monitor que ele já montou.
+
+| # | Blog | Endereço | Tipo [INFERIDO — validar] |
+|---|---|---|---|
+| 1 | ABAC | https://blog.abac.org.br/ | associação do setor |
+| 2 | Embracon | https://www.embracon.com.br/blog | administradora |
+| 3 | Bom Consórcio | https://www.bomconsorcio.com.br/blog/ | a classificar |
+| 4 | HS Consórcios | https://hsconsorcios.com.br/blog/ | administradora (com representantes; ver o mapa de players de 20/12) |
+| 5 | Caixa Consórcio | https://www.caixaconsorcio.com.br/blog/ | administradora de banco |
+| 6 | Consórcio Magalu | https://consorciomagalu.com.br/blog/ | administradora |
+| 7 | Ademicon | https://www.ademicon.com.br/blog | administradora |
+| 8 | Canopus | https://blog.consorciocanopus.com.br/ | administradora |
+| 9 | Servopa | https://www.consorcioservopa.com.br/blog/ | administradora |
+| 10 | Recon | https://consorciorecon.com.br/blog/ | administradora |
+| 11 | Consórcio Solução | https://www.consorciosolucao.com.br/blog/ | a classificar |
+| 12 | Consórcio Nacional Volkswagen | https://www.cnvw.com.br/blog | administradora de montadora |
+| 13 | Inter | https://blog.inter.co/para-simplificar-a-vida/consorcios/ | banco (só a seção de consórcios) |
+| 14 | DP Consórcios | https://www.dpconsorcios.com.br/blog | a classificar |
+| 15 | Loja Corr Consórcios | https://lojacorrconsorcios.com.br/blog/ | a classificar |
+| 16 | Rodobens | https://rodobens.com.br/blog/ | administradora |
+| 17 | Fellipe Consórcios | https://fellipeconsorcios.com.br/blog/ | a classificar |
+| 18 | Tramontana | https://blog.tramontanaconsorcios.com.br/ | a classificar |
+| 19 | Klubi | https://www.klubi.com.br/blog/ | administradora digital |
+| 20 | Blog do Consórcio | https://blogdoconsorcio.com.br/ | a classificar |
+
+- **Leitura por tipo** [proposta]: as administradoras e a ABAC mostram a pauta do setor; os blogs de quem vende (representantes, corretoras e portais) mostram como quem atende fala com o cliente. A coleta inicial confirma o tipo, a frente principal (imóvel, veículo ou as duas) e o ritmo de publicação de cada blog.
+- **Rodobens:** o link veio com `?internalTraffic=blog`; o monitor usa o endereço sem esse parâmetro.
+- **Tramontana:** o teste de 23/11 não encontrou a empresa (`01-referencias/concorrentes/2026-11-23_tramontana-consorcios_teardown.md`, interrompido). Este blog é a primeira pista concreta; dá para retomar o teardown quando o usuário quiser.
+
 ---
 
-## 3. Pilares de conteúdo (PROPOSTA, aguardando o usuário)
+## 3. Pilares de conteúdo (MVP aprovado em 2026-12-30)
+Aprovado como MVP ("Fazem, vamos fazer nesse primeiro momento assim… vamos no primeiro no MVP nesse modelo assim"). Não é definitivo: muda com os dados e com a empresa.
 
-| Pilar | O que entra | Para quê | Funil | Mistura do mês [INFERIDO — validar] | Canais principais |
+| Pilar | O que entra | Para quê | Funil | Mistura do mês [validar com dados] | Canais principais |
 |---|---|---|---|---|---|
-| 1 · Entender o consórcio | como funciona: lances, assembleia, contemplação, carta, taxas; imobiliário e veicular | alcance e salvamentos (meta dos 10 mil seguidores) | topo | 35% | Instagram, Shorts, blog |
-| 2 · Decidir com números | consórcio × financiamento, CET, custos que não aparecem, quando o consórcio faz sentido e quando não | consideração | meio | 20% | YouTube (aulas), blog, carrossel |
-| 3 · Mercado e notícias | Selic, Focus, mercado imobiliário e de crédito, tendências (trilha reativa e inteligência de mercado) | autoridade e comunidade | topo | 15% | comunidade, LinkedIn, stories |
-| 4 · Quem está do seu lado | o consultor, bastidores do atendimento, respostas da caixa de perguntas, parcerias locais; contemplados quando houver | confiança | meio | 20% | Instagram, LinkedIn, stories |
-| 5 · Próximo passo | simulação, isca, convite para o Direct ou WhatsApp, condições | lead | fundo | 10% | stories, Direct, comunidade |
+| 1 · Entender o consórcio | como funciona: lances, assembleia, contemplação, carta, taxas; imobiliário e veicular; dúvidas e FAQ | alcance, salvamentos e lead mais qualificado para a reunião | topo | 35% | Instagram, Shorts, blog |
+| 2 · Decidir com números | **aquisição:** consórcio × financiamento, × aluguel, × home equity, CET e custos que não aparecem. **Investimento:** alavancagem patrimonial, capital de giro, troca de frota. Quando o consórcio faz sentido e quando não | consideração | meio | 20% | YouTube (aulas), blog, carrossel, LinkedIn |
+| 3 · Mercado e notícias | Selic, Focus, mercado imobiliário e de crédito, tendências (trilha reativa, inteligência de mercado, monitor de blogs) | autoridade e comunidade | topo | 15% | comunidade, LinkedIn, stories, blog |
+| 4 · Quem está do seu lado | o consultor e a equipe, bastidores, o mercado de POA, respostas da caixa de perguntas, parcerias locais, autoridade técnica (Academy para colaboradores, parceiros e corretores, quando lançar); contemplados quando houver | confiança | meio | 20% | Instagram, LinkedIn, stories |
+| 5 · Próximo passo | oportunidades: cartas contempladas de veículo e imóvel como chamariz, campanhas, simulação, isca, convite para o WhatsApp. Sem "tabelinha" de parcelas nos stories | lead | fundo | 10% | stories, Direct, comunidade |
 
-- **Regra:** cada pauta da biblioteca ganha um pilar, e o calendário da semana respeita a mistura, com tolerância. Depois de 4 semanas, a mistura é ajustada pelos dados de cada pilar (salvamentos, seguidores ganhos, leads).
-- **Ligação com o plano dos 10 mil:** a fase 2a do plano (`estrategista-mensagens`: pilares e ângulos de crescimento) estava aguardando. Depois de aprovada, esta proposta vira o briefing dela, e o `diretor-copy` a transforma em linha editorial (Workflow J).
+- **Regra:** cada pauta da biblioteca tem um pilar, e o calendário da semana respeita a mistura, com tolerância. Depois de 4 semanas, a mistura é ajustada pelos dados de cada pilar (salvamentos, seguidores ganhos, leads).
+- **Educação é o carro-chefe:** os pilares 1 e 2 somam 55% do mês, porque é a educação que qualifica o lead antes da reunião de venda.
+- **Investimento:** essas pautas seguem a compliance de investimento da biblioteca (o consórcio não rende juros, e nenhum ganho é garantido).
+- **Variante discutida por voz e guardada para depois:** educação 50%, comparação 20%, prova e bastidores 15%, oportunidades 15%, e um pilar próprio de "autoridade e Academy" quando o Academy lançar.
+- **Ligação com o plano dos 10 mil:** a fase 2a (`estrategista-mensagens`: pilares e ângulos de crescimento) estava aguardando. Estes pilares viram o briefing dela, e o `diretor-copy` os transforma em linha editorial (Workflow J).
+
+---
+
+## 4. Reciclagem (aprovada em 30/12: "Quero, pode ser sim"; o formato abaixo veio da conversa por voz, validar)
+- **Uma peça-mãe por semana:** uma aula do YouTube ou um artigo do blog, de preferência sobre o assunto do momento (monitor de blogs) ou sobre uma pauta forte da biblioteca.
+- **Derivados de cada peça-mãe:**
+  - 3 ou 4 cortes para reels e Shorts;
+  - 1 carrossel com os números;
+  - 1 nota curta para a comunidade, com o link;
+  - 1 post no LinkedIn com o ponto de vista do consultor.
+- **Ordem:** a peça-mãe sai primeiro, e os derivados se espalham pela semana para preencher o calendário. O que performar melhor volta para a biblioteca como continuação.
+- **Na agência:** `multiplicador-conteudo` (skill `content-repurposing`, Workflow D), com o `editor-video` nos cortes, o `criador-criativos` no carrossel e o `gestor-youtube` na aula. Todos os derivados passam pelo `auditor-qualidade`.
+- **No CRM:** cada derivado guarda o código da peça-mãe (campo "conteúdo-mãe"). Assim dá para somar o alcance e os leads que cada peça-mãe gerou.
+
+---
+
+## 5. Rastreamento post → lead (desenho registrado em 2026-12-30; montar depois)
+O desenho completo está em `06-ciclo/planos/2026-12-30_central-de-conteudo_desenho_rastreamento-post-lead.md`:
+- código por conteúdo;
+- as 4 portas de entrada: link com UTM, WhatsApp com frase pronta, Direct com palavra-chave e anúncio;
+- campos do lead no CRM;
+- regra de atribuição;
+- contas de CPL e CAC por post.
 
 ---
 
 ## Pendências
-- Como montar o YouTube (gravação, duração, frequência), a validar com o usuário.
-- Lista de parceiros locais (corretores de imóveis e lojas de veículos).
-- Quem faz a inteligência de mercado e quando (sugestão: rotina de segunda).
-- Modelos visuais do blog e das notícias.
-- Campos do LinkedIn.
-- Como o CRM recebe os itens da agência e dispara a aprovação no WhatsApp.
-- Plataforma do grupo da comunidade (WhatsApp ou outra). [PENDENTE]
-- Horário oficial do Focus. [VERIFICAR]
-- Proposta de atualização da marca, não aplicada:
-  - `00-marca/produtos-e-ofertas.md` §8: "CRM: próprio, integrado a LinkedIn, Instagram, Meta Ads, comunidade e blog";
-  - linhas de LinkedIn, WhatsApp/grupos e site/blog;
-  - só com o `[APROVAR]` do usuário.
+- **Do usuário:**
+  - acesso ao monitor de publicações que ele já fez (revisar antes de montar o nosso) e o OK para a coleta inicial dos 20 blogs;
+  - inventário das LPs e dos botões (página, botão, frase do WhatsApp), ver o desenho do rastreamento;
+  - como funciona hoje a automação do Direct ("Engenharia de Vendas" e "Interação Social" no CRM) e o que é o "book";
+  - dúvidas e FAQ que ele anotou;
+  - autoridades de referência (tom e formato) que ele quer seguir;
+  - Academy: quando lança, para quem (colaboradores, parceiros, corretores) e o curso para corretores;
+  - lista de parceiros locais (corretores de imóveis e lojas de veículos).
+- **A decidir juntos:**
+  - como montar o YouTube (gravação, duração, frequência);
+  - quem faz a inteligência de mercado e quando (sugestão: rotina de segunda);
+  - modelos visuais do blog e das notícias;
+  - campos do LinkedIn;
+  - passo a passo do rastreamento de anúncios.
+- **Técnico:**
+  - como o CRM recebe os itens da agência e dispara a aprovação no WhatsApp;
+  - grupo da comunidade: WhatsApp, dito por voz em 30/12 [confirmar];
+  - horário oficial do Focus [VERIFICAR].
+- **Proposta de atualização da marca, não aplicada** (só com o `[APROVAR]` do usuário):
+  - `00-marca/produtos-e-ofertas.md` §8: "CRM: próprio, integrado a LinkedIn, Instagram, Meta Ads, comunidade e blog"; linhas de LinkedIn, WhatsApp/grupos e site/blog;
+  - `00-marca/identidade-e-tom-de-voz.md` §3 e §7: consórcio como aquisição e como investimento; tom de autoridade técnica; logo azul e minimalista, com visual voltado a investimentos (paleta do site Liquid Glass V2).
 
 ## Pedidos de aprovação e execuções
 | Data/hora | Ação | Aprovado pelo usuário? | Resultado |
 |---|---|---|---|
 | 2026-12-30 | Registrar o ponto 1 (calendário editorial, rodada 1) na agência | sim ("Do calendário sim… armazene isso pra gente colocar nessa agência") | este arquivo |
 | 2026-12-30 | Fechar o ponto 2 e criar a biblioteca de pautas; levar as 6 iniciativas ao roadmap; incluir o YouTube como canal | sim ("Todas elas", "Pode ser, vamos fechar assim") | `02-criacao/planejamento/biblioteca-de-pautas.md` (17 pautas) e seções 2.1 e 2.2 |
+| 2026-12-30 | Pilares de conteúdo como MVP; pautas de aquisição, investimento, cartas contempladas e Academy | sim ("Fazem, vamos fazer nesse primeiro momento assim… MVP"; "quero que tenha essas pautas") | seção 3; biblioteca v2 com a coluna de pilar e as pautas P-018 a P-024 |
+| 2026-12-30 | Reciclagem, blog (SEO), monitor de blogs e briefing das 7h | sim para a reciclagem ("Quero, pode ser sim"); o resto é registro do desenho, nada montado | seções 1.7, 2.3 e 4 |
+| 2026-12-30 | Fontes do monitor de blogs | lista enviada pelo usuário (20 blogs); coleta inicial ainda não liberada | seção 2.4 |
+| 2026-12-30 | Desenho do rastreamento post → lead | sim ("Sim, sim, desenha, pode desenhar") | `06-ciclo/planos/2026-12-30_central-de-conteudo_desenho_rastreamento-post-lead.md` |
 
 ## Próximos passos
-1. **Agora:** validar o ponto 3 (pilares de conteúdo) com o usuário.
-2. **Próximas rodadas:** pontos 4 e 5. Depois, como montar o YouTube.
+1. **Próxima rodada:** CAC por post (o usuário pediu para depois do rastreamento), passo a passo do rastreamento de anúncios, os outros pontos que o usuário vai trazer e como montar o YouTube.
+2. **Do usuário:** OK para a coleta inicial dos 20 blogs e acesso ao monitor que ele já tem, inventário de LPs e botões, FAQ anotado e autoridades de referência.
 3. **1ª triagem da biblioteca:** segunda, 04/01/2027, na validação do calendário com o usuário (mesmo dia do 1º Focus do ano).
 4. **Sugestão de prazo para os modelos:** produzir e auditar os 3 modelos da Selic e o do Focus até 20/01/2027, uma semana antes do 1º Copom. Equipe: `diretor-marca` → `copywriter` ∥ `criador-criativos` → `auditor-qualidade`. Depende do OK do usuário.
 5. **Monitoramento automático:** rotina agendada às segundas depois do Focus e às quartas de Copom depois das 18h30. Só depois dos modelos aprovados e da integração com o CRM, e com o OK do usuário.
+6. **Quando o usuário liberar a produção:** briefing do `estrategista-mensagens` com os pilares MVP (fase 2a do plano dos 10 mil).

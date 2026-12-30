@@ -4,7 +4,7 @@ tipo: plano
 campanha: central-de-conteudo
 agente: chefe-de-marketing
 data: 2026-12-30
-versao: v1
+versao: v2
 status: interno
 canal: n/a
 etapa-funil: n/a
@@ -15,7 +15,7 @@ auditoria: n/a
 
 # Biblioteca de pautas
 
-É o estoque de ideias que ainda não viraram conteúdo. Toda segunda, na validação do calendário, as pautas da semana saem daqui. A biblioteca foi aprovada pelo usuário em 2026-12-30 (ponto 2 da Central de Conteúdo). Quando a integração existir, ela vira a lista de itens com status "ideia" no CRM, com o mesmo ID.
+É o estoque de ideias que ainda não viraram conteúdo. Toda segunda, na validação do calendário, as pautas da semana saem daqui. A biblioteca foi aprovada pelo usuário em 2026-12-30 (ponto 2 da Central de Conteúdo). Quando a integração existir, ela vira a lista de itens com status "ideia" no CRM, com o mesmo ID. É um MVP: campos e regras mudam conforme o uso.
 
 ## Regras
 - **Dono da escrita:** Chefe. Qualquer pessoa do time pode sugerir uma ideia. Os agentes sugerem no Relatório de Handoff (linha "Pautas propostas"). Só o usuário e o Chefe aprovam.
@@ -27,42 +27,63 @@ auditoria: n/a
   5. **Eventos fixos:** Selic, Focus e outros que forem aprovados.
   6. **Sazonalidade do consórcio.**
   7. **Continuações:** o que performou.
-- **Frentes:** consórcio imobiliário, consórcio veicular, crédito e financiamento, mercado imobiliário (e "consórcio" quando vale para todas).
-- **Pilar:** entra quando o ponto 3 (pilares de conteúdo) for aprovado.
+- **Pilares (MVP aprovado em 2026-12-30):**
+  1. Entender o consórcio (35%);
+  2. Decidir com números: aquisição e investimento (20%);
+  3. Mercado e notícias (15%);
+  4. Quem está do seu lado (20%);
+  5. Próximo passo (10%).
+  - Detalhes no plano, seção 3.
+- **Frentes:** consórcio imobiliário, consórcio veicular, crédito e financiamento, mercado imobiliário, empresas (frota e capital de giro). Use "consórcio" quando vale para todas.
 - **Nota de prioridade:** três critérios, de 1 a 5, somados (máximo 15). Pauta perecível dentro da janela passa na frente de qualquer nota.
   - **D**, demanda: quanta gente quer saber.
   - **V**, venda: quanto aproxima de uma conversa sobre consórcio com a Vero.
   - **F**, facilidade: o inverso do esforço.
   - As notas abaixo são iniciais e saíram da leitura do Chefe [INFERIDO — validar na 1ª triagem].
 - **Status:** ideia → aprovada → no calendário → publicada → arquivada (ou "aguardando dados", quando depende de um fato que ainda não existe).
-- **Compliance:**
+- **Compliance de todas as pautas:**
   - Nunca prometer contemplação nem prazo.
   - Comparativo com financiamento sempre mostra os custos dos dois lados.
   - Toda peça passa pelo `auditor-qualidade` (CLAUDE.md §4.2).
+- **Compliance das pautas de investimento (pilar 2):**
+  - O consórcio não rende juros. O crédito é corrigido por um índice (INCC ou IPCA, conforme o grupo), e correção não é rendimento.
+  - Qualquer ganho vem do bem (aluguel, valorização) ou da venda da carta com ágio, e nenhum deles é garantido.
+  - Nunca prometer rentabilidade, prazo ou ágio. Valores sempre como exemplo ilustrativo.
+  - A carta só compra bens ou serviços da categoria do grupo. [VERIFICAR regras por administradora]
 
 ## Pautas
 
-| ID | Ideia (uma frase) | Origem | Frente | Funil | Canais e formato | Validade | D | V | F | Nota | Status |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| P-001 | Série Lances, parte 2: o lance livre, o mais comum, e como funciona a disputa [tema INFERIDO — validar] | continuação (a parte 1 chama a "próxima parte") | consórcio | topo | reels + Shorts no modelo Liquid Glass | perene | 4 | 3 | 5 | 12 | ideia |
-| P-002 | Série Lances, parte 3: como decidir quanto ofertar de lance, sem promessa de contemplação [tema INFERIDO — validar] | continuação | consórcio | meio | reels + Shorts + carrossel | perene | 4 | 4 | 4 | 12 | ideia |
-| P-003 | Selic na decisão do Copom: modelos "subiu", "manteve" e "caiu" | evento fixo | crédito e financiamento | topo | comunidade + story + blog + LinkedIn | perecível: cada Copom (1º em 27/01/2027, 18h30) | 4 | 3 | 3 | 10 | aprovada (calendário, rodada 1) |
-| P-004 | Focus da semana: Selic e IPCA projetados e o que muda para quem planeja um consórcio | evento fixo | crédito e financiamento | topo | comunidade + story + LinkedIn | perecível: toda segunda (1ª em 04/01/2027) | 3 | 2 | 4 | 9 | aprovada (calendário, rodada 1) |
-| P-005 | Aula: consórcio × financiamento, a conta completa, com os custos dos dois lados | usuário (aulas no YouTube) + roadmap | imobiliário + veicular | meio | aula no YouTube → cortes (reels/Shorts) → blog | perene | 5 | 5 | 2 | 12 | ideia (formato do YouTube a validar) |
-| P-006 | Aula: CET, o custo efetivo total que o banco precisa mostrar, e por que só a taxa de juros engana | usuário | crédito e financiamento | meio | YouTube + carrossel + blog | perene | 4 | 4 | 3 | 11 | ideia |
-| P-007 | Aula: os custos do financiamento imobiliário que não aparecem na primeira conta: seguros MIP e DFI (o MIP sobe com a idade), correção do saldo (TR ou IPCA) e tarifas | usuário | imobiliário | meio | YouTube + carrossel + blog | perene | 4 | 4 | 3 | 11 | ideia [VERIFICAR regras por banco] |
-| P-008 | Aula: os custos do financiamento de veículo (IOF, tarifa de cadastro, registro do contrato, seguro prestamista) | derivada da ideia do usuário | veicular | meio | YouTube + carrossel + blog | perene | 4 | 4 | 3 | 11 | ideia [VERIFICAR] |
-| P-009 | Respostas da caixa de perguntas da semana | conversa de 29/12 (caixa nos stories) | todas | topo e meio | stories → reels/Shorts curtos e mensagem | recorrente (semanal) | 3 | 3 | 5 | 11 | aprovada |
-| P-010 | Planejamento de começo de ano: como um consórcio entra nas metas de 2027 | sazonalidade | imobiliário + veicular | topo e meio | reels + carrossel + blog | perecível: até 31/01/2027 | 4 | 4 | 4 | 12 | ideia |
-| P-011 | Restituição do IR como lance: planejar desde já | sazonalidade | consórcio | meio | reels + carrossel | perecível: lotes da restituição, mai a set/2027 [VERIFICAR calendário da Receita] | 3 | 4 | 4 | 11 | ideia |
-| P-012 | FGTS no consórcio imobiliário: quando dá para usar no lance ou na carta | demanda e sazonalidade | imobiliário | meio | reels + blog | perene | 4 | 4 | 3 | 11 | ideia [VERIFICAR regras e administradora] |
-| P-013 | Carta contemplada à venda: o que conferir antes de pagar (evitar golpe) | mapa de players (bios oferecem "cartas contempladas") + caso de golpe em Itajaí [INFERÊNCIA] | consórcio | topo | reels + carrossel + comunidade | perene | 4 | 3 | 4 | 11 | ideia [VERIFICAR com compliance] |
-| P-014 | 13º salário como lance | sazonalidade | consórcio | meio | reels + carrossel | perecível: nov e dez/2027 | 3 | 4 | 4 | 11 | ideia (próxima janela: nov/2027) |
-| P-015 | Resultado de assembleia (série mensal) | roadmap, ideia 2 | consórcio | meio | carrossel + comunidade | recorrente | — | — | — | — | aguardando dados reais. Opção: resultado público dos grupos comercializados, com aviso de que não garante contemplação [validar com o usuário] |
-| P-016 | Histórias de clientes contemplados | roadmap, ideia 3 | consórcio | fundo | reels + YouTube | — | — | — | — | — | aguardando o 1º caso real da Vero, com autorização por escrito |
-| P-017 | Live mensal de dúvidas, que depois vira cortes | roadmap, ideia 6 | todas | meio | live (Instagram ou YouTube) → cortes | recorrente (mensal) | 3 | 4 | 2 | 9 | ideia (como montar: validar) |
+| ID | Ideia (uma frase) | Pilar | Origem | Frente | Funil | Canais e formato | Validade | D | V | F | Nota | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| P-001 | Série Lances, parte 2: o lance livre, o mais comum, e como funciona a disputa [tema INFERIDO — validar] | 1 | continuação (a parte 1 chama a "próxima parte") | consórcio | topo | reels + Shorts no modelo Liquid Glass | perene | 4 | 3 | 5 | 12 | ideia |
+| P-002 | Série Lances, parte 3: como decidir quanto ofertar de lance, sem promessa de contemplação [tema INFERIDO — validar] | 1 | continuação | consórcio | meio | reels + Shorts + carrossel | perene | 4 | 4 | 4 | 12 | ideia |
+| P-003 | Selic na decisão do Copom: modelos "subiu", "manteve" e "caiu" | 3 | evento fixo | crédito e financiamento | topo | comunidade + story + blog + LinkedIn | perecível: cada Copom (1º em 27/01/2027, 18h30) | 4 | 3 | 3 | 10 | aprovada (calendário, rodada 1) |
+| P-004 | Focus da semana: Selic e IPCA projetados e o que muda para quem planeja um consórcio | 3 | evento fixo | crédito e financiamento | topo | comunidade + story + LinkedIn | perecível: toda segunda (1ª em 04/01/2027) | 3 | 2 | 4 | 9 | aprovada (calendário, rodada 1) |
+| P-005 | Aula: consórcio × financiamento, a conta completa, com os custos dos dois lados | 2 | usuário (aulas no YouTube) + roadmap | imobiliário + veicular | meio | aula no YouTube → cortes (reels/Shorts) → blog | perene | 5 | 5 | 2 | 12 | ideia (formato do YouTube a validar) |
+| P-006 | Aula: CET, o custo efetivo total que o banco precisa mostrar, e por que só a taxa de juros engana | 2 | usuário | crédito e financiamento | meio | YouTube + carrossel + blog | perene | 4 | 4 | 3 | 11 | ideia |
+| P-007 | Aula: os custos do financiamento imobiliário que não aparecem na primeira conta: seguros MIP e DFI (o MIP sobe com a idade), correção do saldo (TR ou IPCA) e tarifas | 2 | usuário | imobiliário | meio | YouTube + carrossel + blog | perene | 4 | 4 | 3 | 11 | ideia [VERIFICAR regras por banco] |
+| P-008 | Aula: os custos do financiamento de veículo (IOF, tarifa de cadastro, registro do contrato, seguro prestamista) | 2 | derivada da ideia do usuário | veicular | meio | YouTube + carrossel + blog | perene | 4 | 4 | 3 | 11 | ideia [VERIFICAR] |
+| P-009 | Respostas da caixa de perguntas da semana | 4 | conversa de 29/12 (caixa nos stories) | todas | topo e meio | stories → reels/Shorts curtos e mensagem | recorrente (semanal) | 3 | 3 | 5 | 11 | aprovada |
+| P-010 | Planejamento de começo de ano: como um consórcio entra nas metas de 2027 | 1 | sazonalidade | imobiliário + veicular | topo e meio | reels + carrossel + blog | perecível: até 31/01/2027 | 4 | 4 | 4 | 12 | ideia |
+| P-011 | Restituição do IR como lance: planejar desde já | 1 | sazonalidade | consórcio | meio | reels + carrossel | perecível: lotes da restituição, mai a set/2027 [VERIFICAR calendário da Receita] | 3 | 4 | 4 | 11 | ideia |
+| P-012 | FGTS no consórcio imobiliário: quando dá para usar no lance ou na carta | 1 | demanda e sazonalidade | imobiliário | meio | reels + blog | perene | 4 | 4 | 3 | 11 | ideia [VERIFICAR regras e administradora] |
+| P-013 | Carta contemplada à venda: o que conferir antes de pagar (evitar golpe) | 1 | mapa de players (bios oferecem "cartas contempladas") + caso de golpe em Itajaí [INFERÊNCIA] | consórcio | topo | reels + carrossel + comunidade | perene | 4 | 3 | 4 | 11 | ideia [VERIFICAR com compliance] |
+| P-014 | 13º salário como lance | 1 | sazonalidade | consórcio | meio | reels + carrossel | perecível: nov e dez/2027 | 3 | 4 | 4 | 11 | ideia (próxima janela: nov/2027) |
+| P-015 | Resultado de assembleia (série mensal) | 4 | roadmap, ideia 2 | consórcio | meio | carrossel + comunidade | recorrente | — | — | — | — | aguardando dados reais. Opção: resultado público dos grupos comercializados, com aviso de que não garante contemplação [validar com o usuário] |
+| P-016 | Histórias de clientes contemplados | 4 | roadmap, ideia 3 | consórcio | fundo | reels + YouTube | — | — | — | — | — | aguardando o 1º caso real da Vero, com autorização por escrito |
+| P-017 | Live mensal de dúvidas, que depois vira cortes | 1 | roadmap, ideia 6 | todas | meio | live (Instagram ou YouTube) → cortes | recorrente (mensal) | 3 | 4 | 2 | 9 | ideia (como montar: validar) |
+| P-018 | Consórcio × aluguel: quando faz sentido trocar o aluguel por uma carta, e quando não | 2 | conversa de 30/12 (comparação) | imobiliário | meio | carrossel + reels + blog | perene | 4 | 4 | 3 | 11 | ideia |
+| P-019 | Consórcio × home equity: quem precisa do dinheiro agora e quem pode planejar | 2 | usuário (30/12) | crédito e financiamento | meio | aula no YouTube + carrossel + blog | perene | 3 | 4 | 3 | 10 | ideia [deixar claro que o consórcio não libera dinheiro na hora] |
+| P-020 | Alavancagem patrimonial com consórcio: como funciona, o que pode dar errado e por que não há rendimento garantido | 2 | usuário (consórcio como investimento) | imobiliário | meio | aula no YouTube + carrossel + reels | perene | 4 | 5 | 3 | 12 | ideia [compliance de investimento] |
+| P-021 | Consórcio para empresas: renovar a frota sem descapitalizar | 2 | usuário (30/12) | empresas | meio | carrossel + LinkedIn + blog | perene | 2 | 5 | 3 | 10 | ideia |
+| P-022 | Consórcio e capital de giro: comprar o bem sem tirar dinheiro do caixa da empresa | 2 | usuário (30/12) | empresas | meio | carrossel + LinkedIn + blog | perene | 3 | 4 | 3 | 10 | ideia [VERIFICAR: a carta só compra bens ou serviços da categoria; não vira dinheiro livre] |
+| P-023 | Cartas contempladas disponíveis (veículo e imóvel), em stories e campanhas, como chamariz e sem "tabelinha" | 5 | usuário (30/12) | consórcio | fundo | stories + campanha + comunidade | recorrente | 4 | 5 | 4 | 13 | formato aprovado. Aguardando cartas reais: dados reais, condições claras, transferência sujeita à administradora |
+| P-024 | Para corretores: como o consórcio entra na venda de imóveis [tema INFERIDO — validar] | 4 | usuário (Academy e parcerias) | mercado imobiliário | topo (parceiros) | LinkedIn + reels | perene | 2 | 3 | 3 | 8 | ideia (a partir do Academy) |
 
 **Temas do radar:** ainda não há. O mapa de players de 20/12 só leu bios. Os temas entram depois da 1ª coleta do radar, em janeiro (Apify liberado a partir de 04/01/2027).
 
+**A incluir:** dúvidas, FAQ e outros temas que o usuário anotou (ele vai trazer).
+
 ## Histórico
 - 2026-12-30 · v1 · criada pelo Chefe com 17 pautas iniciais, depois da aprovação do ponto 2.
+- 2026-12-30 · v2 · coluna de pilar (MVP aprovado) e 7 pautas novas (P-018 a P-024): aquisição, investimento, cartas contempladas e Academy.
