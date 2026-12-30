@@ -16,12 +16,14 @@ status: interno
 
 | ID | Tarefa | Prioridade | Prazo |
 |---|---|---|---|
-| V1 | Olhar a prévia do CRM e dizer o que mudar | Urgente | quando puder |
+| V1 | Olhar a prévia do CRM e dizer o que mudar | Urgente | 31/12 (amanhã cedo) |
 | V2 | Confirmar se a prévia e a produção do CRM usam bancos separados na Vercel | Urgente | antes de ligar o deploy do ramo |
 | V3 | Decidir se os repositórios MKT_Vero e CRM continuam públicos | Urgente | agora |
-| V4 | Validar as 8 pautas novas (P-025 a P-032) | Alta | 04/01 |
+| V4 | Validar as pautas novas (P-025 a P-046) e a fila de 17 posts do blog | Alta | 04/01 |
 | V5 | Lista de LPs, botões e o que é o "book" | Alta | antes do rastreamento |
 | V6 | FAQ que você anotou, autoridades de referência e regras das administradoras | Normal | janeiro |
+| V7 | Separar os modelos de posts do Instagram (carrossel, notícias padrão 1, 2 e 3, imagens com blur) e passar a pasta do Drive | Alta | 31/12 |
+| V8 | Dizer se posso escrever os 5 primeiros posts da fila do blog, como rascunho | Alta | 31/12 |
 
 ## Eu executo
 
@@ -33,6 +35,7 @@ status: interno
 | C1 | Post de blog P-010, planejamento 2027 (perecível até 31/01) | Urgente | A fazer | copywriter → auditor-qualidade | - | médio |
 | C2 | Modelos da Selic e do Focus | Alta (20/01) | A fazer | diretor-marca → copywriter → auditor | - | médio |
 | C3 | Primeiros 3 posts das lacunas, no modelo do nosso blog | Alta | A fazer | copywriter → auditor | V4 | médio |
+| C5b | Transformar os modelos de post em padrões editáveis, fiéis ao original (ideia: Figma, a confirmar) | Alta | A fazer | diretor-marca → criador-criativos | V7 | médio |
 | C4 | Padrão visual da capa 1600×900 | Alta | A fazer | diretor-marca | A2 | baixo |
 | A3 | Monitor toda segunda, avisando só o que é novo | Alta | A fazer, com o seu OK | Chefe | A1 | baixo por semana |
 | D1 | Relatório de lead por peça (o CRM já guarda o código) | Alta | A fazer | Chefe | V5 | médio |
