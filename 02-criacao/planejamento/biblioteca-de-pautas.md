@@ -4,7 +4,7 @@ tipo: plano
 campanha: central-de-conteudo
 agente: chefe-de-marketing
 data: 2026-12-30
-versao: v4
+versao: v5
 status: interno
 canal: n/a
 etapa-funil: n/a
@@ -101,6 +101,7 @@ auditoria: n/a
 | P-044 | Consórcio no Imposto de Renda 2027: como declarar antes e depois da contemplação | 1 | mais vistos dos blogs (30/12): 2º lugar nos mais vistos da Tramontana; vídeos de até 36 mil views no YouTube | consórcio | meio | blog + reels | perecível: publicar até o início da entrega do IR (mar/2027) [VERIFICAR calendário] | 4 | 3 | 3 | 10 | ideia [VERIFICAR regras da Receita para 2027] |
 | P-045 | Consórcio para cirurgia, implante e tratamentos: como a carta paga o serviço | 1 | mais vistos dos blogs (30/12): 57 comentários em cirurgia plástica, 57 em implante, 26 em bariátrica (Magalu) | consórcio | meio | blog + reels | perene | 4 | 3 | 4 | 11 | ideia [VERIFICAR se as administradoras da Vero têm essa carta] sem promessa de saúde |
 | P-046 | Consórcio não tem juros, mas tem custo: taxa de administração, fundo de reserva e seguro | 2 | mais vistos dos blogs (30/12): 6.325 views e 91 comentários; fundo de reserva: 27 comentários (ABAC) | consórcio | meio | blog + reels | perene | 4 | 5 | 3 | 12 | ideia [VERIFICAR taxas reais das administradoras] |
+| P-047 | Fechamento de novembro do consórcio (ABAC): os números e o nosso comentário | 3 | usuário (30/12): exemplo de uma pauta que se divide em 3 canais | consórcio | topo | blog + carrossel + comunidade | perecível: até sair o fechamento de dezembro | 3 | 2 | 5 | 10 | ideia (textos em rascunho, falta auditoria) |
 
 **Temas do radar:** ainda não há. O mapa de players de 20/12 só leu bios. Os temas entram depois da 1ª coleta do radar, em janeiro (Apify liberado a partir de 04/01/2027).
 

@@ -200,7 +200,7 @@ def de_wordpress(x, coment):
         'url': canonica(x['link']), 'titulo': limpa((x.get('title') or {}).get('rendered')),
         'seo_titulo': limpa(yo.get('title')) or None,
         'descricao': limpa(yo.get('description')) or limpa((x.get('excerpt') or {}).get('rendered')) or None,
-        'data': data_iso(x.get('date')), 'atualizado': data_iso(x.get('modified')),
+        'data': data_iso(x.get('date')), 'hora': (x.get('date') or '')[11:16] or None, 'atualizado': data_iso(x.get('modified')),
         'categorias': [limpa(t['name']) for t in termos if t.get('taxonomy') == 'category'],
         'tags': [limpa(t['name']) for t in termos if t.get('taxonomy') == 'post_tag'],
         'capa': capa if capa['url'] else None, 'comentarios': coment.get(x.get('id')),

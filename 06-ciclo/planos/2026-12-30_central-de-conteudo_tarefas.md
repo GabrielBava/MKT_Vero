@@ -35,7 +35,7 @@ status: interno
 | C1 | Post de blog P-010, planejamento 2027 (perecível até 31/01) | Urgente | A fazer | copywriter → auditor-qualidade | - | médio |
 | C2 | Modelos da Selic e do Focus | Alta (20/01) | A fazer | diretor-marca → copywriter → auditor | - | médio |
 | C3 | Primeiros 3 posts das lacunas, no modelo do nosso blog | Alta | A fazer | copywriter → auditor | V4 | médio |
-| C5b | Transformar os modelos de post em padrões editáveis, fiéis ao original (ideia: Figma, a confirmar) | Alta | A fazer | diretor-marca → criador-criativos | V7 | médio |
+| C6 | Transformar os modelos de post em padrões editáveis, fiéis ao original (ideia: Figma, a confirmar) | Alta | A fazer | diretor-marca → criador-criativos | V7 | médio |
 | C4 | Padrão visual da capa 1600×900 | Alta | A fazer | diretor-marca | A2 | baixo |
 | A3 | Monitor toda segunda, avisando só o que é novo | Alta | A fazer, com o seu OK | Chefe | A1 | baixo por semana |
 | D1 | Relatório de lead por peça (o CRM já guarda o código) | Alta | A fazer | Chefe | V5 | médio |
@@ -50,3 +50,11 @@ status: interno
 
 ## Trava
 Nada vai para a produção do CRM, para o blog ou para as redes sem o seu "APROVAR".
+
+## Validação da prévia com o usuário (30/12, manhã)
+
+- **Monitor de posts** (não só blogs): 4 canais, Blogs, Instagram, LinkedIn e YouTube. Cada post mostra origem, fonte (blog, @ ou nome do perfil) e abre direto na página original. Painel **Indicadores** ao lado.
+- **Pautas** são o brainstorm: escolher onde postar e em que formato (vários) e a situação. **Produzir** divide em uma peça por canal. Exemplo pronto: P-047 (fechamento de novembro, ABAC) em blog, carrossel e mensagem da comunidade.
+- **Notas** de 1 a 5 em botões, com "i" de explicação; observação logo abaixo.
+- **Blog › Posts:** aprovado como está. Ajustes quando houver a primeira postagem. Depois, colocar o blog no ar e ligar ao CRM.
+- **Aguardando o usuário:** lista de @ do Instagram e perfis do LinkedIn. Instagram: coleta a partir de 04/01, até US$ 2 por semana. LinkedIn: sem leitura automática definida; por ora, incluir post pelo link.
