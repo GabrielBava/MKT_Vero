@@ -35,4 +35,4 @@ Hoje todas as capas são desenhos com ícone sobre azul-escuro, e o topo das cat
   - Página 2 · Blog: 01 fundo das 9 categorias, 02 capa padrão das 9 categorias, 03 capas de 5 posts, 04 modelo padrão (feed, blog, compartilhamento).
   - Página 3 · Marca: vazia (a montar).
 - **Blog**: fotos ligadas no código, ramo `claude/imagens-do-blog` do BlogVero. **Não publicado**: aguarda validação do usuário e auditoria.
-- Imagens geradas com IA do Figma (19 gerações, créditos do plano). Fonte Famels (títulos no manual) não existe no Figma: em uso Manrope e Figtree.
+- Imagens geradas com IA do Figma (20 gerações, créditos do plano). Fonte Famels (títulos no manual) não existe no Figma: em uso Manrope e Figtree.
