@@ -22,7 +22,7 @@ status: interno
 | V4 | Validar as pautas novas (P-025 a P-046) e a fila de 17 posts do blog | Alta | 04/01 |
 | V5 | Lista de LPs, botões e o que é o "book" | Alta | antes do rastreamento |
 | V6 | FAQ que você anotou, autoridades de referência e regras das administradoras | Normal | janeiro |
-| V7 | Conectar o Figma em claude.ai/customize/connectors (os modelos do Drive já chegaram) | Alta | agora |
+| V7 | Validar as fotos do blog (9 categorias e 5 posts) e o modelo padrão no Figma | Alta | agora |
 | V9 | Passar os @ do Instagram e os perfis do LinkedIn para o monitor | Alta | antes de 04/01, quando a coleta do Instagram pode começar |
 | V10 | Passar os links dos sites de notícias de mercado para a leitura | Alta | janeiro |
 | V8 | Dizer se posso escrever os 5 primeiros posts da fila do blog, como rascunho | Alta | próxima conversa (manhã) |
@@ -38,7 +38,7 @@ status: interno
 | C2 | Modelos da Selic e do Focus | Alta (20/01) | A fazer | diretor-marca → copywriter → auditor | - | médio |
 | C3 | Primeiros 3 posts das lacunas, no modelo do nosso blog | Alta | A fazer | copywriter → auditor | V4 | médio |
 | C6 | Transformar os modelos de post em padrões editáveis, fiéis ao original (Figma, a pedido do usuário) | Alta | A fazer | diretor-marca → criador-criativos | V7 | médio |
-| C7 | Imagens do blog: fundo dos 9 temas, capa padrão, capa de post, notícia, compartilhamento e vídeo | Alta | A fazer | diretor-marca → criador-criativos | V7 | médio |
+| C7 | Imagens do blog: fundo dos 9 temas, capa padrão, capa de post, notícia, compartilhamento e vídeo | Alta | Em validação | diretor-marca → criador-criativos | V7 | médio |
 | C4 | Padrão visual da capa 1600×900 | Alta | A fazer | diretor-marca | A2 | baixo |
 | A3 | Monitor toda segunda, avisando só o que é novo | Alta | A fazer, com o seu OK | Chefe | A1 | baixo por semana |
 | D1 | Relatório de lead por peça (o CRM já guarda o código) | Alta | A fazer | Chefe | V5 | médio |

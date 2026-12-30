@@ -28,3 +28,11 @@ Hoje todas as capas são desenhos com ícone sobre azul-escuro, e o topo das cat
 **Temas:** Imóveis · Veículos e Pesados · Serviços · Investimento (consórcio como investimento) · Mercado de Consórcio · Educação Financeira · Planejamento Financeiro · Seguros e Proteção · Investimentos.
 
 **Depende do site:** o topo da categoria não tem lugar para imagem; precisa de ajuste no código do blog. A capa do post já pode ser enviada pelo CRM (Blog › Posts › Capa).
+
+## Situação em 30/12/2026
+- **Figma** "VERO · Modelos de Conteúdo": https://www.figma.com/design/06ooiKc1DCbKfW2U5bOUv2 (conta Vero Consórcios, plano gratuito, até 20 leituras por mês; criar e editar não conta).
+  - Página 1 · Instagram: Selic, Focus claro e escuro (prontos); pastas dos modelos 1 a 4 e ideias visuais (a montar).
+  - Página 2 · Blog: 01 fundo das 9 categorias, 02 capa padrão das 9 categorias, 03 capas de 5 posts, 04 modelo padrão (feed, blog, compartilhamento).
+  - Página 3 · Marca: vazia (a montar).
+- **Blog**: fotos ligadas no código, ramo `claude/imagens-do-blog` do BlogVero. **Não publicado**: aguarda validação do usuário e auditoria.
+- Imagens geradas com IA do Figma (19 gerações, créditos do plano). Fonte Famels (títulos no manual) não existe no Figma: em uso Manrope e Figtree.
