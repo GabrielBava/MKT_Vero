@@ -16,7 +16,7 @@ status: interno
 
 | ID | Tarefa | Prioridade | Prazo |
 |---|---|---|---|
-| V1 | Olhar a prévia do CRM e dizer o que mudar | Urgente | próxima conversa (manhã) |
+| V1 | Importar o pacote da agência no CRM (Monitor de Posts › Importar) e testar a leitura com um site de notícias | Urgente | agora |
 | V2 | Confirmar se a prévia e a produção do CRM usam bancos separados na Vercel | Urgente | antes de ligar o deploy do ramo |
 | V3 | Decidir se os repositórios MKT_Vero e CRM continuam públicos | Urgente | agora |
 | V4 | Validar as pautas novas (P-025 a P-046) e a fila de 17 posts do blog | Alta | 04/01 |
@@ -33,7 +33,7 @@ status: interno
 |---|---|---|---|---|---|---|
 | A1 | Coletar os 20 blogs | Urgente | **Feito** (19 de 20) | Chefe | - | médio |
 | A2 | Mapa editorial: temas, lacunas, momento, títulos, imagens | Urgente | **Feito** | Chefe | A1 | médio |
-| B1 | CRM: Central de Conteúdo (monitor, lacunas, pautas, calendário, tarefas), só em prévia | Urgente | **Feito** (falta o seu olhar, V1) | Chefe | A2 | alto |
+| B1 | CRM: Central de Conteúdo (monitor, lacunas, pautas, calendário, tarefas), no ar em produção desde 30/12 | Urgente | **Feito** | Chefe | A2 | alto |
 | C1 | Post de blog P-010, planejamento 2027 (perecível até 31/01) | Urgente | A fazer | copywriter → auditor-qualidade | - | médio |
 | C2 | Modelos da Selic e do Focus | Alta (20/01) | A fazer | diretor-marca → copywriter → auditor | - | médio |
 | C3 | Primeiros 3 posts das lacunas, no modelo do nosso blog | Alta | A fazer | copywriter → auditor | V4 | médio |
@@ -47,7 +47,7 @@ status: interno
 
 ## Onde está
 - Prévia do CRM (privada): https://claude.ai/artifact/SdMxH4UgZRQ4pNnotrLKeH
-- Código: ramo `claude/central-de-conteudo` do CRM, com o deploy da Vercel desligado. Ele junta a guia Blog, que ainda não está no principal: aprovar um leva o outro.
+- Código: ramo `claude/central-de-conteudo` do CRM, já no principal (`main`).
 - Pacote para importar no CRM: `ferramentas/exportar_crm.py`.
 
 ## Trava
@@ -64,3 +64,9 @@ Nada vai para a produção do CRM, para o blog ou para as redes sem o seu "APROV
 - **Assuntos:** 90% consórcio agora. Seguros, planejamento financeiro e investimentos já existem como tema, para mais adiante.
 - **Fontes em massa:** planilha modelo em `06-ciclo/planos/modelo-fontes-de-conteudo.xlsx` (tipo, link ou @, assunto), para sites de notícia, blogs e perfis. O usuário vai tirar algumas fontes atuais; na prévia já dá para marcar várias e excluir.
 - **Títulos** da Central e do Blog com iniciais maiúsculas (Calendário Editorial, Monitor de Posts).
+
+## Execuções em produção
+
+| Data/hora | Ação | Aprovado pelo usuário? | Resultado |
+|---|---|---|---|
+| 30/12/2026, manhã | Deploy do CRM: Central de Conteúdo e guia Blog (`db86711` → `92a0ac5`, no `main`) | Sim ("já pode subir para o CRM, sobe um deploy de produção") | Concluído. `/api/saude` responde ok na versão nova. Ensaio antes, em Postgres descartável: 119 → 130 tabelas, nada perdido. Volta: `db86711` |
