@@ -20,8 +20,9 @@ Documento vivo do desenho, feito em rodadas, ponto a ponto, com o usuário. Cada
 | Ponto | Tema | Situação |
 |---|---|---|
 | 1 | Calendário editorial | **rodada 1 aprovada em 2026-12-30** ("Do calendário sim… armazene isso") |
-| 2 | Biblioteca de pautas | proposta em discussão (seção 2) |
-| 3 | Pilares de conteúdo | a discutir |
+| 2 | Biblioteca de pautas | **rodada 1 aprovada em 2026-12-30** ("Pode ser, vamos fechar assim") · arquivo vivo em `02-criacao/planejamento/biblioteca-de-pautas.md` |
+| 2b | Roadmap de iniciativas e YouTube | aprovado para o roadmap ("Todas elas") · como montar o YouTube: validar depois (seção 2.2) |
+| 3 | Pilares de conteúdo | proposta em discussão (seção 3) |
 | 4 | Reciclagem (um conteúdo vira vários) | a discutir |
 | 5 | Rastreamento post → lead (UTM por post, custo, CAC por post) | o usuário já decidiu vincular; detalhar |
 
@@ -37,7 +38,7 @@ Documento vivo do desenho, feito em rodadas, ponto a ponto, com o usuário. Cada
 Itens da conversa por voz de 2026-12-29. O registro é de voz e não foi verificado; confirmar o que estiver marcado.
 - O usuário tem um **CRM próprio** e é o administrador. O CRM já está integrado a LinkedIn, Instagram, Meta Ads, comunidade e blog, e publica por essas integrações.
 - O **ClickUp** fica só para acompanhar tarefas, não para o conteúdo.
-- **Canais:** Instagram, LinkedIn, blog e comunidade (grupo de notícias). Cada canal tem modelo visual próprio:
+- **Canais:** Instagram, YouTube (incluído pelo usuário em 30/12), LinkedIn, blog e comunidade (grupo de notícias). Cada canal tem modelo visual próprio:
   - Instagram: já existe, o Liquid Glass V2 (`ferramentas/modelos/reels-liquid-glass/`);
   - blog e notícias: [PENDENTE: modelos a criar].
 - **Fluxo de status, igual para todos os canais:** pauta → roteiro → criação → aprovação → agendado → publicado → análise. A agência escreve no CRM, e o CRM publica.
@@ -46,6 +47,7 @@ Itens da conversa por voz de 2026-12-29. O registro é de voz e não foi verific
   - **Instagram:** formato (reels, carrossel, foto), gancho, legenda, hashtags, CTA e áudio. Métricas: alcance, salvamentos, compartilhamentos e seguidores ganhos.
   - **Blog:** palavra-chave principal e secundárias, título de SEO, meta descrição, URL, links internos e tempo de leitura. Métricas: visitas, posição no Google e leads.
   - **Notícias:** fonte com link, data da notícia, resumo, comentário sobre o impacto para quem tem ou vai fazer consórcio e ligação com um post ou artigo do blog.
+  - **YouTube** [proposta do Chefe, validar]: formato (Short ou aula), título, thumbnail, descrição com capítulos, palavras-chave, playlist e tela final. Métricas: visualizações, retenção média, CTR da thumbnail e inscritos ganhos.
   - **LinkedIn:** [PENDENTE: campos].
 - Hoje esta sessão não tem acesso ao CRM. A forma de a agência entregar os itens (API, importação ou cópia manual) está [PENDENTE].
 
@@ -127,7 +129,13 @@ Limite de hoje: esta sessão não acompanha a divulgação em tempo real nem man
 
 ---
 
-## 2. Biblioteca de pautas (PROPOSTA da rodada 1, aguardando o usuário)
+## 2. Biblioteca de pautas (rodada 1, aprovada em 2026-12-30)
+
+Criada em `02-criacao/planejamento/biblioteca-de-pautas.md` com 17 pautas iniciais. Acréscimos do usuário nesta rodada:
+- **Caixa de perguntas** (stories do Instagram ou outro lugar). As respostas saem em vídeo e em mensagem.
+- **Inteligência de mercado como fonte fixa:** notícias, concorrentes, o que o público fala e tendências, separadas por frente: consórcio imobiliário, consórcio veicular, crédito e financiamento, mercado imobiliário. [PENDENTE: definir quem faz e quando. Sugestão: entra na rotina semanal de segunda pelo `analista-tendencias`, o que exige ajustar a tarefa agendada com o OK do usuário]
+
+O texto da proposta aprovada segue abaixo.
 
 **O que é:** o estoque de ideias que ainda não viraram conteúdo. O calendário puxa daqui toda semana. O que não entra fica guardado, em vez de se perder no WhatsApp.
 
@@ -170,14 +178,65 @@ Limite de hoje: esta sessão não acompanha a divulgação em tempo real nem man
 
 **No CRM:** a biblioteca é a lista de itens com status "ideia". Quando entra no calendário, vira o item de conteúdo com o mesmo ID. Isso mostra depois quais fontes de pauta geram posts que trazem lead (ponto 5).
 
-**Na agência, se aprovado:** um arquivo vivo `02-criacao/planejamento/biblioteca-de-pautas.md`. O dono da escrita é o Chefe, e ele já entra com o que temos:
-- Série Lances, partes 2 e 3;
-- modelos da Selic e do Focus;
-- temas do radar.
+**Na agência:** arquivo vivo `02-criacao/planejamento/biblioteca-de-pautas.md`. O dono da escrita é o Chefe (registrado no CLAUDE.md §2.5). Os temas do radar entram depois da 1ª coleta, em janeiro.
+
+### 2.1 Roadmap de iniciativas (aprovado para o roadmap em 2026-12-30: "Todas elas")
+
+| # | Iniciativa | Quando | Liga com |
+|---|---|---|---|
+| 1 | Comparativo consórcio × financiamento com números reais (custo total dos dois lados) | já: série de aulas (P-005 a P-008) | YouTube, blog, reels |
+| 2 | Resultado das assembleias (série mensal) | quando houver dados reais. Opção: resultado público dos grupos comercializados [validar] | P-015 |
+| 3 | Histórias de clientes contemplados | quando houver o 1º caso real da Vero, com autorização por escrito | P-016 |
+| 4 | Isca de lead: simulador ou planilha de planejamento entregue pelo WhatsApp, com link rastreável | depois do ponto 5 (rastreamento) | ponto 5 |
+| 5 | Parcerias locais com corretores de imóveis e lojas de veículos de POA, com conteúdo feito junto (post em parceria) | [PENDENTE: lista de parceiros do usuário] | pilar 4 |
+| 6 | Live mensal de dúvidas, que vira cortes | depois de definir o formato do YouTube | P-017, caixa de perguntas |
+
+**Filtro de conformidade (vale para todas):**
+- Nunca prometer contemplação nem prazo garantido.
+- Valores sempre como exemplo ilustrativo.
+- O comparativo com financiamento mostra também os custos do consórcio (taxa de administração, fundo de reserva, seguro, correção da carta). Sem isso, vira comparação enganosa (CDC e CONAR).
+
+**Por que a contemplação espera:** a Vero é nova e ainda tem poucos clientes, então os itens 2 e 3 esperam casos reais (decisão do usuário em 30/12). Clientes dos escritórios antigos do usuário só entram com autorização por escrito e deixando claro que foram atendidos por ele antes da Vero, nunca como resultado da Vero [validar com o usuário].
+
+### 2.2 YouTube (incluído em 2026-12-30; como montar: validar depois)
+- **O que já existe:**
+  - o canal da Vero já está ligado ao Metricool;
+  - o `gestor-youtube` cuida de título, thumbnail, SEO e capítulos;
+  - o radar já lê o YouTube (yt-dlp).
+- **Dois formatos:**
+  - **Shorts e microséries:** os mesmos verticais dos reels (ex.: Série Lances).
+  - **Aulas:** educativas, mais longas e fáceis de achar na busca ("consórcio ou financiamento", "o que é CET"). Cada aula vira 3 ou 4 cortes para reels e Shorts e um artigo no blog (ponto 4).
+- **Primeira série proposta: "Consórcio × financiamento"** (pautas P-005 a P-008):
+  - a conta completa;
+  - CET;
+  - custos do financiamento imobiliário (MIP, DFI, correção pela TR ou IPCA, tarifas);
+  - custos do financiamento de veículo.
+- **A validar depois com o usuário:**
+  - como gravar: ele na câmera, voz clonada com telas no visual do site em versão horizontal, ou avatar;
+  - duração e frequência.
+- **Nota:** na mensagem de 30/12 o usuário citou "SET" entre os custos. Foi entendido como CET (custo efetivo total). Se era o DFI, ele já está na P-007.
+
+---
+
+## 3. Pilares de conteúdo (PROPOSTA, aguardando o usuário)
+
+| Pilar | O que entra | Para quê | Funil | Mistura do mês [INFERIDO — validar] | Canais principais |
+|---|---|---|---|---|---|
+| 1 · Entender o consórcio | como funciona: lances, assembleia, contemplação, carta, taxas; imobiliário e veicular | alcance e salvamentos (meta dos 10 mil seguidores) | topo | 35% | Instagram, Shorts, blog |
+| 2 · Decidir com números | consórcio × financiamento, CET, custos que não aparecem, quando o consórcio faz sentido e quando não | consideração | meio | 20% | YouTube (aulas), blog, carrossel |
+| 3 · Mercado e notícias | Selic, Focus, mercado imobiliário e de crédito, tendências (trilha reativa e inteligência de mercado) | autoridade e comunidade | topo | 15% | comunidade, LinkedIn, stories |
+| 4 · Quem está do seu lado | o consultor, bastidores do atendimento, respostas da caixa de perguntas, parcerias locais; contemplados quando houver | confiança | meio | 20% | Instagram, LinkedIn, stories |
+| 5 · Próximo passo | simulação, isca, convite para o Direct ou WhatsApp, condições | lead | fundo | 10% | stories, Direct, comunidade |
+
+- **Regra:** cada pauta da biblioteca ganha um pilar, e o calendário da semana respeita a mistura, com tolerância. Depois de 4 semanas, a mistura é ajustada pelos dados de cada pilar (salvamentos, seguidores ganhos, leads).
+- **Ligação com o plano dos 10 mil:** a fase 2a do plano (`estrategista-mensagens`: pilares e ângulos de crescimento) estava aguardando. Depois de aprovada, esta proposta vira o briefing dela, e o `diretor-copy` a transforma em linha editorial (Workflow J).
 
 ---
 
 ## Pendências
+- Como montar o YouTube (gravação, duração, frequência), a validar com o usuário.
+- Lista de parceiros locais (corretores de imóveis e lojas de veículos).
+- Quem faz a inteligência de mercado e quando (sugestão: rotina de segunda).
 - Modelos visuais do blog e das notícias.
 - Campos do LinkedIn.
 - Como o CRM recebe os itens da agência e dispara a aprovação no WhatsApp.
@@ -192,9 +251,11 @@ Limite de hoje: esta sessão não acompanha a divulgação em tempo real nem man
 | Data/hora | Ação | Aprovado pelo usuário? | Resultado |
 |---|---|---|---|
 | 2026-12-30 | Registrar o ponto 1 (calendário editorial, rodada 1) na agência | sim ("Do calendário sim… armazene isso pra gente colocar nessa agência") | este arquivo |
+| 2026-12-30 | Fechar o ponto 2 e criar a biblioteca de pautas; levar as 6 iniciativas ao roadmap; incluir o YouTube como canal | sim ("Todas elas", "Pode ser, vamos fechar assim") | `02-criacao/planejamento/biblioteca-de-pautas.md` (17 pautas) e seções 2.1 e 2.2 |
 
 ## Próximos passos
-1. **Agora:** validar o ponto 2 (biblioteca de pautas) com o usuário.
-2. **Próximas rodadas:** pontos 3, 4 e 5.
-3. **Sugestão de prazo para os modelos:** produzir e auditar os 3 modelos da Selic e o do Focus até 20/01/2027, uma semana antes do 1º Copom. Equipe: `diretor-marca` → `copywriter` ∥ `criador-criativos` → `auditor-qualidade`. Depende do OK do usuário.
-4. **Monitoramento automático:** rotina agendada às segundas depois do Focus e às quartas de Copom depois das 18h30. Só depois dos modelos aprovados e da integração com o CRM, e com o OK do usuário.
+1. **Agora:** validar o ponto 3 (pilares de conteúdo) com o usuário.
+2. **Próximas rodadas:** pontos 4 e 5. Depois, como montar o YouTube.
+3. **1ª triagem da biblioteca:** segunda, 04/01/2027, na validação do calendário com o usuário (mesmo dia do 1º Focus do ano).
+4. **Sugestão de prazo para os modelos:** produzir e auditar os 3 modelos da Selic e o do Focus até 20/01/2027, uma semana antes do 1º Copom. Equipe: `diretor-marca` → `copywriter` ∥ `criador-criativos` → `auditor-qualidade`. Depende do OK do usuário.
+5. **Monitoramento automático:** rotina agendada às segundas depois do Focus e às quartas de Copom depois das 18h30. Só depois dos modelos aprovados e da integração com o CRM, e com o OK do usuário.

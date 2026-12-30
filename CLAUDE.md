@@ -132,6 +132,7 @@ CHEFE DE MARKETING · Agente 01 (thread principal · este CLAUDE.md)
 ├── concorrentes/  publicos/  mensagens/  provas/  tendencias/  engenharia-reversa/
 02-criacao/                     D2
 ├── planejamento/  rascunhos/  aprovados/
+└── planejamento/biblioteca-de-pautas.md   (arquivo vivo: estoque de pautas de todos os canais)
 03-video/                       D3
 ├── planejamento/  rascunhos/  aprovados/
 04-publicacao-direct/           D4
@@ -173,6 +174,7 @@ O Chefe também pode usar qualquer skill diretamente quando estiver revisando ou
 | `06-ciclo/diretrizes-vigentes.md` | analista-retrospectiva | Chefe, analistas |
 | `06-ciclo/registro-hipoteses.md` | Chefe (cria hipóteses) · analista-retrospectiva (atualiza status e resultado) | estrategistas e diretores, no campo "Hipóteses propostas" do handoff |
 | `*/aprovados/` | auditor-qualidade | — |
+| `02-criacao/planejamento/biblioteca-de-pautas.md` | Chefe | todos os agentes, na linha "Pautas propostas" do handoff; o usuário e o Chefe aprovam |
 
 Dois agentes nunca escrevem o mesmo arquivo ao mesmo tempo.
 
@@ -310,6 +312,7 @@ Todo sub-agente termina devolvendo ao Chefe:
 - Resumo (até 3 linhas): ...
 - Decisões tomadas e por quê: ...
 - Hipóteses propostas: <Se X, então Y, porque Z | nenhuma>
+- Pautas propostas: <ideia em uma frase + origem, para a biblioteca de pautas | nenhuma>
 - Pendências: <[PENDENTE] encontrados | nenhuma>
 - Proposta de atualização da marca: <trecho de 00-marca/ e mudança sugerida | nenhuma>
 - Riscos/alertas: ...
