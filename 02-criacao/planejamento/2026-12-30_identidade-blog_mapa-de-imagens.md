@@ -34,5 +34,5 @@ Hoje todas as capas são desenhos com ícone sobre azul-escuro, e o topo das cat
   - Página 1 · Instagram: Selic, Focus claro e escuro (prontos); pastas dos modelos 1 a 4 e ideias visuais (a montar).
   - Página 2 · Blog: 01 fundo das 9 categorias, 02 capa padrão das 9 categorias, 03 capas de 5 posts, 04 modelo padrão (feed, blog, compartilhamento).
   - Página 3 · Marca: vazia (a montar).
-- **Blog**: fotos ligadas no código, ramo `claude/imagens-do-blog` do BlogVero. Auditoria: aprovado com ajustes menores (83). Publicação autorizada pelo usuário em 30/12 e enviada para o ramo oficial; falta rodar `vero-blog atualizar` no servidor.
+- **Blog**: fotos ligadas no código, ramo `claude/imagens-do-blog` do BlogVero. Auditoria: aprovado com ajustes menores (83). Publicação autorizada pelo usuário em 30/12 e enviada para o `main` do BlogVero (é dele que o servidor baixa); falta rodar `vero-blog atualizar` no servidor.
 - Imagens geradas com IA do Figma (20 gerações, créditos do plano). Fonte Famels (títulos no manual) não existe no Figma: em uso Manrope e Figtree.
