@@ -20,7 +20,7 @@ auditoria: n/a
 2. **O setor fala muito de dinheiro em geral e de comprar carro ou casa.** Planejamento financeiro é o assunto nº 1 (81 posts, 18 blogs).
 3. **Fala pouco do que trava a decisão:** cancelamento (2 blogs), impostos (4), contrato e herança (6), golpes (6).
 4. **Imóvel aparece mais que veículo:** 98 × 76 posts. Nos últimos 6 meses, 61 × 47.
-5. **Blog não gera conversa:** só 2 dos 181 posts com contador têm comentário. A dúvida do público tem de vir de comentários e Direct do Instagram, YouTube e comercial.
+5. **Post novo quase não recebe comentário; post antigo, sim (corrigido em 30/12):** entre os posts recentes da amostra, só 2 de 181 com contador têm comentário. No arquivo inteiro, a ABAC soma 5.893 comentários e o Magalu 1.502, concentrados em dúvidas de regra. Ver `2026-12-30_central-de-conteudo_blogs-mais-vistos.md`.
 
 ## Como ler os números
 - A amostra são os posts mais recentes de cada blog, não o blog inteiro. Quem publica muito cobre semanas; quem publica pouco cobre anos.

@@ -4,7 +4,7 @@ tipo: plano
 campanha: central-de-conteudo
 agente: chefe-de-marketing
 data: 2026-12-30
-versao: v3
+versao: v4
 status: interno
 canal: n/a
 etapa-funil: n/a
@@ -87,6 +87,20 @@ auditoria: n/a
 | P-030 | Nome negativado e score: dá para entrar e dá para usar a carta? | 1 | mapa editorial dos blogs (30/12) | crédito e financiamento | meio | blog + reels | perene | 4 | 4 | 4 | 12 | ideia [VERIFICAR regra por administradora] |
 | P-031 | Vender a cota: como funciona, o que é ágio e o que ninguém garante | 1 | mapa editorial dos blogs (30/12) | consórcio | meio | blog + reels | perene | 3 | 3 | 3 | 9 | ideia |
 | P-032 | Dados do setor no mês (ABAC): o que mudou e o que isso diz para quem vai comprar | 3 | mapa editorial dos blogs (30/12) | consórcio | topo | blog + comunidade + story | recorrente (mensal) | 3 | 2 | 5 | 10 | ideia (recorrente, fim do mês) |
+| P-033 | Posso receber o crédito do consórcio em dinheiro? | 1 | mais vistos dos blogs (30/12): 28.387 views e 412 comentários (ABAC) | consórcio | meio | blog + reels | perene | 5 | 4 | 4 | 13 | ideia [VERIFICAR norma vigente do Banco Central] |
+| P-034 | Fui contemplado e ainda não comprei: o valor da carta muda? | 1 | mais vistos dos blogs (30/12): 32.930 e 24.856 views, 234 comentários em dois posts (ABAC) | consórcio | meio | blog + reels | perene | 5 | 4 | 3 | 12 | ideia [VERIFICAR norma e contrato] |
+| P-035 | Atrasei a parcela do consórcio: o que acontece e como renegociar | 1 | mais vistos dos blogs (30/12): 14.031 views e 308 comentários; renegociar: 12.265 views e 44 comentários (ABAC) | consórcio | meio | blog + reels | perene | 5 | 3 | 4 | 12 | ideia [VERIFICAR contrato da administradora] |
+| P-036 | Transferir o consórcio para outra pessoa: passo a passo e custos | 1 | mais vistos dos blogs (30/12): 12.536 views e 295 comentários (ABAC) | consórcio | meio | blog + reels | perene | 5 | 4 | 4 | 13 | ideia [VERIFICAR com a administradora] |
+| P-037 | Posso comprar um bem em nome de outra pessoa com a minha carta? | 1 | mais vistos dos blogs (30/12): 15.918 views e 26 comentários (ABAC) | consórcio | meio | blog + reels | perene | 4 | 3 | 4 | 11 | ideia [VERIFICAR norma e contrato] |
+| P-038 | Vender um imóvel ou carro para quem tem carta de consórcio: é seguro? | 4 | mais vistos dos blogs (30/12): 22.764 views (ABAC) | mercado imobiliário | meio | blog + reels | perene | 5 | 4 | 4 | 13 | ideia [VERIFICAR fluxo de pagamento da administradora] |
+| P-039 | Antecipar parcelas do consórcio: o que muda e o que não muda na contemplação | 1 | mais vistos dos blogs (30/12): 9.966 views e 43 comentários (ABAC); 41 comentários (Magalu) | consórcio | meio | blog + reels | perene | 4 | 4 | 4 | 12 | ideia [VERIFICAR contrato] sem promessa de contemplação |
+| P-040 | Assembleia de consórcio por dentro: sorteio, lance vencedor e desempate | 1 | mais vistos dos blogs (30/12): 59 comentários na assembleia e 79 na contemplação (Magalu); lance vencedor: 4.950 views (ABAC) | consórcio | meio | blog + reels | perene | 4 | 4 | 3 | 11 | ideia [VERIFICAR regra de cada grupo] sem promessa de contemplação |
+| P-041 | O grupo do consórcio acabou: o que ainda posso receber? | 1 | mais vistos dos blogs (30/12): 8.308 views; recursos não procurados: 4.916 views e 31 comentários (ABAC) | consórcio | topo | blog + reels | perene | 4 | 2 | 4 | 10 | ideia [VERIFICAR Lei 11.795/2008 e Banco Central] |
+| P-042 | Grupo novo ou em andamento: em qual entrar? | 2 | mais vistos dos blogs (30/12): 6.756 views; "qual consórcio contempla mais": 7.001 views (ABAC) | consórcio | fundo | blog + reels | perene | 4 | 5 | 4 | 13 | ideia sem promessa de contemplação |
+| P-043 | Dá para mudar o valor da carta depois de entrar no grupo? | 1 | mais vistos dos blogs (30/12): 5.732 views e 80 comentários (ABAC) | consórcio | meio | blog + reels | perene | 3 | 4 | 4 | 11 | ideia [VERIFICAR contrato da administradora] |
+| P-044 | Consórcio no Imposto de Renda 2027: como declarar antes e depois da contemplação | 1 | mais vistos dos blogs (30/12): 2º lugar nos mais vistos da Tramontana; vídeos de até 36 mil views no YouTube | consórcio | meio | blog + reels | perecível: publicar até o início da entrega do IR (mar/2027) [VERIFICAR calendário] | 4 | 3 | 3 | 10 | ideia [VERIFICAR regras da Receita para 2027] |
+| P-045 | Consórcio para cirurgia, implante e tratamentos: como a carta paga o serviço | 1 | mais vistos dos blogs (30/12): 57 comentários em cirurgia plástica, 57 em implante, 26 em bariátrica (Magalu) | consórcio | meio | blog + reels | perene | 4 | 3 | 4 | 11 | ideia [VERIFICAR se as administradoras da Vero têm essa carta] sem promessa de saúde |
+| P-046 | Consórcio não tem juros, mas tem custo: taxa de administração, fundo de reserva e seguro | 2 | mais vistos dos blogs (30/12): 6.325 views e 91 comentários; fundo de reserva: 27 comentários (ABAC) | consórcio | meio | blog + reels | perene | 4 | 5 | 3 | 12 | ideia [VERIFICAR taxas reais das administradoras] |
 
 **Temas do radar:** ainda não há. O mapa de players de 20/12 só leu bios. Os temas entram depois da 1ª coleta do radar, em janeiro (Apify liberado a partir de 04/01/2027).
 
@@ -96,3 +110,4 @@ auditoria: n/a
 - 2026-12-30 · v1 · criada pelo Chefe com 17 pautas iniciais, depois da aprovação do ponto 2.
 - 2026-12-30 · v2 · coluna de pilar (MVP aprovado) e 7 pautas novas (P-018 a P-024): aquisição, investimento, cartas contempladas e Academy.
 - 2026-12-30 · v3 · 8 pautas (P-025 a P-032) vindas das lacunas dos 20 blogs. Aguardam a validação do usuário.
+- 2026-12-30 · v4 · 14 pautas (P-033 a P-046) vindas dos posts mais vistos e mais comentados dos blogs (pedido do usuário: usar como base, com texto próprio).
